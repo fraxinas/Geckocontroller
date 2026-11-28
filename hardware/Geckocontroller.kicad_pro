@@ -53,7 +53,7 @@
           "45_degree_only": false,
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.2,
+          "corner_radius": 1.5,
           "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
@@ -61,11 +61,11 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.2,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
-          "remove_islands": 1,
+          "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -711,7 +711,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "Geckocontroller.stl",
+      "step": "Geckocontroller.step",
       "svg": "",
       "vrml": ""
     },
@@ -841,12 +841,12 @@
           "show": true
         }
       ],
-      "filter_string": "K",
+      "filter_string": "j",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Source"
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -907,7 +907,7 @@
         "uuid": "9db16341-dac0-4aab-9c62-7d88c111c1ce"
       }
     ],
-    "used_designators": "#PWR144-145,C104",
+    "used_designators": "#PWR5-6,#PWR109-110,#PWR144-145,C104,Conn1,Conn12,Conn22,Conn32,J1-2,J61,J11_1,J21_1-5,J40_1,Plug1,Plug12,Plug14,Plug22,Plug32,R23",
     "variants": []
   },
   "sheets": [
