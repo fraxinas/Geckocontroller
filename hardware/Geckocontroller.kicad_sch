@@ -12,6 +12,412 @@
 		(comment 1 "git.fraxinas.dev/geckocontroller")
 	)
 	(lib_symbols
+		(symbol "Connector:Conn_01x02_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x03_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03_Socket"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x04_Pin"
 			(pin_names
 				(offset 1.016)
@@ -275,8 +681,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Audio:NC5FAH"
+		(symbol "Connector:Conn_01x04_Socket"
 			(pin_names
+				(offset 1.016)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -285,7 +692,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 8.89 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -294,8 +701,8 @@
 					)
 				)
 			)
-			(property "Value" "NC5FAH"
-				(at 0 6.35 0)
+			(property "Value" "Conn_01x04_Socket"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -304,7 +711,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_Audio:Jack_XLR_Neutrik_NC5FAH_Horizontal"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -315,7 +722,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.neutrik.com/en/product/nc5fah"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -326,7 +733,7 @@
 					)
 				)
 			)
-			(property "Description" "A Series, 5 pole female XLR receptacle, grounding: separate ground contact to mating connector shell and front panel, horizontal PCB mount"
+			(property "Description" "Generic connector, single row, 01x04, script generated"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -337,7 +744,17 @@
 					)
 				)
 			)
-			(property "ki_keywords" "xlr connector neutrik"
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -348,7 +765,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Jack*XLR*"
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -359,25 +776,13 @@
 					)
 				)
 			)
-			(symbol "NC5FAH_0_1"
+			(symbol "Conn_01x04_Socket_1_1"
 				(polyline
 					(pts
-						(xy -5.08 0) (xy -4.572 0)
+						(xy -1.27 2.54) (xy -0.508 2.54)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -2.54) (xy -4.445 -2.54)
-					)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -386,21 +791,10 @@
 				)
 				(polyline
 					(pts
-						(xy -4.572 -2.54) (xy -3.302 -2.54)
+						(xy -1.27 0) (xy -0.508 0)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -3.556 0)
-					(radius 1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -409,43 +803,10 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -5.08) (xy -2.54 -4.445)
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.286 -2.54)
-					(radius 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center 0 -3.556)
-					(radius 1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -454,125 +815,68 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -5.08) (xy 0 -4.572)
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(circle
-					(center 2.286 -2.54)
-					(radius 1.016)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(circle
-					(center 3.556 0)
-					(radius 1.016)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 4.572 -2.54) (xy 3.302 -2.54)
-					)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 5.08 0) (xy 4.572 0)
-					)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 4.445 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "1"
-					(at -3.556 1.778 0)
-					(effects
-						(font
-							(size 1.016 1.016)
-							(bold yes)
-						)
-					)
-				)
-				(text "2"
-					(at -2.032 -0.762 0)
-					(effects
-						(font
-							(size 1.016 1.016)
-							(bold yes)
-						)
-					)
-				)
-				(text "3"
-					(at 0 -1.778 0)
-					(effects
-						(font
-							(size 1.016 1.016)
-							(bold yes)
-						)
-					)
-				)
-				(text "4"
-					(at 2.032 -0.762 0)
-					(effects
-						(font
-							(size 1.016 1.016)
-							(bold yes)
-						)
-					)
-				)
-				(text "5"
-					(at 3.556 1.778 0)
-					(effects
-						(font
-							(size 1.016 1.016)
-							(bold yes)
-						)
-					)
-				)
-			)
-			(symbol "NC5FAH_1_1"
 				(pin passive line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "P1"
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -588,9 +892,9 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "P2"
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -606,9 +910,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "P3"
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -624,9 +928,9 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "P3"
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -634,42 +938,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "P5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -7.62 90)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "G"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -680,8 +948,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Audio:NC5MAH"
+		(symbol "Connector:Conn_01x05_Socket"
 			(pin_names
+				(offset 1.016)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -690,7 +959,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 8.89 0)
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -699,8 +968,8 @@
 					)
 				)
 			)
-			(property "Value" "NC5MAH"
-				(at 0 6.35 0)
+			(property "Value" "Conn_01x05_Socket"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -709,7 +978,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_Audio:Jack_XLR_Neutrik_NC5MAH_Horizontal"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -720,7 +989,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.neutrik.com/en/product/nc5mah"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -731,7 +1000,7 @@
 					)
 				)
 			)
-			(property "Description" "A Series, 5 pole male XLR receptacle, grounding: separate ground contact to mating connector shell and front panel, horizontal PCB mount"
+			(property "Description" "Generic connector, single row, 01x05, script generated"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -742,7 +1011,17 @@
 					)
 				)
 			)
-			(property "ki_keywords" "xlr connector neutrik"
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -753,7 +1032,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Jack*XLR*"
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -764,25 +1043,13 @@
 					)
 				)
 			)
-			(symbol "NC5MAH_0_1"
+			(symbol "Conn_01x05_Socket_1_1"
 				(polyline
 					(pts
-						(xy -5.08 0) (xy -4.572 0)
+						(xy -1.27 5.08) (xy -0.508 5.08)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -2.54) (xy -4.445 -2.54)
-					)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -791,21 +1058,10 @@
 				)
 				(polyline
 					(pts
-						(xy -4.572 -2.54) (xy -3.302 -2.54)
+						(xy -1.27 2.54) (xy -0.508 2.54)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -3.556 0)
-					(radius 1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -814,43 +1070,10 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -5.08) (xy -2.54 -4.445)
+						(xy -1.27 0) (xy -0.508 0)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.286 -2.54)
-					(radius 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center 0 -3.556)
-					(radius 1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -859,32 +1082,10 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -5.08) (xy 0 -4.572)
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.286 -2.54)
-					(radius 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.556 0)
-					(radius 1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -893,91 +1094,80 @@
 				)
 				(polyline
 					(pts
-						(xy 4.572 -2.54) (xy 3.302 -2.54)
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 5.08 0) (xy 4.572 0)
-					)
+				(arc
+					(start 0 4.572)
+					(mid -0.5058 5.08)
+					(end 0 5.588)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 4.445 -2.54)
-					)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(text "1"
-					(at -3.556 1.778 0)
-					(effects
-						(font
-							(size 1.016 1.016)
-							(bold yes)
-						)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
-				(text "2"
-					(at -2.032 -0.762 0)
-					(effects
-						(font
-							(size 1.016 1.016)
-							(bold yes)
-						)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
-				(text "3"
-					(at 0 -1.778 0)
-					(effects
-						(font
-							(size 1.016 1.016)
-							(bold yes)
-						)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
-				(text "4"
-					(at 2.032 -0.762 0)
-					(effects
-						(font
-							(size 1.016 1.016)
-							(bold yes)
-						)
-					)
-				)
-				(text "5"
-					(at 3.556 1.778 0)
-					(effects
-						(font
-							(size 1.016 1.016)
-							(bold yes)
-						)
-					)
-				)
-			)
-			(symbol "NC5MAH_1_1"
 				(pin passive line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "P1"
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -993,9 +1183,9 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "P2"
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1011,9 +1201,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "P3"
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1029,9 +1219,9 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "P3"
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1047,9 +1237,9 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "P5"
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1057,24 +1247,6 @@
 						)
 					)
 					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -7.62 90)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "G"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9737,6 +9909,2860 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "fraxinas:SP1110-P2"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Plug"
+				(at 0 12.446 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SP1110/P2"
+				(at 0 10.541 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Weipu SP11 cable plug, 2 male contacts, solder side view"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "weipu SP11 SP1110 circular connector waterproof IP68 cable plug"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP1110-P2_0_1"
+				(polyline
+					(pts
+						(xy -10.16 0) (xy -4.445 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.81 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 7.5818) (xy -0.762 6.858) (xy 0.762 6.858) (xy 0.762 7.5818)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 8.636)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.762 7.5818)
+					(mid 0 -7.62)
+					(end -0.762 7.5818)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0) (xy 4.445 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "1"
+					(at -3.81 1.524 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "2"
+					(at 3.81 1.524 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "SP1110-P2_1_1"
+				(pin passive line
+					(at -12.7 0 0)
+					(length 2.54)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "fraxinas:SP1110-P4"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Plug"
+				(at 0 12.446 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SP1110/P4"
+				(at 0 10.541 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Weipu SP11 cable plug, 4 male contacts, solder side view"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "weipu SP11 SP1110 circular connector waterproof IP68 cable plug"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP1110-P4_0_1"
+				(polyline
+					(pts
+						(xy -10.16 2.54) (xy -3.175 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 -2.54) (xy -3.175 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 7.5818) (xy -0.762 6.858) (xy 0.762 6.858) (xy 0.762 7.5818)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 8.636)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.762 7.5818)
+					(mid 0 -7.62)
+					(end -0.762 7.5818)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 2.54) (xy 3.175 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54) (xy 3.175 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "3"
+					(at -2.54 4.064 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "4"
+					(at -2.54 -1.016 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "1"
+					(at 2.54 4.064 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "2"
+					(at 2.54 -1.016 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "SP1110-P4_1_1"
+				(pin passive line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "fraxinas:SP1110-S3"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Plug"
+				(at 0 12.446 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SP1110/S3"
+				(at 0 10.541 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Weipu SP11 cable plug, 3 female contacts, front view"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "weipu SP11 SP1110 circular connector waterproof IP68 cable plug"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP1110-S3_0_1"
+				(polyline
+					(pts
+						(xy -10.16 1.27) (xy -3.81 1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.175 1.27)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 7.5818) (xy -0.762 6.858) (xy 0.762 6.858) (xy 0.762 7.5818)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 8.636)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.762 7.5818)
+					(mid 0 -7.62)
+					(end -0.762 7.5818)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -3.81)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -10.16) (xy 0 -4.445)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 1.27)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 1.27) (xy 3.81 1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "3"
+					(at -3.175 2.794 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "2"
+					(at 0 -2.286 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "1"
+					(at 3.175 2.794 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "SP1110-S3_1_1"
+				(pin passive line
+					(at 12.7 1.27 180)
+					(length 2.54)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 1.27 0)
+					(length 2.54)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "fraxinas:SP1110-S4"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Plug"
+				(at 0 12.446 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SP1110/S4"
+				(at 0 10.541 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Weipu SP11 cable plug, 4 female contacts, front view"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "weipu SP11 SP1110 circular connector waterproof IP68 cable plug"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP1110-S4_0_1"
+				(polyline
+					(pts
+						(xy -10.16 2.54) (xy -3.175 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 -2.54) (xy -3.175 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 7.5818) (xy -0.762 6.858) (xy 0.762 6.858) (xy 0.762 7.5818)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 8.636)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.762 7.5818)
+					(mid 0 -7.62)
+					(end -0.762 7.5818)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 2.54) (xy 3.175 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54) (xy 3.175 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "3"
+					(at -2.54 4.064 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "4"
+					(at -2.54 -1.016 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "1"
+					(at 2.54 4.064 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "2"
+					(at 2.54 -1.016 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "SP1110-S4_1_1"
+				(pin passive line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "fraxinas:SP1110-S5"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Plug"
+				(at 0 12.446 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SP1110/S5"
+				(at 0 10.541 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Weipu SP11 cable plug, 5 female contacts, front view"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "weipu SP11 SP1110 circular connector waterproof IP68 cable plug"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP1110-S5_0_1"
+				(polyline
+					(pts
+						(xy -10.16 3.81) (xy -3.175 3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 -1.27) (xy -4.445 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.81 -1.27)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 3.81)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 7.5818) (xy -0.762 6.858) (xy 0.762 6.858) (xy 0.762 7.5818)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 8.636)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.762 7.5818)
+					(mid 0 -7.62)
+					(end -0.762 7.5818)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -3.81)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -10.16) (xy 0 -4.445)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 3.81)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 -1.27)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 3.81) (xy 3.175 3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -1.27) (xy 4.445 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "4"
+					(at -3.81 0.254 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "5"
+					(at -2.54 5.334 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "3"
+					(at 0 -2.286 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "1"
+					(at 2.54 5.334 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "2"
+					(at 3.81 0.254 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "SP1110-S5_1_1"
+				(pin passive line
+					(at 12.7 3.81 180)
+					(length 2.54)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -1.27 180)
+					(length 2.54)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -1.27 0)
+					(length 2.54)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 3.81 0)
+					(length 2.54)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "fraxinas:SP1112-P3"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Conn"
+				(at 0 -9.525 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SP1112/P3"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Weipu SP11 panel socket, 3 male contacts, front view"
+				(at 0 -13.335 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "weipu SP11 SP1112 circular connector waterproof IP68 panel socket"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP1112-P3_0_1"
+				(polyline
+					(pts
+						(xy -7.62 1.27) (xy -3.81 1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -3.81) (xy -0.635 -3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.175 1.27)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 7.5818) (xy -0.762 6.858) (xy 0.762 6.858) (xy 0.762 7.5818)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.762 7.5818)
+					(mid 0 -7.62)
+					(end -0.762 7.5818)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -3.81)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 3.175 1.27)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 1.27) (xy 3.81 1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "1"
+					(at -3.175 2.794 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "2"
+					(at 0 -2.286 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "3"
+					(at 3.175 2.794 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "SP1112-P3_1_1"
+				(pin passive line
+					(at -10.16 1.27 0)
+					(length 2.54)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -3.81 0)
+					(length 2.54)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 1.27 180)
+					(length 2.54)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "fraxinas:SP1112-P4"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Conn"
+				(at 0 -9.525 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SP1112/P4"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Weipu SP11 panel socket, 4 male contacts, front view"
+				(at 0 -13.335 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "weipu SP11 SP1112 circular connector waterproof IP68 panel socket"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP1112-P4_0_1"
+				(polyline
+					(pts
+						(xy -7.62 2.54) (xy -3.175 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -2.54) (xy -3.175 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 7.5818) (xy -0.762 6.858) (xy 0.762 6.858) (xy 0.762 7.5818)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.762 7.5818)
+					(mid 0 -7.62)
+					(end -0.762 7.5818)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 3.175 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 3.175 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "1"
+					(at -2.54 4.064 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "2"
+					(at -2.54 -1.016 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "3"
+					(at 2.54 4.064 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "4"
+					(at 2.54 -1.016 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "SP1112-P4_1_1"
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "fraxinas:SP1112-P5"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Conn"
+				(at 0 -9.525 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SP1112/P5"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Weipu SP11 panel socket, 5 male contacts, front view"
+				(at 0 -13.335 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "weipu SP11 SP1112 circular connector waterproof IP68 panel socket"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP1112-P5_0_1"
+				(polyline
+					(pts
+						(xy -7.62 3.81) (xy -3.175 3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -1.27) (xy -4.445 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -3.81) (xy -0.635 -3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.81 -1.27)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -2.54 3.81)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 7.5818) (xy -0.762 6.858) (xy 0.762 6.858) (xy 0.762 7.5818)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.762 7.5818)
+					(mid 0 -7.62)
+					(end -0.762 7.5818)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -3.81)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 3.81)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 3.81 -1.27)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 3.81) (xy 3.175 3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -1.27) (xy 4.445 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "2"
+					(at -3.81 0.254 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "1"
+					(at -2.54 5.334 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "3"
+					(at 0 -2.286 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "5"
+					(at 2.54 5.334 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "4"
+					(at 3.81 0.254 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "SP1112-P5_1_1"
+				(pin passive line
+					(at -10.16 3.81 0)
+					(length 2.54)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -1.27 0)
+					(length 2.54)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -3.81 0)
+					(length 2.54)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -1.27 180)
+					(length 2.54)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 3.81 180)
+					(length 2.54)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "fraxinas:SP1112-S2"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Conn"
+				(at 0 -9.525 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SP1112/S2"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Weipu SP11 panel socket, 2 female contacts, solder side view"
+				(at 0 -13.335 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "weipu SP11 SP1112 circular connector waterproof IP68 panel socket"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP1112-S2_0_1"
+				(polyline
+					(pts
+						(xy -7.62 0) (xy -4.445 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.81 0)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 7.5818) (xy -0.762 6.858) (xy 0.762 6.858) (xy 0.762 7.5818)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.762 7.5818)
+					(mid 0 -7.62)
+					(end -0.762 7.5818)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 0)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 4.445 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "2"
+					(at -3.81 1.524 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "1"
+					(at 3.81 1.524 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "SP1112-S2_1_1"
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "fraxinas:SP1112-S4"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Conn"
+				(at 0 -9.525 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SP1112/S4"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Weipu SP11 panel socket, 4 female contacts, solder side view"
+				(at 0 -13.335 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "weipu SP11 SP1112 circular connector waterproof IP68 panel socket"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP1112-S4_0_1"
+				(polyline
+					(pts
+						(xy -7.62 2.54) (xy -3.175 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -2.54) (xy -3.175 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 7.5818) (xy -0.762 6.858) (xy 0.762 6.858) (xy 0.762 7.5818)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.762 7.5818)
+					(mid 0 -7.62)
+					(end -0.762 7.5818)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 3.175 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 3.175 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "1"
+					(at -2.54 4.064 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "2"
+					(at -2.54 -1.016 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "3"
+					(at 2.54 4.064 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(text "4"
+					(at 2.54 -1.016 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "SP1112-S4_1_1"
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "fraxinas:TYPE-C14PLC-H10.0"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -11147,9 +14173,9 @@
 		)
 		(uuid "08926936-9ea4-4894-afca-caca47f3c238")
 	)
-	(text "SCK\nSDI\nGND\nVCC"
+	(text "VCC\nGND\nSCK\nSDI\n"
 		(exclude_from_sim no)
-		(at 29.21 175.895 0)
+		(at 29.21 174.625 0)
 		(effects
 			(font
 				(size 1.4986 1.4986)
@@ -11182,7 +14208,7 @@
 	)
 	(text "I²C  (Thermo/Hygo/Baro Input)"
 		(exclude_from_sim no)
-		(at 54.61 180.34 0)
+		(at 34.036 180.594 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11343,12 +14369,6 @@
 		(uuid "0938c137-668b-4d2f-b92b-cadb1df72bdb")
 	)
 	(junction
-		(at 31.75 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0957093b-1027-4786-bf69-3dc8f2a27a7b")
-	)
-	(junction
 		(at 44.45 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11359,12 +14379,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ded3178-f9fd-4a39-b319-48465a58f888")
-	)
-	(junction
-		(at 40.64 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "11a5ee24-0278-4cd8-89d3-889db986ec10")
 	)
 	(junction
 		(at 276.86 123.19)
@@ -11397,19 +14411,13 @@
 		(uuid "1a0c52d8-8a5a-43cb-9971-1e0be63034a4")
 	)
 	(junction
-		(at 60.96 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1a7e7b16-fc7c-4e64-9ace-48cc78112437")
-	)
-	(junction
 		(at 260.35 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1b98de85-f9de-4825-baf2-c96991615275")
 	)
 	(junction
-		(at 48.26 147.32)
+		(at 48.26 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1c2cadb2-0327-4176-8f27-a2a2cf4c5c5e")
@@ -11439,7 +14447,7 @@
 		(uuid "20abdc51-fc5a-4ad2-831a-006e1f100c90")
 	)
 	(junction
-		(at 74.93 139.7)
+		(at 74.93 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "20dc535a-63c1-486b-b742-2297cab7c8ea")
@@ -11481,6 +14489,12 @@
 		(uuid "26442af4-682b-4db9-a9fd-6962dcab7f1d")
 	)
 	(junction
+		(at 35.56 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26efdb3d-0778-4d08-9e7c-88d7881043d0")
+	)
+	(junction
 		(at 69.85 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11493,16 +14507,10 @@
 		(uuid "2803d015-1b83-4082-bd5c-20c99a0de230")
 	)
 	(junction
-		(at 64.77 139.7)
+		(at 64.77 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2828b6d8-f547-4633-aac2-a3d0a6c766ff")
-	)
-	(junction
-		(at 35.56 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "29f4961c-cbd7-42a0-91e7-8ae77405e061")
 	)
 	(junction
 		(at 129.54 185.42)
@@ -11571,10 +14579,22 @@
 		(uuid "3f707afe-37d6-4f9a-b24a-0009a77b6f0b")
 	)
 	(junction
+		(at 83.82 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "426dec2c-735f-4604-b628-b9bec2ab56a8")
+	)
+	(junction
 		(at 325.12 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "428d8279-e4fc-4550-bc04-a80fad8f07ba")
+	)
+	(junction
+		(at 40.64 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44362718-96b0-46d9-a325-2222b7e1ec88")
 	)
 	(junction
 		(at 344.17 74.93)
@@ -11589,6 +14609,12 @@
 		(uuid "472d63c6-011b-4660-95fd-9be4e67910fe")
 	)
 	(junction
+		(at 35.56 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ad0f163-bd41-4255-9dd9-7b771af6e7e0")
+	)
+	(junction
 		(at 325.12 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11601,16 +14627,16 @@
 		(uuid "4bdcf31a-0ea9-4899-940f-561bef664eee")
 	)
 	(junction
-		(at 31.75 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4d869043-eddc-437a-9de1-1297ec7b3fc7")
-	)
-	(junction
 		(at 326.39 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4dbe18e3-857c-4c1f-90ba-9fba4da246eb")
+	)
+	(junction
+		(at 31.75 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50a0b02e-35a3-4325-807f-ce41bd1fbfb1")
 	)
 	(junction
 		(at 323.85 35.56)
@@ -11733,12 +14759,6 @@
 		(uuid "6e157bd5-0edb-4b89-a826-bad0b7df3088")
 	)
 	(junction
-		(at 45.72 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6e8dc381-35db-44ee-a37d-fe7a1974aa47")
-	)
-	(junction
 		(at 260.35 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11769,6 +14789,12 @@
 		(uuid "746be2c3-6deb-43e6-a330-2b41512a2b12")
 	)
 	(junction
+		(at 62.23 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "751bb5d6-9493-4303-ae8d-c13027892b11")
+	)
+	(junction
 		(at 222.25 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11785,12 +14811,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7be72370-599d-4d17-adcc-f44355576041")
-	)
-	(junction
-		(at 83.82 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7ce4aab5-8271-4432-a4b1-bff168293b45")
 	)
 	(junction
 		(at 259.08 57.15)
@@ -11847,12 +14867,6 @@
 		(uuid "94ed870c-ed43-44fa-99c4-3c131510089f")
 	)
 	(junction
-		(at 60.96 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "96ee9b8e-4543-4639-b9ea-44b8baaaf94e")
-	)
-	(junction
 		(at 116.84 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11869,6 +14883,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9c2d1303-1b0d-41ae-97ab-72f5c0e14b33")
+	)
+	(junction
+		(at 35.56 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9cbf3574-9590-433f-a87e-dda58fa05906")
 	)
 	(junction
 		(at 34.29 114.3)
@@ -11937,12 +14957,6 @@
 		(uuid "abfc845a-13bd-4365-a450-1c763ec753a6")
 	)
 	(junction
-		(at 83.82 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ac8576da-4e00-41a0-9609-eb655e96e10b")
-	)
-	(junction
 		(at 97.79 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11955,10 +14969,10 @@
 		(uuid "ad5a0c72-e5e8-4f56-b5b8-d1021f52decf")
 	)
 	(junction
-		(at 45.72 177.8)
+		(at 40.64 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b02e1a1e-c460-4e9a-b802-587110087adc")
+		(uuid "ae42904c-901a-41ad-b062-10bc25a16c3a")
 	)
 	(junction
 		(at 137.16 99.06)
@@ -11991,6 +15005,12 @@
 		(uuid "b7ed4c31-5417-4fb5-9261-7dca42c1c776")
 	)
 	(junction
+		(at 31.75 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b8221257-65c3-4e04-88e6-619920bc6b4b")
+	)
+	(junction
 		(at 309.88 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12001,6 +15021,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9d5a499-e71d-4217-833a-2aa70e1a82a2")
+	)
+	(junction
+		(at 35.56 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba58e0ab-3927-4e26-8f84-f0ce93898583")
 	)
 	(junction
 		(at 114.3 185.42)
@@ -12069,12 +15095,6 @@
 		(uuid "cbdbe1d4-e68c-4d2f-9e82-1e435c302d19")
 	)
 	(junction
-		(at 35.56 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cdea6ba1-cc65-46ec-9776-a403fa76c4fe")
-	)
-	(junction
 		(at 325.12 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12097,12 +15117,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d5d873be-f46d-45bc-83be-e4715bdb30fb")
-	)
-	(junction
-		(at 52.07 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d916e324-bd1d-4543-8a47-9ee3aa8d6af1")
 	)
 	(junction
 		(at 203.2 176.53)
@@ -12183,16 +15197,16 @@
 		(uuid "e90c5cad-2c78-4704-b07b-42d23d85992b")
 	)
 	(junction
-		(at 35.56 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec0137ed-9765-4dfb-9cee-4a1826ddb19d")
-	)
-	(junction
 		(at 276.86 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee27cf4c-90d5-4cd4-a560-04f2dc621544")
+	)
+	(junction
+		(at 35.56 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f188d851-dca8-463b-b75f-07d5c742cac5")
 	)
 	(junction
 		(at 62.23 154.94)
@@ -12207,10 +15221,10 @@
 		(uuid "f3c2d567-2ad2-43a1-aa49-d98eae94ab00")
 	)
 	(junction
-		(at 35.56 167.64)
+		(at 59.69 171.45)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f56e10b5-909a-4bf7-b9bb-b5663dc8fff0")
+		(uuid "f3d6f0e9-1526-4efa-980f-1b7895af9df8")
 	)
 	(junction
 		(at 325.12 149.86)
@@ -12219,10 +15233,10 @@
 		(uuid "f5d40c6b-6e01-444e-a12b-71c9428080ff")
 	)
 	(junction
-		(at 27.94 144.78)
+		(at 83.82 173.99)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f65bfd57-8434-42eb-8fd8-5da33d71f14b")
+		(uuid "f6317523-4cef-4ca5-8978-6d501ad09e4a")
 	)
 	(junction
 		(at 124.46 41.91)
@@ -12249,24 +15263,8 @@
 		(uuid "ff6f01f2-db68-40c6-89f0-fb8f9b0ca25d")
 	)
 	(no_connect
-		(at 372.11 24.13)
-		(uuid "0c8e36ff-f455-42c4-bdc4-01e8b904cb00")
-	)
-	(no_connect
-		(at 410.21 26.67)
-		(uuid "13b1d3ab-583b-4be4-a4c4-5eda88b9e0a1")
-	)
-	(no_connect
-		(at 400.05 31.75)
-		(uuid "27e0af37-5a78-4520-9bcd-346de8135039")
-	)
-	(no_connect
 		(at 124.46 130.81)
 		(uuid "379d767c-67c0-4d6a-9519-45d8b7f9cdc3")
-	)
-	(no_connect
-		(at 379.73 31.75)
-		(uuid "383a9213-ea2f-427b-9d85-642ea062659c")
 	)
 	(no_connect
 		(at 314.96 22.86)
@@ -12275,10 +15273,6 @@
 	(no_connect
 		(at 226.06 137.16)
 		(uuid "44822668-e9ae-4fef-95ad-020ae10dbd71")
-	)
-	(no_connect
-		(at 387.35 24.13)
-		(uuid "44d37bb6-01ec-403e-a386-f510ee0ba090")
 	)
 	(no_connect
 		(at 127 130.81)
@@ -12293,10 +15287,6 @@
 		(uuid "61a18b62-4111-4a9d-8fca-04c4c6f90cc3")
 	)
 	(no_connect
-		(at 394.97 24.13)
-		(uuid "672481a8-f4b2-444c-8888-6ab7926d42b9")
-	)
-	(no_connect
 		(at 111.76 162.56)
 		(uuid "6c0273b9-92c3-49d8-b4a5-0e2ac453c480")
 	)
@@ -12305,28 +15295,12 @@
 		(uuid "6c8823f1-e274-472c-8b32-16d2cae40cb2")
 	)
 	(no_connect
-		(at 402.59 31.75)
-		(uuid "6cb23720-4107-4708-b67e-2ce757eebb5b")
-	)
-	(no_connect
-		(at 394.97 26.67)
-		(uuid "6e5a64d6-8fdb-4e7c-b8ef-024aef25691d")
-	)
-	(no_connect
 		(at 134.62 130.81)
 		(uuid "720c8dcd-2d75-4c5c-8f7e-8ea3c6cf1e81")
 	)
 	(no_connect
-		(at 387.35 26.67)
-		(uuid "848bf1cb-ddf6-4d82-8383-d609d327dd83")
-	)
-	(no_connect
 		(at 180.34 142.24)
 		(uuid "8b73ee6b-c7fb-4091-9668-f24787961ed1")
-	)
-	(no_connect
-		(at 410.21 24.13)
-		(uuid "b78b753c-466c-40e7-8e61-4b23629e7333")
 	)
 	(no_connect
 		(at 29.21 36.83)
@@ -12335,14 +15309,6 @@
 	(no_connect
 		(at 132.08 130.81)
 		(uuid "cd34c1e8-638e-47ef-8148-15ae2144d141")
-	)
-	(no_connect
-		(at 372.11 26.67)
-		(uuid "d7e7a0e0-a164-4520-b11c-06abc561ec80")
-	)
-	(no_connect
-		(at 377.19 31.75)
-		(uuid "ef5a1556-d498-46ba-ae29-519051dca292")
 	)
 	(no_connect
 		(at 322.58 22.86)
@@ -12381,6 +15347,16 @@
 			(type default)
 		)
 		(uuid "01109662-12b4-48a3-b68d-624008909c2a")
+	)
+	(wire
+		(pts
+			(xy 123.19 -15.24) (xy 123.19 -2.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "012fa023-d1e0-43e3-b082-ee8bdc73b2f9")
 	)
 	(wire
 		(pts
@@ -12444,16 +15420,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 170.18) (xy 60.96 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02b5b980-e001-4cac-bb3d-080c8ce1625d")
-	)
-	(wire
-		(pts
 			(xy 199.39 158.75) (xy 199.39 162.56)
 		)
 		(stroke
@@ -12494,6 +15460,36 @@
 	)
 	(wire
 		(pts
+			(xy -41.91 171.45) (xy -35.56 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04022271-f74e-4ed1-b226-a9ab007c1cf7")
+	)
+	(wire
+		(pts
+			(xy -16.51 114.3) (xy 2.54 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04ca509a-a353-4b59-8c7b-d22e8aa9cfd3")
+	)
+	(wire
+		(pts
+			(xy -36.83 166.37) (xy -35.56 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05505659-b748-41e2-835d-f25c6f321540")
+	)
+	(wire
+		(pts
 			(xy 276.86 146.05) (xy 276.86 149.86)
 		)
 		(stroke
@@ -12501,6 +15497,36 @@
 			(type default)
 		)
 		(uuid "05690697-a356-4e50-92be-3176f5059757")
+	)
+	(wire
+		(pts
+			(xy -41.91 168.91) (xy -41.91 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "057ed51c-6820-4c9f-942c-12938c0b6a2b")
+	)
+	(wire
+		(pts
+			(xy -43.18 168.91) (xy -41.91 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0585f0b6-f9ee-46cf-b307-1facc1b26bc7")
+	)
+	(wire
+		(pts
+			(xy 69.85 173.99) (xy 83.82 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05b7b016-0021-4925-a54f-0aab4c65c1df")
 	)
 	(wire
 		(pts
@@ -12524,13 +15550,23 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 177.8) (xy 40.64 177.8)
+			(xy 35.56 144.78) (xy 31.75 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "062cb525-c663-479f-9751-a68800c98013")
+		(uuid "06003ef1-5f0f-47a1-be10-0c785f166a6c")
+	)
+	(wire
+		(pts
+			(xy -5.08 144.78) (xy -27.94 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "066691c4-7b72-4d01-a340-2d6ddea6b132")
 	)
 	(wire
 		(pts
@@ -12582,6 +15618,16 @@
 		)
 		(uuid "09321bf4-1ea1-49b5-b1f9-ac29d6606a74")
 	)
+	(wire
+		(pts
+			(xy 208.28 209.55) (xy 208.28 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0977d2b7-08e5-494a-85d3-822e165f4f4d")
+	)
 	(polyline
 		(pts
 			(xy 163.83 105.41) (xy 163.83 196.85)
@@ -12611,6 +15657,26 @@
 			(type default)
 		)
 		(uuid "0a1d0cbe-85ab-4f0f-b3b1-fcef21dfb600")
+	)
+	(wire
+		(pts
+			(xy -39.37 168.91) (xy -35.56 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a605e63-9f95-41a7-9475-e1bd4b5ccfe0")
+	)
+	(wire
+		(pts
+			(xy -66.04 199.39) (xy -63.5 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0af2b746-6e78-40b3-aea1-41f886498f9e")
 	)
 	(wire
 		(pts
@@ -12674,6 +15740,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 -2.54) (xy 125.73 -2.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d11be76-eb76-4bc4-aa0c-b6c016f559bd")
+	)
+	(wire
+		(pts
 			(xy 59.69 121.92) (xy 83.82 121.92)
 		)
 		(stroke
@@ -12684,13 +15760,13 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 134.62) (xy 35.56 133.35)
+			(xy 205.74 212.09) (xy 217.17 212.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0d55fc76-9ab6-4ada-9a58-a86c1b58a6d5")
+		(uuid "0de5582a-9de7-428b-ac56-25d4de7ebb89")
 	)
 	(wire
 		(pts
@@ -12744,13 +15820,13 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 165.1) (xy 83.82 172.72)
+			(xy -25.4 168.91) (xy -25.4 160.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0f9b475c-adb7-41fc-b827-33d4eaa86b99")
+		(uuid "10c63afc-9ce3-48ba-b5ba-f1660098e34d")
 	)
 	(wire
 		(pts
@@ -12804,7 +15880,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 172.72) (xy 35.56 172.72)
+			(xy 22.86 171.45) (xy 35.56 171.45)
 		)
 		(stroke
 			(width 0)
@@ -12831,6 +15907,16 @@
 			(type default)
 		)
 		(uuid "12866c35-ee3b-474a-927e-73be6a9bf32e")
+	)
+	(wire
+		(pts
+			(xy 200.66 209.55) (xy 190.5 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12fab337-46a4-47da-81f3-e477fd9b11e7")
 	)
 	(wire
 		(pts
@@ -12944,16 +16030,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 170.18) (xy 72.39 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "173fd4a7-b485-4e9d-8724-470865466784")
-	)
-	(wire
-		(pts
 			(xy 257.81 113.03) (xy 257.81 107.95)
 		)
 		(stroke
@@ -12961,6 +16037,16 @@
 			(type default)
 		)
 		(uuid "1765d6b9-ca0e-49c2-8c3c-8ab35eb3909b")
+	)
+	(wire
+		(pts
+			(xy 157.48 -17.78) (xy 157.48 -10.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17d2d0c6-1fad-44bc-8ae4-6918a5610ebb")
 	)
 	(wire
 		(pts
@@ -12981,6 +16067,16 @@
 			(type solid)
 		)
 		(uuid "187bf2df-a45b-40bd-98ea-a3117549d51c")
+	)
+	(wire
+		(pts
+			(xy -66.04 189.23) (xy -66.04 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "188aaffc-65c3-4358-a10a-bad13e3bd98b")
 	)
 	(wire
 		(pts
@@ -13011,6 +16107,16 @@
 			(type default)
 		)
 		(uuid "199124ca-dd64-45cf-a063-97cc545cbea7")
+	)
+	(wire
+		(pts
+			(xy 64.77 153.67) (xy 64.77 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19e37b45-0e11-448d-8024-b33866acae47")
 	)
 	(wire
 		(pts
@@ -13114,7 +16220,17 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 167.64) (xy 35.56 167.64)
+			(xy -35.56 189.23) (xy -66.04 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cf44fd2-ec21-4036-8167-5e5d27fc5dd8")
+	)
+	(wire
+		(pts
+			(xy 22.86 166.37) (xy 35.56 166.37)
 		)
 		(stroke
 			(width 0)
@@ -13184,6 +16300,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 212.09) (xy 205.74 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eb3e8f7-ed04-4744-8cba-8229e79f4ff9")
+	)
+	(wire
+		(pts
 			(xy 59.69 59.69) (xy 66.04 59.69)
 		)
 		(stroke
@@ -13191,16 +16317,6 @@
 			(type default)
 		)
 		(uuid "1eff410d-e975-4c5f-ae44-1942ba5e8f27")
-	)
-	(wire
-		(pts
-			(xy 74.93 146.05) (xy 74.93 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fa17fe8-ce5a-46b3-b8d0-4e384006cf4a")
 	)
 	(wire
 		(pts
@@ -13231,6 +16347,16 @@
 			(type default)
 		)
 		(uuid "20919a57-aece-4936-aee0-cd2ce4d9b521")
+	)
+	(wire
+		(pts
+			(xy 1.27 160.02) (xy 1.27 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20c9e2f0-e31a-4130-a662-9e63b2f7d36a")
 	)
 	(wire
 		(pts
@@ -13284,6 +16410,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 168.91) (xy 83.82 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22ce6e7a-2669-40e7-a4ec-4a684cfeadf9")
+	)
+	(wire
+		(pts
 			(xy 144.78 35.56) (xy 163.83 35.56)
 		)
 		(stroke
@@ -13311,16 +16447,6 @@
 			(type default)
 		)
 		(uuid "242c05de-2221-454e-9fed-f1623a5bfd5f")
-	)
-	(wire
-		(pts
-			(xy 35.56 172.72) (xy 40.64 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24fd922c-d488-4d61-b6dc-9d3e359ccc82")
 	)
 	(wire
 		(pts
@@ -13394,13 +16520,13 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 170.18) (xy 45.72 170.18)
+			(xy 125.73 -7.62) (xy 125.73 -17.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "26296271-780a-4da9-8e69-910d9240bca1")
+		(uuid "263b23d2-1f60-4454-8709-66b27109ffa5")
 	)
 	(wire
 		(pts
@@ -13421,6 +16547,26 @@
 			(type dash)
 		)
 		(uuid "275b6416-db29-42cc-9307-bf426917c3b4")
+	)
+	(wire
+		(pts
+			(xy 31.75 138.43) (xy 31.75 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27a03a66-de50-42ae-8d63-1d73f4e7b272")
+	)
+	(wire
+		(pts
+			(xy -5.08 168.91) (xy -3.81 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "284cc4a9-514d-4b02-8fe7-f1e8b2b11e1a")
 	)
 	(wire
 		(pts
@@ -13454,6 +16600,16 @@
 	)
 	(wire
 		(pts
+			(xy -39.37 194.31) (xy -39.37 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2aad4230-a18c-4cdd-9948-f499b3a27950")
+	)
+	(wire
+		(pts
 			(xy 97.79 88.9) (xy 97.79 85.09)
 		)
 		(stroke
@@ -13461,16 +16617,6 @@
 			(type default)
 		)
 		(uuid "2ba21493-929b-4122-ac0f-7aeaf8602cef")
-	)
-	(wire
-		(pts
-			(xy 27.94 144.78) (xy 27.94 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c0e4abf-a6c3-4667-bbb1-a6361505d3b8")
 	)
 	(wire
 		(pts
@@ -13504,7 +16650,17 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 139.7) (xy 80.01 139.7)
+			(xy 213.36 218.44) (xy 213.36 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cf68243-96e0-4006-9799-8564da3f463a")
+	)
+	(wire
+		(pts
+			(xy 74.93 138.43) (xy 80.01 138.43)
 		)
 		(stroke
 			(width 0)
@@ -13595,23 +16751,13 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 151.13) (xy 80.01 154.94)
+			(xy 80.01 149.86) (xy 80.01 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "30076cec-2a24-40e2-ba3d-1bcd87b684de")
-	)
-	(wire
-		(pts
-			(xy 35.56 139.7) (xy 35.56 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "310f3773-afa9-4ac5-8387-e1058d8bae2d")
 	)
 	(wire
 		(pts
@@ -13642,6 +16788,16 @@
 			(type default)
 		)
 		(uuid "31e2d26e-842a-4694-a3ae-7642d792727c")
+	)
+	(wire
+		(pts
+			(xy 83.82 173.99) (xy 83.82 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32f6b151-b5a5-4229-9aea-e49008aabda5")
 	)
 	(wire
 		(pts
@@ -13685,6 +16841,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 140.97) (xy 35.56 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "343a18c0-e873-46ac-94eb-510ee43b5df6")
+	)
+	(wire
+		(pts
 			(xy 22.86 116.84) (xy 49.53 116.84)
 		)
 		(stroke
@@ -13702,6 +16868,16 @@
 			(type default)
 		)
 		(uuid "346e24c0-0be7-4ec8-8ccd-8d42b229cb06")
+	)
+	(wire
+		(pts
+			(xy -48.26 116.84) (xy -48.26 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3474ada2-618c-4346-9197-baf259a95017")
 	)
 	(wire
 		(pts
@@ -13785,6 +16961,26 @@
 	)
 	(wire
 		(pts
+			(xy -66.04 162.56) (xy -66.04 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38426d78-798b-49f9-bacb-fdeb7097a75d")
+	)
+	(wire
+		(pts
+			(xy -21.59 119.38) (xy -21.59 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38a93a92-8bf6-4e28-81b8-79ee7b524df7")
+	)
+	(wire
+		(pts
 			(xy 276.86 115.57) (xy 284.48 115.57)
 		)
 		(stroke
@@ -13792,6 +16988,26 @@
 			(type default)
 		)
 		(uuid "39233895-439d-4975-b151-9a71f5538499")
+	)
+	(wire
+		(pts
+			(xy -25.4 186.69) (xy -25.4 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3945249f-fe1e-4dad-a6f7-1820b6d5437f")
+	)
+	(wire
+		(pts
+			(xy 203.2 212.09) (xy 203.2 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a1acbfc-1ac2-4b7a-a698-7e7b459edab8")
 	)
 	(wire
 		(pts
@@ -13863,6 +17079,16 @@
 		)
 		(uuid "3ce4c631-4e8b-4ee6-a520-34bf7b12880c")
 	)
+	(wire
+		(pts
+			(xy -27.94 121.92) (xy 2.54 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d207e8c-ffb8-4a2f-90c9-19d8c614e71b")
+	)
 	(polyline
 		(pts
 			(xy 163.83 105.41) (xy 237.49 105.41)
@@ -13875,6 +17101,16 @@
 	)
 	(wire
 		(pts
+			(xy -66.04 173.99) (xy -63.5 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d557bce-c66f-41c4-beb5-f504b855cf0f")
+	)
+	(wire
+		(pts
 			(xy 59.69 54.61) (xy 243.84 54.61)
 		)
 		(stroke
@@ -13882,6 +17118,16 @@
 			(type default)
 		)
 		(uuid "3d8571f7-688f-49ac-8d91-22508c277f45")
+	)
+	(wire
+		(pts
+			(xy -25.4 160.02) (xy 1.27 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e4314e5-5576-448e-8be1-79ac9711c231")
 	)
 	(polyline
 		(pts
@@ -13892,6 +17138,16 @@
 			(type dash)
 		)
 		(uuid "3ed2c840-383d-4cbd-bc3b-c4ea4c97b333")
+	)
+	(wire
+		(pts
+			(xy -5.08 194.31) (xy -1.27 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ee555c5-6dee-41ba-927f-60c0922f4ff6")
 	)
 	(wire
 		(pts
@@ -13955,6 +17211,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 -7.62) (xy 146.05 -7.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4112e484-177d-458c-99f6-63f51a24a5e2")
+	)
+	(wire
+		(pts
 			(xy 274.32 161.29) (xy 276.86 161.29)
 		)
 		(stroke
@@ -13972,6 +17238,16 @@
 			(type default)
 		)
 		(uuid "4160bbf7-ffff-4c5c-a647-5ee58ddecf06")
+	)
+	(wire
+		(pts
+			(xy 2.54 116.84) (xy -19.05 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "416a7845-74f2-49c2-b0d0-ad1c315308dd")
 	)
 	(wire
 		(pts
@@ -14125,7 +17401,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 147.32) (xy 31.75 147.32)
+			(xy 31.75 144.78) (xy 31.75 147.32)
 		)
 		(stroke
 			(width 0)
@@ -14165,6 +17441,16 @@
 	)
 	(wire
 		(pts
+			(xy -19.05 109.22) (xy -50.8 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47890f28-0b77-499f-b445-590faccf5fa6")
+	)
+	(wire
+		(pts
 			(xy 260.35 151.13) (xy 260.35 153.67)
 		)
 		(stroke
@@ -14182,6 +17468,16 @@
 			(type default)
 		)
 		(uuid "4882903d-f2ba-48ae-a0e0-50141c406476")
+	)
+	(wire
+		(pts
+			(xy 62.23 153.67) (xy 62.23 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48c51943-3b19-4cb0-9b84-319b34781f01")
 	)
 	(wire
 		(pts
@@ -14222,6 +17518,16 @@
 			(type default)
 		)
 		(uuid "4a496fc3-d383-4df5-a35a-91ef7dacf7ce")
+	)
+	(wire
+		(pts
+			(xy -21.59 116.84) (xy -27.94 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a50859b-870d-436a-b481-2f3eb744d029")
 	)
 	(wire
 		(pts
@@ -14345,7 +17651,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 154.94) (xy 74.93 151.13)
+			(xy 74.93 154.94) (xy 74.93 149.86)
 		)
 		(stroke
 			(width 0)
@@ -14395,16 +17701,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 138.43) (xy 31.75 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4dc4c481-ec0b-4c85-ad6b-5f57f17b6cdb")
-	)
-	(wire
-		(pts
 			(xy 179.07 171.45) (xy 179.07 180.34)
 		)
 		(stroke
@@ -14412,6 +17708,16 @@
 			(type solid)
 		)
 		(uuid "4e188430-12ef-4288-a8d1-b72020922c8e")
+	)
+	(wire
+		(pts
+			(xy -39.37 168.91) (xy -39.37 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ee9dca6-5e6b-4ffc-b44e-258f61bc80df")
 	)
 	(wire
 		(pts
@@ -14445,16 +17751,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 167.64) (xy 60.96 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "515370a1-abaa-4b86-97d8-dfae88cafec8")
-	)
-	(wire
-		(pts
 			(xy 176.53 118.11) (xy 171.45 118.11)
 		)
 		(stroke
@@ -14465,6 +17761,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 223.52) (xy 213.36 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52416a28-af60-4b9a-8fa2-ea17f3902efa")
+	)
+	(wire
+		(pts
 			(xy 185.42 87.63) (xy 185.42 95.25)
 		)
 		(stroke
@@ -14472,6 +17778,16 @@
 			(type default)
 		)
 		(uuid "524d7aa8-362f-459a-b2ae-4ca2a0b1612b")
+	)
+	(wire
+		(pts
+			(xy -1.27 191.77) (xy 2.54 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5265daab-7ce4-4e4d-99a3-ede893eb42fe")
 	)
 	(polyline
 		(pts
@@ -14515,6 +17831,16 @@
 	)
 	(wire
 		(pts
+			(xy -48.26 135.89) (xy 3.81 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "545a99aa-3745-4646-8975-b7bf528ba997")
+	)
+	(wire
+		(pts
 			(xy 67.31 85.09) (xy 67.31 119.38)
 		)
 		(stroke
@@ -14555,6 +17881,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 -7.62) (xy 154.94 -7.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56546bf4-1b99-4257-a43d-a726f11e7cd5")
+	)
+	(wire
+		(pts
 			(xy 278.13 57.15) (xy 280.67 57.15)
 		)
 		(stroke
@@ -14572,6 +17908,26 @@
 			(type default)
 		)
 		(uuid "57543893-39bf-4d83-b4e0-8d020b4a6d48")
+	)
+	(wire
+		(pts
+			(xy 35.56 171.45) (xy 59.69 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57558beb-304a-44db-beeb-8c526dac33ec")
+	)
+	(wire
+		(pts
+			(xy 35.56 166.37) (xy 40.64 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "575c8d91-b80c-45ba-9563-c83708032e99")
 	)
 	(wire
 		(pts
@@ -14655,26 +18011,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 139.7) (xy 64.77 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5923c0d5-2ca2-4f15-8ca6-7e88c7559923")
-	)
-	(wire
-		(pts
-			(xy 35.56 175.26) (xy 83.82 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59ee13a4-660e-47e2-a73a-01cfe11439e9")
-	)
-	(wire
-		(pts
 			(xy 325.12 109.22) (xy 325.12 111.76)
 		)
 		(stroke
@@ -14745,6 +18081,26 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 209.55) (xy 190.5 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cd35830-8df6-4ca7-a9fb-e8062adac4e4")
+	)
+	(wire
+		(pts
+			(xy 40.64 135.89) (xy 40.64 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e082912-6a7a-4772-9284-455a578f20c3")
+	)
+	(wire
+		(pts
 			(xy 273.05 57.15) (xy 278.13 57.15)
 		)
 		(stroke
@@ -14785,16 +18141,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 165.1) (xy 60.96 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f059fcf-8990-4db3-9058-7f232d9600e1")
-	)
-	(wire
-		(pts
 			(xy 22.86 121.92) (xy 40.64 121.92)
 		)
 		(stroke
@@ -14812,6 +18158,16 @@
 			(type default)
 		)
 		(uuid "5f8cf0a3-5039-4ac4-8310-e201f8c0505f")
+	)
+	(wire
+		(pts
+			(xy 187.96 212.09) (xy 187.96 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f8f6867-4142-42fc-aeea-bcdaee71f821")
 	)
 	(polyline
 		(pts
@@ -14905,7 +18261,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 135.89) (xy 72.39 147.32)
+			(xy 72.39 135.89) (xy 72.39 146.05)
 		)
 		(stroke
 			(width 0)
@@ -15005,7 +18361,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 170.18) (xy 35.56 170.18)
+			(xy 22.86 168.91) (xy 35.56 168.91)
 		)
 		(stroke
 			(width 0)
@@ -15052,6 +18408,16 @@
 			(type default)
 		)
 		(uuid "67320774-1745-4c89-bec7-2213f7bb7ecc")
+	)
+	(wire
+		(pts
+			(xy -27.94 173.99) (xy -25.4 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "676471d3-da17-47ce-b8e0-46ae3fd8f1b0")
 	)
 	(wire
 		(pts
@@ -15125,16 +18491,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 165.1) (xy 60.96 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a25c4e1-7129-430c-892b-6eecb6ffdb47")
-	)
-	(wire
-		(pts
 			(xy 153.67 99.06) (xy 153.67 104.14)
 		)
 		(stroke
@@ -15145,7 +18501,17 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 140.97) (xy 40.64 140.97)
+			(xy -21.59 119.38) (xy 2.54 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b5f69cf-78a1-4ab5-acd9-682245fce231")
+	)
+	(wire
+		(pts
+			(xy 31.75 135.89) (xy 40.64 135.89)
 		)
 		(stroke
 			(width 0)
@@ -15285,6 +18651,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 -10.16) (xy 163.83 -10.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72d04bd9-2d69-4736-9e96-59fcef985e85")
+	)
+	(wire
+		(pts
 			(xy 168.91 180.34) (xy 168.91 171.45)
 		)
 		(stroke
@@ -15292,6 +18668,16 @@
 			(type default)
 		)
 		(uuid "7309ecdf-cda8-4177-b1f2-678b44fa8480")
+	)
+	(wire
+		(pts
+			(xy -43.18 173.99) (xy -35.56 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73a97671-2322-469e-9a17-426e9350b1c2")
 	)
 	(wire
 		(pts
@@ -15345,6 +18731,16 @@
 	)
 	(wire
 		(pts
+			(xy -48.26 106.68) (xy -16.51 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76c03289-8813-4261-8aac-bf7247d77f46")
+	)
+	(wire
+		(pts
 			(xy 325.12 127) (xy 325.12 129.54)
 		)
 		(stroke
@@ -15352,6 +18748,16 @@
 			(type default)
 		)
 		(uuid "778b0e81-d70b-4705-ae45-b4c475c88dab")
+	)
+	(wire
+		(pts
+			(xy -35.56 186.69) (xy -63.5 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "784fb5fb-ca0c-4a92-b4d0-a9751a78ec8d")
 	)
 	(wire
 		(pts
@@ -15375,6 +18781,16 @@
 	)
 	(wire
 		(pts
+			(xy -50.8 109.22) (xy -50.8 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7990e527-42cd-4cd2-bcdd-e84832b933b1")
+	)
+	(wire
+		(pts
 			(xy 134.62 39.37) (xy 134.62 41.91)
 		)
 		(stroke
@@ -15382,16 +18798,6 @@
 			(type default)
 		)
 		(uuid "7aad0cca-fb50-4041-9a10-5380cb0860ac")
-	)
-	(wire
-		(pts
-			(xy 71.12 172.72) (xy 83.82 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ac1ccc5-26c5-4b73-8425-7bbec927bf24")
 	)
 	(wire
 		(pts
@@ -15412,6 +18818,16 @@
 			(type default)
 		)
 		(uuid "7b39b5a7-258f-4673-ac0e-a01164c5d9b1")
+	)
+	(wire
+		(pts
+			(xy 198.12 207.01) (xy 198.12 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b946d47-2042-40df-8f34-a38ec6629176")
 	)
 	(wire
 		(pts
@@ -15452,6 +18868,16 @@
 			(type default)
 		)
 		(uuid "7cabebb3-9ddf-4bd0-b9f6-6064187725e6")
+	)
+	(wire
+		(pts
+			(xy -27.94 189.23) (xy -27.94 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dd89744-5c35-43b9-8178-114841c6709c")
 	)
 	(wire
 		(pts
@@ -15535,6 +18961,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 212.09) (xy 187.96 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8118cd58-0c95-42c0-ba89-5d8e61ac5f91")
+	)
+	(wire
+		(pts
 			(xy 25.4 22.86) (xy 25.4 21.59)
 		)
 		(stroke
@@ -15542,26 +18978,6 @@
 			(type default)
 		)
 		(uuid "811f5389-c208-4640-ab1a-b454491bb330")
-	)
-	(wire
-		(pts
-			(xy 52.07 177.8) (xy 45.72 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81d12963-a4d7-4e49-a216-bafea05d7afb")
-	)
-	(wire
-		(pts
-			(xy 27.94 133.35) (xy 27.94 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82252aa2-20c0-462d-a0d8-e91e2e1a87f4")
 	)
 	(wire
 		(pts
@@ -15625,6 +19041,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 -17.78) (xy 157.48 -17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83e92e93-b0bf-4853-8cd3-1be73cfc4906")
+	)
+	(wire
+		(pts
 			(xy 203.2 33.02) (xy 203.2 40.64)
 		)
 		(stroke
@@ -15645,7 +19071,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 147.32) (xy 48.26 148.59)
+			(xy 48.26 146.05) (xy 48.26 147.32)
 		)
 		(stroke
 			(width 0)
@@ -15675,6 +19101,16 @@
 	)
 	(wire
 		(pts
+			(xy -1.27 168.91) (xy -1.27 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84e13fa7-cda3-4ce3-ba7a-c81c756a021a")
+	)
+	(wire
+		(pts
 			(xy 59.69 34.29) (xy 78.74 34.29)
 		)
 		(stroke
@@ -15682,6 +19118,16 @@
 			(type default)
 		)
 		(uuid "84e154cc-34e9-48ac-ab7e-fc52b3bc90d0")
+	)
+	(wire
+		(pts
+			(xy 35.56 144.78) (xy 35.56 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84f0e7d1-5824-4380-9c28-a6b51fd5ce71")
 	)
 	(wire
 		(pts
@@ -15795,6 +19241,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 140.97) (xy 35.56 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8962b6ab-e10a-4462-b6be-997de2f0691b")
+	)
+	(wire
+		(pts
 			(xy 295.91 69.85) (xy 307.34 69.85)
 		)
 		(stroke
@@ -15825,7 +19281,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 147.32) (xy 48.26 147.32)
+			(xy 49.53 146.05) (xy 48.26 146.05)
 		)
 		(stroke
 			(width 0)
@@ -15945,23 +19401,13 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 133.35) (xy 27.94 133.35)
+			(xy 59.69 171.45) (xy 73.66 171.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8d35ab15-0d9d-4703-ba19-77bc59b589d9")
-	)
-	(wire
-		(pts
-			(xy 40.64 172.72) (xy 40.64 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8eb98c56-17e4-4de6-a3e3-06dcfa392040")
+		(uuid "9015612a-9d5f-49dd-91e1-db6cdb4345a4")
 	)
 	(wire
 		(pts
@@ -15972,16 +19418,6 @@
 			(type default)
 		)
 		(uuid "9050328c-80d1-449f-94a8-27658961ba9d")
-	)
-	(wire
-		(pts
-			(xy 31.75 133.35) (xy 31.75 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9062d040-d808-4ac7-8942-b486ada894b3")
 	)
 	(wire
 		(pts
@@ -16035,6 +19471,16 @@
 	)
 	(wire
 		(pts
+			(xy -43.18 194.31) (xy -39.37 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93bbebe8-213b-4f82-a710-ac4a7caed668")
+	)
+	(wire
+		(pts
 			(xy 292.1 140.97) (xy 294.64 140.97)
 		)
 		(stroke
@@ -16042,6 +19488,16 @@
 			(type default)
 		)
 		(uuid "93ce1187-2487-4bd0-a52e-dd2deab40ce5")
+	)
+	(wire
+		(pts
+			(xy -27.94 199.39) (xy -25.4 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93dbfa61-a64e-4d53-805d-4e94bc6d291b")
 	)
 	(wire
 		(pts
@@ -16065,6 +19521,16 @@
 	)
 	(wire
 		(pts
+			(xy 1.27 166.37) (xy 2.54 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9528bbab-b430-4991-9547-fd6da466f646")
+	)
+	(wire
+		(pts
 			(xy 270.51 33.02) (xy 278.13 33.02)
 		)
 		(stroke
@@ -16072,16 +19538,6 @@
 			(type default)
 		)
 		(uuid "95aed042-4cef-4360-9184-83bbe2dcfbaa")
-	)
-	(wire
-		(pts
-			(xy 83.82 172.72) (xy 83.82 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9600911d-0df3-419b-8d4a-8d1432a7daf2")
 	)
 	(wire
 		(pts
@@ -16175,6 +19631,16 @@
 	)
 	(wire
 		(pts
+			(xy 2.54 189.23) (xy -27.94 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99925775-6af7-4b16-9e3e-e81767a512bf")
+	)
+	(wire
+		(pts
 			(xy 265.43 57.15) (xy 259.08 57.15)
 		)
 		(stroke
@@ -16192,6 +19658,16 @@
 			(type default)
 		)
 		(uuid "9add9d75-b2d6-4a3c-911a-12df0d567671")
+	)
+	(wire
+		(pts
+			(xy 78.74 171.45) (xy 83.82 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b508f65-633b-4d8a-b648-bab214195040")
 	)
 	(wire
 		(pts
@@ -16295,16 +19771,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 167.64) (xy 52.07 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f3bec68-505c-4910-ba46-f3a8b501544a")
-	)
-	(wire
-		(pts
 			(xy 276.86 157.48) (xy 276.86 161.29)
 		)
 		(stroke
@@ -16325,13 +19791,13 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 140.97) (xy 40.64 142.24)
+			(xy 52.07 166.37) (xy 59.69 166.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a08e53b7-d7cc-44c3-bf06-edb8cba4123a")
+		(uuid "9fcb0b4d-f116-4ce0-98af-8a58559dd479")
 	)
 	(wire
 		(pts
@@ -16342,16 +19808,6 @@
 			(type default)
 		)
 		(uuid "a09cb1c4-cc63-49c7-a35f-4b80c3ba2217")
-	)
-	(wire
-		(pts
-			(xy 52.07 176.53) (xy 52.07 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a09e4ce2-e28e-4a8a-afc0-8bfdea6be646")
 	)
 	(wire
 		(pts
@@ -16372,6 +19828,16 @@
 			(type default)
 		)
 		(uuid "a1b5d387-250c-4133-8981-7171716b4b80")
+	)
+	(wire
+		(pts
+			(xy 154.94 -7.62) (xy 154.94 -15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a22535d3-e3f8-4094-a694-dfa8126d04df")
 	)
 	(wire
 		(pts
@@ -16405,6 +19871,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 -15.24) (xy 123.19 -15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a33912bc-4f89-48bf-ba45-2e4de6116a25")
+	)
+	(wire
+		(pts
 			(xy 259.08 57.15) (xy 259.08 54.61)
 		)
 		(stroke
@@ -16432,6 +19908,36 @@
 			(type default)
 		)
 		(uuid "a5250ca6-8af3-47eb-ad8d-2213c3f2dc01")
+	)
+	(wire
+		(pts
+			(xy -63.5 160.02) (xy -36.83 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5931167-67a0-42bb-9c6a-2ff5e34b3304")
+	)
+	(wire
+		(pts
+			(xy -50.8 121.92) (xy -48.26 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5a0d598-70e5-4bbe-9c0d-c90ad383a73d")
+	)
+	(wire
+		(pts
+			(xy 40.64 163.83) (xy 53.34 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5bc0a73-d577-401e-b41b-1ba0a6367343")
 	)
 	(wire
 		(pts
@@ -16552,6 +20058,36 @@
 			(type default)
 		)
 		(uuid "a7d67cc0-d8a5-4e7e-8495-94b6be014f91")
+	)
+	(wire
+		(pts
+			(xy 3.81 138.43) (xy -5.08 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7f6cf50-730e-414f-a97a-14ac751fe834")
+	)
+	(wire
+		(pts
+			(xy -1.27 162.56) (xy -27.94 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a83b546a-b38e-4212-952c-559dd144ff54")
+	)
+	(wire
+		(pts
+			(xy -48.26 135.89) (xy -48.26 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa1523bf-ebca-4275-b4f5-d23beb2b70df")
 	)
 	(wire
 		(pts
@@ -16685,6 +20221,16 @@
 	)
 	(wire
 		(pts
+			(xy -39.37 162.56) (xy -66.04 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1331b25-be73-4193-90bf-240bcb0dc74a")
+	)
+	(wire
+		(pts
 			(xy 49.53 106.68) (xy 83.82 106.68)
 		)
 		(stroke
@@ -16695,7 +20241,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 153.67) (xy 48.26 154.94)
+			(xy 48.26 152.4) (xy 48.26 154.94)
 		)
 		(stroke
 			(width 0)
@@ -16715,6 +20261,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 212.09) (xy 217.17 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b35f031d-6160-4628-8a84-01c44a1bf849")
+	)
+	(wire
+		(pts
 			(xy 274.32 107.95) (xy 274.32 115.57)
 		)
 		(stroke
@@ -16722,6 +20278,16 @@
 			(type default)
 		)
 		(uuid "b3dec2f8-0d9d-45f5-b90a-14d699dc6fab")
+	)
+	(wire
+		(pts
+			(xy -3.81 171.45) (xy 2.54 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3fad446-0e02-4644-b131-3fc1fd80819a")
 	)
 	(wire
 		(pts
@@ -16742,6 +20308,16 @@
 			(type default)
 		)
 		(uuid "b510c987-0f72-445c-98c1-dcbec937dc0e")
+	)
+	(wire
+		(pts
+			(xy -27.94 162.56) (xy -27.94 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b530565f-0fe4-4b3e-9c6a-32ea56c120f1")
 	)
 	(wire
 		(pts
@@ -16842,16 +20418,6 @@
 			(type default)
 		)
 		(uuid "ba3b1317-4459-4574-bb1d-93e8421fb853")
-	)
-	(wire
-		(pts
-			(xy 60.96 167.64) (xy 72.39 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bab3431c-ede6-417b-8033-763748a11a9f")
 	)
 	(wire
 		(pts
@@ -16995,6 +20561,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 163.83) (xy 40.64 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf85bb34-7501-4cc8-8277-1e2d13c4df6f")
+	)
+	(wire
+		(pts
 			(xy 276.86 121.92) (xy 276.86 123.19)
 		)
 		(stroke
@@ -17005,6 +20581,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 163.83) (xy 62.23 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c038414c-a3b7-4d98-b399-5a904c1760a7")
+	)
+	(wire
+		(pts
 			(xy 325.12 86.36) (xy 326.39 86.36)
 		)
 		(stroke
@@ -17012,6 +20598,16 @@
 			(type default)
 		)
 		(uuid "c135ae49-8cb8-4605-868b-60aa3b330856")
+	)
+	(wire
+		(pts
+			(xy 198.12 207.01) (xy 193.04 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c178d964-badd-4364-b90e-ad8418e7d478")
 	)
 	(wire
 		(pts
@@ -17032,6 +20628,16 @@
 			(type default)
 		)
 		(uuid "c1b11207-7c0a-49b3-a41d-2fe677d5f3b8")
+	)
+	(wire
+		(pts
+			(xy 62.23 173.99) (xy 64.77 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c224f0bc-751c-4e31-bf47-c3228b79ccfe")
 	)
 	(wire
 		(pts
@@ -17105,6 +20711,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 133.35) (xy 31.75 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c41ccb8b-d62a-4275-bece-71abb2c124ab")
+	)
+	(wire
+		(pts
 			(xy 254 158.75) (xy 257.81 158.75)
 		)
 		(stroke
@@ -17112,6 +20728,16 @@
 			(type default)
 		)
 		(uuid "c480dba7-51ff-4a4f-9251-e48b2784c64a")
+	)
+	(wire
+		(pts
+			(xy 35.56 173.99) (xy 62.23 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c48371e4-5477-44f3-b0e0-01bd0a26f35f")
 	)
 	(wire
 		(pts
@@ -17175,6 +20801,16 @@
 	)
 	(wire
 		(pts
+			(xy -19.05 116.84) (xy -19.05 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7c330a4-0c3f-4805-9859-2a4b5d01347f")
+	)
+	(wire
+		(pts
 			(xy 217.17 80.01) (xy 205.74 80.01)
 		)
 		(stroke
@@ -17185,7 +20821,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 139.7) (xy 74.93 139.7)
+			(xy 64.77 138.43) (xy 74.93 138.43)
 		)
 		(stroke
 			(width 0)
@@ -17212,6 +20848,16 @@
 			(type default)
 		)
 		(uuid "ca56e1ad-54bf-4df5-a4f7-99f5d61d0de9")
+	)
+	(wire
+		(pts
+			(xy -63.5 168.91) (xy -63.5 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb2a1c2f-3411-4684-adc5-a3c7bbcadd1f")
 	)
 	(wire
 		(pts
@@ -17355,13 +21001,23 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 152.4) (xy 40.64 154.94)
+			(xy 40.64 151.13) (xy 40.64 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d2c5faa4-eb25-4e3c-895b-15d004facd41")
+	)
+	(wire
+		(pts
+			(xy 200.66 205.74) (xy 200.66 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2d14c7f-f964-498c-82f6-7e1548e8f488")
 	)
 	(wire
 		(pts
@@ -17372,6 +21028,16 @@
 			(type default)
 		)
 		(uuid "d31a4f46-9ad8-46a3-96d1-2975da261b8c")
+	)
+	(wire
+		(pts
+			(xy 83.82 171.45) (xy 83.82 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d327f9f8-77cd-4455-95f2-8e24c7e7ac0e")
 	)
 	(wire
 		(pts
@@ -17435,6 +21101,26 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 162.56) (xy 40.64 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5d4cc29-550a-4438-9968-0ae8fe638e4b")
+	)
+	(wire
+		(pts
+			(xy -5.08 173.99) (xy 2.54 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5ed965a-6ac4-40d3-ae09-d18b0e8265dd")
+	)
+	(wire
+		(pts
 			(xy 341.63 115.57) (xy 341.63 138.43)
 		)
 		(stroke
@@ -17455,6 +21141,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 137.16) (xy 64.77 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d68b46d9-e1fa-4f3b-a3c8-aa5e10ad20f5")
+	)
+	(wire
+		(pts
 			(xy 269.24 142.24) (xy 260.35 142.24)
 		)
 		(stroke
@@ -17472,16 +21168,6 @@
 			(type default)
 		)
 		(uuid "d6febbb6-3edd-4ef4-89b9-caa142ed7f14")
-	)
-	(wire
-		(pts
-			(xy 71.12 165.1) (xy 83.82 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d70bfdec-de0f-45e5-9452-2cd5d12b83b9")
 	)
 	(wire
 		(pts
@@ -17523,16 +21209,6 @@
 		)
 		(uuid "d8d951a2-b425-4306-8a57-0f20ce32857f")
 	)
-	(wire
-		(pts
-			(xy 63.5 172.72) (xy 60.96 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8f24303-7e52-49a9-9e82-8d60c3aaa009")
-	)
 	(polyline
 		(pts
 			(xy 91.44 12.7) (xy 91.44 46.99)
@@ -17562,6 +21238,16 @@
 			(type default)
 		)
 		(uuid "da862bae-4511-4bb9-b18d-fa60a2737feb")
+	)
+	(wire
+		(pts
+			(xy -39.37 191.77) (xy -35.56 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da8977a6-f299-45ca-ac79-69c576c24056")
 	)
 	(wire
 		(pts
@@ -17745,6 +21431,16 @@
 	)
 	(wire
 		(pts
+			(xy -63.5 186.69) (xy -63.5 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1359e64-3a86-4c09-b334-11a9e476fd16")
+	)
+	(wire
+		(pts
 			(xy 105.41 102.87) (xy 105.41 104.14)
 		)
 		(stroke
@@ -17752,6 +21448,16 @@
 			(type default)
 		)
 		(uuid "e1c71a89-4e45-4a56-a6ef-342af5f92d5c")
+	)
+	(wire
+		(pts
+			(xy -3.81 168.91) (xy -3.81 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1e76853-f138-4a3b-aea6-d79394ca4fa8")
 	)
 	(wire
 		(pts
@@ -17775,7 +21481,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 175.26) (xy 35.56 175.26)
+			(xy 22.86 173.99) (xy 35.56 173.99)
 		)
 		(stroke
 			(width 0)
@@ -17792,6 +21498,16 @@
 			(type default)
 		)
 		(uuid "e2df2a45-3811-4210-89e0-9a66f3cb9430")
+	)
+	(wire
+		(pts
+			(xy 213.36 209.55) (xy 208.28 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2f12632-8a00-4eb6-9156-6e11f332a7c2")
 	)
 	(wire
 		(pts
@@ -17852,6 +21568,16 @@
 			(type solid)
 		)
 		(uuid "e51d2889-0578-4e1b-8d5d-96edfa86eda9")
+	)
+	(wire
+		(pts
+			(xy -16.51 106.68) (xy -16.51 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5dfbe72-48da-4723-84c9-1287f412674b")
 	)
 	(wire
 		(pts
@@ -17925,16 +21651,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 133.35) (xy 31.75 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9d533a2-a9f0-4446-a403-293bbf0aa39c")
-	)
-	(wire
-		(pts
 			(xy 317.5 83.82) (xy 325.12 83.82)
 		)
 		(stroke
@@ -17962,6 +21678,16 @@
 			(type default)
 		)
 		(uuid "ea3bc2c5-d455-4902-9ea8-d5ef5f6208e3")
+	)
+	(wire
+		(pts
+			(xy -36.83 160.02) (xy -36.83 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea3f6dbe-0be9-4f8d-8647-2a3040237ce8")
 	)
 	(polyline
 		(pts
@@ -18015,6 +21741,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 223.52) (xy 193.04 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb8a2620-5e7f-488c-ac03-dfcb1f8b9ef0")
+	)
+	(wire
+		(pts
 			(xy 31.75 154.94) (xy 35.56 154.94)
 		)
 		(stroke
@@ -18035,7 +21771,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 139.7) (xy 80.01 146.05)
+			(xy 80.01 138.43) (xy 80.01 144.78)
 		)
 		(stroke
 			(width 0)
@@ -18052,6 +21788,16 @@
 			(type default)
 		)
 		(uuid "eccaf311-8e78-47df-b966-fd4e453c044f")
+	)
+	(wire
+		(pts
+			(xy 152.4 -5.08) (xy 163.83 -5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ece181a8-40ef-4ca3-9ea3-28f8001f3f5d")
 	)
 	(wire
 		(pts
@@ -18082,6 +21828,16 @@
 			(type default)
 		)
 		(uuid "edcf9694-34f1-4ab3-a9c0-9380db12f359")
+	)
+	(wire
+		(pts
+			(xy -1.27 168.91) (xy 2.54 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee1f12c3-ce2e-4718-bfbc-a163c895265f")
 	)
 	(wire
 		(pts
@@ -18135,6 +21891,16 @@
 	)
 	(wire
 		(pts
+			(xy -5.08 138.43) (xy -5.08 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efad6696-bb05-425e-ac62-3fac91f376d6")
+	)
+	(wire
+		(pts
 			(xy 309.88 83.82) (xy 309.88 87.63)
 		)
 		(stroke
@@ -18145,13 +21911,13 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 144.78) (xy 27.94 144.78)
+			(xy 187.96 226.06) (xy 193.04 226.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f1cca4c7-c559-428e-98bb-a2cf563772e7")
+		(uuid "f12b8e05-f768-4b27-bfd3-880bb7e3d738")
 	)
 	(wire
 		(pts
@@ -18162,6 +21928,16 @@
 			(type default)
 		)
 		(uuid "f1e48cc6-788d-468f-89f0-1c69c644a73a")
+	)
+	(wire
+		(pts
+			(xy 62.23 163.83) (xy 62.23 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2bc31f8-3940-4d7e-9381-57bb8685b8a7")
 	)
 	(polyline
 		(pts
@@ -18185,6 +21961,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 -5.08) (xy 152.4 -7.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2f51559-94fe-48a7-a90b-c626c75af84d")
+	)
+	(wire
+		(pts
 			(xy 292.1 146.05) (xy 292.1 163.83)
 		)
 		(stroke
@@ -18192,6 +21978,16 @@
 			(type default)
 		)
 		(uuid "f305cd0d-89e3-4c73-b748-c9d1564a080e")
+	)
+	(wire
+		(pts
+			(xy -1.27 194.31) (xy -1.27 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f32d92b1-de78-464c-a7d1-da3e00702600")
 	)
 	(wire
 		(pts
@@ -18235,6 +22031,26 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 152.4) (xy 35.56 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5b87464-7733-4b89-a127-5ccc192810e5")
+	)
+	(wire
+		(pts
+			(xy 40.64 166.37) (xy 44.45 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6065d16-c4d6-4727-b958-69360aa5c094")
+	)
+	(wire
+		(pts
 			(xy 66.04 67.31) (xy 59.69 67.31)
 		)
 		(stroke
@@ -18272,6 +22088,26 @@
 			(type default)
 		)
 		(uuid "f6feaa29-b3c3-468a-b4c3-3eab3f426aeb")
+	)
+	(wire
+		(pts
+			(xy 146.05 -2.54) (xy 163.83 -2.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f74d0507-cbf3-4c1c-8283-26a7d30abe18")
+	)
+	(wire
+		(pts
+			(xy 193.04 207.01) (xy 193.04 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f77a9c2b-4421-4176-a16a-b421718c39f9")
 	)
 	(wire
 		(pts
@@ -18335,6 +22171,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 168.91) (xy 83.82 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa8abf27-6d27-4c66-95b3-d015bb742391")
+	)
+	(wire
+		(pts
 			(xy 325.12 149.86) (xy 325.12 152.4)
 		)
 		(stroke
@@ -18382,6 +22228,16 @@
 			(type default)
 		)
 		(uuid "fb4e7351-d265-4999-adf6-bc7596c21cf3")
+	)
+	(wire
+		(pts
+			(xy 74.93 138.43) (xy 74.93 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb711aa7-1f4c-49f6-b586-72bb69349c08")
 	)
 	(wire
 		(pts
@@ -18455,13 +22311,13 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 172.72) (xy 60.96 170.18)
+			(xy 2.54 186.69) (xy -25.4 186.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fcb4f52a-a6cb-4ca0-970a-4c8a2c0f3942")
+		(uuid "fcc126b8-720f-4cbb-bf3e-96630fa8238f")
 	)
 	(wire
 		(pts
@@ -18492,6 +22348,16 @@
 			(type dash)
 		)
 		(uuid "fd34aa56-ded2-4e97-965a-a39457716f0c")
+	)
+	(wire
+		(pts
+			(xy 59.69 166.37) (xy 59.69 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd37c1f9-18dd-4ff9-959b-f7ef3cf962f5")
 	)
 	(polyline
 		(pts
@@ -18525,16 +22391,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 163.83) (xy 83.82 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe1ad3bd-92cc-4e1c-8cc9-a77278095945")
-	)
-	(wire
-		(pts
 			(xy 119.38 162.56) (xy 119.38 158.75)
 		)
 		(stroke
@@ -18552,16 +22408,6 @@
 			(type default)
 		)
 		(uuid "fe6d9604-2924-4f38-950b-a31e8a281973")
-	)
-	(wire
-		(pts
-			(xy 35.56 167.64) (xy 52.07 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fec2ae03-3539-4fc7-9da2-1b1336bf787c")
 	)
 	(wire
 		(pts
@@ -18594,7 +22440,7 @@
 		(uuid "08da8f18-02c3-4a28-a400-670f01755980")
 	)
 	(label "LED_W+"
-		(at 30.48 144.78 0)
+		(at 31.75 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18644,7 +22490,7 @@
 		(uuid "2056f16f-2d4a-4f35-8a56-49ab69eeef16")
 	)
 	(label "LED_W-"
-		(at 36.83 140.97 0)
+		(at 31.75 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18753,6 +22599,16 @@
 		)
 		(uuid "7255cbd1-8d38-4545-be9a-7fc5488ef942")
 	)
+	(label "LED_W-"
+		(at -5.08 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a3d5243-a042-4954-a3a8-694abcaa153c")
+	)
 	(label "LED_Red"
 		(at 67.31 102.87 90)
 		(effects
@@ -18854,7 +22710,7 @@
 		(uuid "a7035c1b-863b-4bbf-a32a-6ebba2814e2c")
 	)
 	(label "LED_W_Driver"
-		(at 48.26 147.32 270)
+		(at 48.26 146.05 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18922,6 +22778,16 @@
 			(justify left bottom)
 		)
 		(uuid "c38f28b6-5bd4-4cf9-b273-1e7b230f6b42")
+	)
+	(label "LED_W+"
+		(at -5.08 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c6d279b0-4326-412d-9831-cdd4f0fe85dd")
 	)
 	(label "L2'"
 		(at 325.12 124.46 0)
@@ -19499,6 +23365,30 @@
 			)
 		)
 	)
+	(global_label "I2C_SDI"
+		(shape bidirectional)
+		(at 40.64 173.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3fc3ce15-58e3-494b-bc9f-5fca45f4e927")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.0597 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "SPI_MOSI"
 		(shape input)
 		(at 184.15 74.93 180)
@@ -19607,7 +23497,7 @@
 	)
 	(global_label "I2C_SCK"
 		(shape bidirectional)
-		(at 72.39 170.18 0)
+		(at 40.64 171.45 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -19617,7 +23507,7 @@
 		)
 		(uuid "7012658f-8f58-414f-aa4e-b3714db42da6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.4749 170.18 0)
+			(at 51.7249 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20120,30 +24010,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-	)
-	(global_label "I2C_SDI"
-		(shape bidirectional)
-		(at 72.39 167.64 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f035221a-8704-403b-baf9-f9bb305c53e8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 82.8097 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -21121,7 +24987,8 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 67.31 165.1 270)
+		(at 57.15 163.83 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21131,7 +24998,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006028ab59")
 		(property "Reference" "R21"
-			(at 67.31 162.56 90)
+			(at 62.23 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21141,7 +25008,8 @@
 			)
 		)
 		(property "Value" "4k7"
-			(at 67.31 167.64 90)
+			(at 57.15 166.37 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21151,7 +25019,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 67.31 163.322 90)
+			(at 57.15 162.052 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21162,7 +25030,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 165.1 0)
+			(at 57.15 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21173,7 +25041,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 67.31 165.1 0)
+			(at 57.15 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21183,7 +25051,7 @@
 			)
 		)
 		(property "Source" ""
-			(at 67.31 165.1 90)
+			(at 57.15 163.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21194,7 +25062,7 @@
 			)
 		)
 		(property "JLC Assembly" "true"
-			(at 67.31 165.1 90)
+			(at 57.15 163.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21221,7 +25089,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 67.31 172.72 270)
+		(at 48.26 166.37 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21231,7 +25099,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000060296f1c")
 		(property "Reference" "R22"
-			(at 67.31 175.26 90)
+			(at 43.688 167.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21241,7 +25109,7 @@
 			)
 		)
 		(property "Value" "4k7"
-			(at 67.31 170.18 90)
+			(at 52.578 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21251,7 +25119,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 67.31 170.942 90)
+			(at 48.26 168.148 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21262,7 +25130,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 172.72 0)
+			(at 48.26 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21273,7 +25141,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 67.31 172.72 0)
+			(at 48.26 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21283,7 +25151,7 @@
 			)
 		)
 		(property "Source" ""
-			(at 67.31 172.72 90)
+			(at 48.26 166.37 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21294,7 +25162,7 @@
 			)
 		)
 		(property "JLC Assembly" "true"
-			(at 67.31 172.72 90)
+			(at 48.26 166.37 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23049,8 +26917,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 17.78 172.72 0)
-		(mirror x)
+		(at 17.78 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23060,7 +26927,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000060bda454")
 		(property "Reference" "J22"
-			(at 20.5232 179.8574 0)
+			(at 20.5232 161.7726 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23071,7 +26938,7 @@
 			)
 		)
 		(property "Value" "JST_PH_B4B-PH-K"
-			(at 20.5232 177.5206 0)
+			(at 20.5232 164.1094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23082,7 +26949,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
-			(at 17.78 172.72 0)
+			(at 17.78 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23093,7 +26960,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 17.78 172.72 0)
+			(at 17.78 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23104,7 +26971,7 @@
 			)
 		)
 		(property "Description" "I²C 1"
-			(at 20.574 164.338 0)
+			(at 20.574 177.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23114,7 +26981,7 @@
 			)
 		)
 		(property "LCSC Part" "C131334"
-			(at 17.78 172.72 0)
+			(at 17.78 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23125,7 +26992,7 @@
 			)
 		)
 		(property "Source" "LCSC"
-			(at 17.78 172.72 0)
+			(at 17.78 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24649,8 +28516,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 30.48 172.72 0)
-		(mirror x)
+		(at 30.48 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24660,7 +28526,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061878125")
 		(property "Reference" "J21"
-			(at 33.2232 179.8574 0)
+			(at 33.2232 161.7726 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24671,7 +28537,7 @@
 			)
 		)
 		(property "Value" "JST_PH_B4B-PH-K"
-			(at 33.2232 177.5206 0)
+			(at 33.2232 164.1094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24682,7 +28548,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
-			(at 30.48 172.72 0)
+			(at 30.48 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24693,7 +28559,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 172.72 0)
+			(at 30.48 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24704,7 +28570,7 @@
 			)
 		)
 		(property "Description" "I²C 2"
-			(at 33.274 164.338 0)
+			(at 33.274 177.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24714,7 +28580,7 @@
 			)
 		)
 		(property "LCSC Part" "C131334"
-			(at 30.48 172.72 0)
+			(at 30.48 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24725,7 +28591,7 @@
 			)
 		)
 		(property "Source" "LCSC"
-			(at 30.48 172.72 0)
+			(at 30.48 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24954,158 +28820,6 @@
 			(project "Geckocontroller"
 				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
 					(reference "R43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 83.82 163.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-0000618dbada")
-		(property "Reference" "#PWR0109"
-			(at 83.82 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 80.01 162.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 83.82 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 83.82 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2dc389d0-d2f3-467e-b2de-8dedc36c4c80")
-		)
-		(instances
-			(project "Geckocontroller"
-				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
-					(reference "#PWR0109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 40.64 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-0000619104ab")
-		(property "Reference" "#PWR0110"
-			(at 40.64 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 36.83 179.832 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 40.64 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 40.64 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e0bdc429-5ccf-4483-9efe-e61a6a249659")
-		)
-		(instances
-			(project "Geckocontroller"
-				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
-					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -32026,8 +35740,8 @@
 				)
 			)
 		)
-		(property "Description" "Load Cell Connector"
-			(at 185.674 193.294 90)
+		(property "Description" "Load Cell"
+			(at 191.008 193.548 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32686,6 +36400,202 @@
 		)
 	)
 	(symbol
+		(lib_id "fraxinas:SP1112-P4")
+		(at -53.34 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d5c7bea-61cc-46d8-b20a-dc0d5e71b21a")
+		(property "Reference" "Conn22"
+			(at -53.34 180.975 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1112/P4"
+			(at -53.34 182.88 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -53.34 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -53.34 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "I²C 2"
+			(at -53.34 184.785 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366898"
+			(at -53.34 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "a2910d0f-9c9d-4010-97d6-bf910c5f3928")
+		)
+		(pin "1"
+			(uuid "0ead4395-d024-44f7-8407-59af9d7c6cf3")
+		)
+		(pin "4"
+			(uuid "541b7def-2361-4e0f-b808-6edc882cda4a")
+		)
+		(pin "2"
+			(uuid "950554e3-a622-4610-865d-b313c289e9d1")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Conn22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "fraxinas:SP1110-S5")
+		(at 234.95 222.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0fab24eb-acf3-420b-bd87-3e91441bde4c")
+		(property "Reference" "Plug60"
+			(at 234.95 209.804 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1110/S5"
+			(at 234.95 211.709 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at 234.95 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Weipu SP11 cable plug, 5 female contacts, front view"
+			(at 234.95 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366895"
+			(at 234.95 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "170186c2-2279-4f98-9684-35220683e352")
+		)
+		(pin "4"
+			(uuid "ef6ac697-1dc6-4d0a-a56f-53a0f78ad88d")
+		)
+		(pin "1"
+			(uuid "c1fab42a-c882-4df3-97aa-97c770ae0640")
+		)
+		(pin "3"
+			(uuid "e1778266-7f2a-442f-bd23-66e9a24469f7")
+		)
+		(pin "5"
+			(uuid "0af50962-647d-4b46-9086-c7fb6aae3ee3")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Plug60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Relay_SolidState:FOD4208")
 		(at 288.29 80.01 0)
 		(unit 1)
@@ -32803,7 +36713,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 48.26 151.13 0)
+		(at 48.26 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32813,7 +36723,7 @@
 		(dnp no)
 		(uuid "187814f5-1d6a-47a4-a5cd-6b6358b31632")
 		(property "Reference" "R15"
-			(at 49.022 151.384 0)
+			(at 49.022 150.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32824,7 +36734,7 @@
 			)
 		)
 		(property "Value" "12k"
-			(at 49.276 153.162 0)
+			(at 49.276 151.892 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32835,7 +36745,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 48.26 151.13 0)
+			(at 48.26 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32846,7 +36756,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 151.13 0)
+			(at 48.26 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32857,7 +36767,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 48.26 151.13 0)
+			(at 48.26 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32868,7 +36778,7 @@
 			)
 		)
 		(property "Source" ""
-			(at 48.26 151.13 0)
+			(at 48.26 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32879,7 +36789,7 @@
 			)
 		)
 		(property "JLC Assembly" "true"
-			(at 48.26 151.13 0)
+			(at 48.26 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33042,7 +36952,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 80.01 148.59 0)
+		(at 80.01 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33052,7 +36962,7 @@
 		(dnp no)
 		(uuid "1f152760-fdda-47d9-9649-807ad0b6ac82")
 		(property "Reference" "C13"
-			(at 80.01 146.05 0)
+			(at 80.01 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33063,7 +36973,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 80.01 151.13 0)
+			(at 80.01 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33074,7 +36984,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 80.01 148.59 0)
+			(at 80.01 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33085,7 +36995,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 148.59 0)
+			(at 80.01 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33096,7 +37006,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 80.01 148.59 0)
+			(at 80.01 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33107,7 +37017,7 @@
 			)
 		)
 		(property "Source" ""
-			(at 80.01 148.59 0)
+			(at 80.01 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33118,7 +37028,7 @@
 			)
 		)
 		(property "JLC Assembly" "true"
-			(at 80.01 148.59 0)
+			(at 80.01 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33144,31 +37054,31 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Audio:NC5FAH")
-		(at 379.73 24.13 0)
+		(lib_id "fraxinas:SP1112-S4")
+		(at -38.1 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "26c1cad7-17ee-4925-ae4d-6da52326699b")
-		(property "Reference" "Conn50"
-			(at 379.73 13.97 0)
+		(fields_autoplaced yes)
+		(uuid "217cefdb-5f84-4076-837a-5fa97b0d99db")
+		(property "Reference" "Conn11"
+			(at -38.1 128.905 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "CAZN M12-P5A-GPFM12"
-			(at 379.73 16.51 0)
-			(hide yes)
+		(property "Value" "SP1112/S4"
+			(at -38.1 130.81 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33176,111 +37086,95 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 379.73 24.13 0)
+			(at -38.1 119.38 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 379.73 24.13 0)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -38.1 119.38 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Load Cell Plug (F)"
-			(at 378.714 34.29 0)
+		(property "Description" "Scenic light"
+			(at -38.1 132.715 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part" ""
-			(at 379.73 24.13 0)
+		(property "LCSC Part" "C5366890"
+			(at -38.1 119.38 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Source" ""
-			(at 379.73 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "G"
-			(uuid "9c71bd5d-255c-42eb-9441-fc62b8be81e6")
-		)
-		(pin "4"
-			(uuid "34cb6fe2-1561-4f20-bbf1-af916f987f6d")
-		)
-		(pin "5"
-			(uuid "e0ced92f-e90a-4eaa-af9e-8721e0ebc85c")
-		)
-		(pin "3"
-			(uuid "b9b21d12-fc6b-40f3-b60e-64d10c0e017f")
 		)
 		(pin "2"
-			(uuid "728ea16c-044b-44a8-8109-e73176e9c830")
+			(uuid "99b957ca-a99b-4a5f-b56d-1d17db20db3d")
+		)
+		(pin "4"
+			(uuid "1effcb36-cb2a-485c-bbab-3b02d41b4167")
+		)
+		(pin "3"
+			(uuid "c015d783-51ae-4eac-bccd-06ebaafd5eb1")
 		)
 		(pin "1"
-			(uuid "3438c72d-aaa7-487d-909e-3afc5a07d578")
+			(uuid "e613c4fe-a2b9-4b53-af2e-2009abcc50dd")
 		)
 		(instances
 			(project "Geckocontroller"
 				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
-					(reference "Conn50")
+					(reference "Conn11")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Audio:NC5MAH")
-		(at 402.59 24.13 0)
+		(lib_id "fraxinas:SP1112-S4")
+		(at 135.89 -5.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "281906d6-7e7d-403e-b559-ec07664722a3")
-		(property "Reference" "Conn51"
-			(at 402.59 13.97 0)
+		(fields_autoplaced yes)
+		(uuid "2a89a14c-0270-4ba3-bc17-b9de18358fc5")
+		(property "Reference" "Conn40"
+			(at 135.89 4.445 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "CAZN M12-P5A-GPFM12"
-			(at 402.59 16.764 0)
+		(property "Value" "SP1112/S4"
+			(at 135.89 6.35 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33288,81 +37182,64 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 402.59 24.13 0)
+			(at 135.89 -5.08 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 402.59 24.13 0)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at 135.89 -5.08 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Load Cell Receptacle (M)"
-			(at 402.59 34.544 0)
+		(property "Description" "Fan"
+			(at 135.89 8.255 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part" "M12-P5A-GPFM12"
-			(at 402.59 24.13 0)
+		(property "LCSC Part" "C5366890"
+			(at 135.89 -5.08 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Source" ""
-			(at 402.59 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "10a3baee-5b6a-467f-bc0b-766e5dfa47de")
-		)
-		(pin "5"
-			(uuid "b912820c-0ff5-4e7d-90a3-4a924e397c5a")
-		)
-		(pin "3"
-			(uuid "71673d7d-e4d9-434e-8732-8d79f93c3140")
-		)
-		(pin "G"
-			(uuid "94b4a80c-4eaf-4d56-b7a8-d89b1dc072fb")
 		)
 		(pin "2"
-			(uuid "0c4a9ec7-1ca6-45b2-b101-743059ac56f8")
+			(uuid "7233727a-60c2-4ef3-ab0c-edfa7b59bc5f")
+		)
+		(pin "4"
+			(uuid "affd0de3-441c-4fb4-a0ff-d09e7a9dff3e")
+		)
+		(pin "3"
+			(uuid "0273b4db-a13f-4f67-aa03-a97ea7e3406c")
 		)
 		(pin "1"
-			(uuid "ac1054a1-8b39-4d44-b625-299b8988ed60")
+			(uuid "4be0c809-815f-4a61-98c2-0fa93e838867")
 		)
 		(instances
 			(project "Geckocontroller"
 				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
-					(reference "Conn51")
+					(reference "Conn40")
 					(unit 1)
 				)
 			)
@@ -33478,6 +37355,102 @@
 		)
 	)
 	(symbol
+		(lib_id "fraxinas:SP1112-P4")
+		(at -15.24 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2eaa3509-d12a-4685-a4ef-0617562cfa5f")
+		(property "Reference" "Conn21"
+			(at -15.24 180.975 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1112/P4"
+			(at -15.24 182.88 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -15.24 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -15.24 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "I²C 1"
+			(at -15.24 184.785 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366898"
+			(at -15.24 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "45535d4e-4b92-487a-abb9-e5c6caaa839e")
+		)
+		(pin "1"
+			(uuid "4afd01f7-06b5-4be9-9dee-72aa6ad81ad0")
+		)
+		(pin "4"
+			(uuid "d8636011-8c86-4970-bbb0-4d1ea99cd135")
+		)
+		(pin "2"
+			(uuid "463495f1-9f33-459b-9913-634a7be03de6")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Conn21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 201.93 162.56 90)
 		(unit 1)
@@ -33579,6 +37552,98 @@
 			(project ""
 				(path "/d954f204-60e6-4548-9bf3-1b31f3f05db1"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x05_Socket")
+		(at 203.2 200.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "310f1c07-56a0-4d2b-a824-6e0817921d39")
+		(property "Reference" "J60_1"
+			(at 203.1999 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04_Socket"
+			(at 205.7399 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated"
+			(at 203.2 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a12dd0a-0484-49ed-8ca1-0e941dd075dc")
+		)
+		(pin "4"
+			(uuid "b84bdb58-a561-48df-b525-b4b2b959da11")
+		)
+		(pin "3"
+			(uuid "ae4ce110-e002-4d03-a33f-1e0df1e8fc32")
+		)
+		(pin "2"
+			(uuid "a84175e5-98e1-460c-8337-fdaf91d2d902")
+		)
+		(pin "5"
+			(uuid "a129f0e6-6508-4f4e-b80f-ef56b23aecab")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "J60_1")
 					(unit 1)
 				)
 			)
@@ -33931,7 +37996,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_GDS")
-		(at 43.18 147.32 0)
+		(at 43.18 146.05 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -33942,7 +38007,7 @@
 		(dnp no)
 		(uuid "39d11d2b-d489-4138-9f1b-8fd3cc4bdc97")
 		(property "Reference" "Q14"
-			(at 44.45 152.4 0)
+			(at 44.704 150.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33953,7 +38018,7 @@
 			)
 		)
 		(property "Value" "AOD442"
-			(at 48.514 143.51 0)
+			(at 48.514 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33964,7 +38029,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 38.1 144.78 0)
+			(at 38.1 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33975,7 +38040,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 147.32 0)
+			(at 43.18 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33986,7 +38051,7 @@
 			)
 		)
 		(property "Description" "N-MOSFET transistor, gate/drain/source"
-			(at 43.18 147.32 0)
+			(at 43.18 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33997,7 +38062,7 @@
 			)
 		)
 		(property "LCSC Part" "C87617"
-			(at 43.18 147.32 0)
+			(at 43.18 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34008,7 +38073,7 @@
 			)
 		)
 		(property "Source" "LCSC"
-			(at 43.18 147.32 0)
+			(at 43.18 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34114,7 +38179,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 52.07 147.32 90)
+		(at 52.07 146.05 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34124,7 +38189,7 @@
 		(dnp no)
 		(uuid "3e91b369-8ec3-4dbc-a8d9-ca1e3257681d")
 		(property "Reference" "R16"
-			(at 50.292 143.764 90)
+			(at 50.292 142.494 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34135,7 +38200,7 @@
 			)
 		)
 		(property "Value" "22R"
-			(at 50.292 145.542 90)
+			(at 50.292 144.272 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34146,7 +38211,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 52.07 147.32 0)
+			(at 52.07 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34157,7 +38222,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 147.32 0)
+			(at 52.07 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34168,7 +38233,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 52.07 147.32 0)
+			(at 52.07 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34179,7 +38244,7 @@
 			)
 		)
 		(property "Source" ""
-			(at 52.07 147.32 90)
+			(at 52.07 146.05 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34190,7 +38255,7 @@
 			)
 		)
 		(property "JLC Assembly" "true"
-			(at 52.07 147.32 90)
+			(at 52.07 146.05 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34573,8 +38638,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 7.62 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4ec7835f-9aac-4fbf-a6d5-03dce3552e2f")
+		(property "Reference" "J11_1"
+			(at 8.89 116.8399 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04_Socket"
+			(at 8.89 119.3799 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 7.62 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 7.62 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "JST_XH_B4B-XH-A_1x04_P2.50mm Plug"
+			(at 7.62 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34ec3a62-15cd-4c86-8071-c8ffcc15d7bf")
+		)
+		(pin "4"
+			(uuid "c44c4c93-fe1b-4204-b078-6b7a7809b2bd")
+		)
+		(pin "3"
+			(uuid "b3f6ad88-3182-4b99-88c9-fb1debb364a1")
+		)
+		(pin "2"
+			(uuid "cc488db0-3ead-4a3e-bc81-fc9d89dcf2c0")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "J11_1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "fraxinas:WAGO-2604-1102")
-		(at 21.59 135.89 180)
+		(at 21.59 138.43 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34584,7 +38740,7 @@
 		(dnp no)
 		(uuid "4ee7f42b-81ff-4186-b50e-2bb82bf9fffc")
 		(property "Reference" "J13"
-			(at 23.6728 127.635 0)
+			(at 23.6728 146.685 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34595,7 +38751,7 @@
 			)
 		)
 		(property "Value" "WAGO-2601-3102"
-			(at 17.526 134.366 90)
+			(at 17.526 139.954 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34607,7 +38763,7 @@
 			)
 		)
 		(property "Footprint" "Fraxinas:WAGO-2601-3102"
-			(at 21.59 135.89 0)
+			(at 21.59 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34618,7 +38774,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.reichelt.de/de/de/shop/produkt/leiterplattenklemme_mit_hebel_1_5_mm_rm_3_5_mm_2-polig-372628"
-			(at 21.59 135.89 0)
+			(at 21.59 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34629,7 +38785,7 @@
 			)
 		)
 		(property "Description" "LED out"
-			(at 17.526 137.414 90)
+			(at 17.526 136.906 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34639,7 +38795,7 @@
 			)
 		)
 		(property "Source" "Reichelt"
-			(at 21.59 135.89 0)
+			(at 21.59 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34665,6 +38821,168 @@
 			(project "Geckocontroller"
 				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
 					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 83.82 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "518886f8-9fb2-4a24-bd43-fb8bb2bb3ae0")
+		(property "Reference" "#PWR0110"
+			(at 83.82 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 80.01 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "42ddd019-a67f-49c7-b251-0a8c27b1bc66")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Socket")
+		(at 7.62 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5260c6bc-16d2-4c19-ad59-45e348c428e5")
+		(property "Reference" "J31_1"
+			(at 8.89 189.2299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x03_Socket"
+			(at 8.89 191.7699 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 7.62 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 7.62 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 7.62 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47a05d88-6298-43ca-a0cf-3282e1c5d72e")
+		)
+		(pin "3"
+			(uuid "fc2f2596-d9c3-4c46-8060-1273ce8af869")
+		)
+		(pin "2"
+			(uuid "c78783c3-668e-46c5-b9b0-3de32fc1a477")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "J31_1")
 					(unit 1)
 				)
 			)
@@ -34854,6 +39172,103 @@
 		)
 	)
 	(symbol
+		(lib_id "fraxinas:SP1110-P4")
+		(at 106.68 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c21c6b2-cde7-4569-b0e8-80b97eb1c992")
+		(property "Reference" "Plug40"
+			(at 106.68 -17.526 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1110/P4"
+			(at 106.68 -15.621 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at 106.68 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Weipu SP11 cable plug, 4 male contacts, solder side view"
+			(at 106.68 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366886"
+			(at 106.68 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "863cc988-ef8d-4ca3-8447-5e721716480b")
+		)
+		(pin "2"
+			(uuid "7d9ac669-bb0b-40c8-979f-533861a8af11")
+		)
+		(pin "3"
+			(uuid "e8ae14a5-21f8-40b1-a52c-6c67479284c6")
+		)
+		(pin "4"
+			(uuid "c7fc8eec-07d2-483c-a2e3-90de4cbc55d7")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Plug40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 97.79 133.35 0)
 		(unit 1)
@@ -35028,6 +39443,88 @@
 			(project "Geckocontroller"
 				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
 					(reference "R88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 8.89 138.43 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "668acb5b-779d-4333-ac0c-580141c8245c")
+		(property "Reference" "J13_1"
+			(at 8.255 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Pigtail"
+			(at 8.255 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 8.89 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 8.89 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 8.89 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5d9911ac-04c2-43a7-8be7-9c4321a5c5b7")
+		)
+		(pin "1"
+			(uuid "465a1081-c7af-415b-b859-322ab630c7d1")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "J13_1")
 					(unit 1)
 				)
 			)
@@ -35261,6 +39758,194 @@
 		)
 	)
 	(symbol
+		(lib_id "fraxinas:SP1110-S4")
+		(at -85.09 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6ccf6260-05d2-4c36-b092-5dc963ff21a5")
+		(property "Reference" "Plug21"
+			(at -85.09 159.004 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1110/S4"
+			(at -85.09 160.909 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -85.09 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -85.09 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "BME280"
+			(at -85.09 177.038 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366894"
+			(at -85.09 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3b6282ea-d220-4039-aad3-cf2f0e34415c")
+		)
+		(pin "3"
+			(uuid "2ff428d7-248d-45ab-9d74-fbc1deb76fe4")
+		)
+		(pin "1"
+			(uuid "7dca9270-b678-46a6-bf23-3418f223fb7f")
+		)
+		(pin "4"
+			(uuid "32afc26d-1762-44bb-a1ad-3911c0dce7ef")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Plug21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "fraxinas:SP1112-P3")
+		(at -53.34 195.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6db490a1-05ae-4f69-b98e-fe5fa87f1d16")
+		(property "Reference" "Conn32"
+			(at -53.34 205.105 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1112/P3"
+			(at -53.34 207.01 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -53.34 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -53.34 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dallas 2"
+			(at -53.34 208.915 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366897"
+			(at -53.34 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "4420ec65-d202-4bbc-9018-bb666b37ef55")
+		)
+		(pin "2"
+			(uuid "cf467811-55d2-4f9a-9dda-6facff490615")
+		)
+		(pin "1"
+			(uuid "f77d64d8-887e-4e2b-beac-a43892c15742")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Conn32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 189.23 31.75 0)
 		(unit 1)
@@ -35356,6 +40041,95 @@
 			(project "Geckocontroller"
 				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
 					(reference "C104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at -30.48 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "71325164-9d9f-477e-b0e6-4c7386054ca7")
+		(property "Reference" "J21_2"
+			(at -29.21 168.9099 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04_Socket"
+			(at -29.21 171.4499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at -30.48 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -30.48 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "JST_PH_B4B-PH-K_1x04_P2.00mm Plug"
+			(at -30.48 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fab7b36e-6648-4fa3-963f-3f174c17b4cb")
+		)
+		(pin "4"
+			(uuid "8dd84022-c3ff-490c-a900-24d3aa80070e")
+		)
+		(pin "3"
+			(uuid "1602c693-4a7f-4396-83aa-20d129ed415e")
+		)
+		(pin "2"
+			(uuid "9685d89e-3c64-4ed8-a231-14c4453ec73b")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "J21_2")
 					(unit 1)
 				)
 			)
@@ -35574,7 +40348,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 74.93 148.59 180)
+		(at 74.93 147.32 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35584,7 +40358,7 @@
 		(dnp no)
 		(uuid "783a5824-7463-4ab3-bf3d-296450f8df74")
 		(property "Reference" "C12"
-			(at 74.93 146.05 0)
+			(at 74.93 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35595,7 +40369,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 72.136 151.384 0)
+			(at 72.136 150.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35606,7 +40380,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 74.93 148.59 0)
+			(at 74.93 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35617,7 +40391,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 148.59 0)
+			(at 74.93 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35628,7 +40402,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 74.93 148.59 0)
+			(at 74.93 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35639,7 +40413,7 @@
 			)
 		)
 		(property "Source" ""
-			(at 74.93 148.59 0)
+			(at 74.93 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35650,7 +40424,7 @@
 			)
 		)
 		(property "JLC Assembly" "true"
-			(at 74.93 148.59 0)
+			(at 74.93 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35776,6 +40550,105 @@
 		)
 	)
 	(symbol
+		(lib_id "fraxinas:SP1112-P5")
+		(at 203.2 222.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7970b8f9-5311-4f3f-b476-ad0d03dd4220")
+		(property "Reference" "Conn60"
+			(at 203.2 231.775 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1112/P5"
+			(at 203.2 233.68 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at 203.2 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Load Cell"
+			(at 203.2 235.585 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366899"
+			(at 203.2 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "8137ad28-e559-40cd-b5b3-0b0ab0b685e0")
+		)
+		(pin "2"
+			(uuid "eb323eba-605b-43c7-969a-1257d48e437a")
+		)
+		(pin "5"
+			(uuid "33aba0b2-6102-4a33-aea8-a9b7d6e6bded")
+		)
+		(pin "1"
+			(uuid "a18bda35-8bed-4d49-b8d7-aee918909640")
+		)
+		(pin "3"
+			(uuid "339f2b54-659e-4ed6-9ad4-50e172d6ce6f")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Conn60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 217.17 172.72 0)
 		(unit 1)
@@ -35885,8 +40758,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 52.07 172.72 0)
+		(lib_id "Device:C_Small")
+		(at 67.31 173.99 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35896,7 +40769,7 @@
 		(dnp no)
 		(uuid "7c28a17c-f7f7-43a8-8f82-9abb9b4b8658")
 		(property "Reference" "C22"
-			(at 54.864 171.704 0)
+			(at 66.04 175.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35907,7 +40780,7 @@
 			)
 		)
 		(property "Value" "100pF"
-			(at 55.88 173.9899 0)
+			(at 68.5799 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35919,7 +40792,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 53.0352 176.53 0)
+			(at 67.31 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35930,7 +40803,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 172.72 0)
+			(at 67.31 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35940,8 +40813,8 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic capacitor"
-			(at 52.07 172.72 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 77.47 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35952,7 +40825,7 @@
 			)
 		)
 		(property "Source" ""
-			(at 52.07 172.72 0)
+			(at 67.31 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35963,7 +40836,7 @@
 			)
 		)
 		(property "JLC Assembly" "true"
-			(at 52.07 172.72 0)
+			(at 67.31 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36313,6 +41186,191 @@
 		)
 	)
 	(symbol
+		(lib_id "fraxinas:SP1110-S3")
+		(at -85.09 195.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "887bb9c2-dbb6-4067-9e91-0ec8da791900")
+		(property "Reference" "Plug31"
+			(at -85.09 183.134 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1110/S3"
+			(at -85.09 185.039 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -85.09 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -85.09 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DS18B20 1"
+			(at -85.09 196.088 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366893"
+			(at -85.09 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "f0db6048-fb39-441c-814f-f08f47b63690")
+		)
+		(pin "2"
+			(uuid "010ec5de-c565-4cde-95bc-bc484ff6ccd0")
+		)
+		(pin "1"
+			(uuid "93cf5580-5fe5-4d7e-a421-65ee7c9acff3")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Plug31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "fraxinas:SP1112-P3")
+		(at -15.24 195.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c89bf4b-456b-4a77-b883-0400e4d9136b")
+		(property "Reference" "Conn31"
+			(at -15.24 205.105 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1112/P3"
+			(at -15.24 207.01 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -15.24 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -15.24 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dallas 1"
+			(at -15.24 208.915 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366897"
+			(at -15.24 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "27b59087-ee0e-4862-afd5-a3933a6dac0b")
+		)
+		(pin "2"
+			(uuid "928ed381-4640-46dd-a7d9-c5e4eb725f35")
+		)
+		(pin "1"
+			(uuid "8138dfd7-247a-4286-a20e-02ce5e952e93")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Conn31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 134.62 189.23 90)
 		(unit 1)
@@ -36416,7 +41474,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 35.56 137.16 0)
+		(at 35.56 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36426,7 +41484,7 @@
 		(dnp no)
 		(uuid "988c3a0a-e869-4b19-8ee9-f16a6f5018ec")
 		(property "Reference" "C14"
-			(at 37.592 135.382 0)
+			(at 35.814 151.892 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36437,7 +41495,7 @@
 			)
 		)
 		(property "Value" "100µF 50V"
-			(at 37.846 137.16 0)
+			(at 33.274 155.448 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36448,7 +41506,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
-			(at 35.56 137.16 0)
+			(at 35.56 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36459,7 +41517,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C116229.html"
-			(at 35.56 137.16 0)
+			(at 35.56 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36470,7 +41528,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 35.56 137.16 0)
+			(at 35.56 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36481,7 +41539,7 @@
 			)
 		)
 		(property "LCSC Part" "C109393"
-			(at 35.56 137.16 0)
+			(at 35.56 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36492,7 +41550,7 @@
 			)
 		)
 		(property "Source" "LCSC"
-			(at 35.56 137.16 0)
+			(at 35.56 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36819,6 +41877,103 @@
 		)
 	)
 	(symbol
+		(lib_id "fraxinas:SP1110-P4")
+		(at -68.58 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a69cb85c-f8e8-4fc8-b684-b022c009cedc")
+		(property "Reference" "Plug11"
+			(at -68.58 106.934 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1110/P4"
+			(at -68.58 108.839 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -68.58 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -68.58 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Weipu SP11 cable plug, 4 male contacts, solder side view"
+			(at -68.58 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366886"
+			(at -68.58 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcc2c4b5-6168-4280-a9d6-27a1eede450e")
+		)
+		(pin "2"
+			(uuid "ed6ef0de-93cc-4cd5-adab-e677394234ee")
+		)
+		(pin "3"
+			(uuid "c695e9c9-44a1-43e0-9b08-76b00e027f1e")
+		)
+		(pin "4"
+			(uuid "0a2254b1-6485-41c8-8349-d22e0b64a835")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Plug11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 234.95 40.64 0)
 		(unit 1)
@@ -36998,6 +42153,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 168.91 -7.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae5068da-1660-4086-a75c-93ceb9f61ffe")
+		(property "Reference" "J40_1"
+			(at 170.18 -7.6201 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04_Socket"
+			(at 170.18 -5.0801 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dupont 1x04 Connector"
+			(at 168.91 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "956e1358-79f5-4aa4-abfc-103a6d35d0bb")
+		)
+		(pin "4"
+			(uuid "d7b6d8ab-4cdd-4a55-8b54-e066f282d994")
+		)
+		(pin "3"
+			(uuid "5a3a2eac-de5b-4213-b967-5c8cff97964a")
+		)
+		(pin "2"
+			(uuid "8a2f9b4d-3642-4231-ad76-45a4bb3344fc")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "J40_1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 171.45 123.19 0)
 		(unit 1)
@@ -37076,6 +42321,95 @@
 			(project ""
 				(path "/d954f204-60e6-4548-9bf3-1b31f3f05db1"
 					(reference "#U$7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 7.62 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b591afdd-27aa-49fc-b177-5a6d122ace2b")
+		(property "Reference" "J21_1"
+			(at 8.89 168.9099 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04_Socket"
+			(at 8.89 171.4499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 7.62 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 7.62 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "JST_PH_B4B-PH-K_1x04_P2.00mm Plug"
+			(at 7.62 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a15cc35a-00bf-4a06-9b05-8a9dca380548")
+		)
+		(pin "4"
+			(uuid "e60c0dd1-e8d6-4433-8173-a661a3943e87")
+		)
+		(pin "3"
+			(uuid "f9e0e8bb-88ad-4fb5-92d9-26b782255590")
+		)
+		(pin "2"
+			(uuid "40c5ed44-8a05-479d-974f-e21552cfded0")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "J21_1")
 					(unit 1)
 				)
 			)
@@ -37189,6 +42523,177 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 40.64 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c08cdb24-150f-4f38-b3b5-21c4f237f344")
+		(property "Reference" "#PWR0109"
+			(at 40.64 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 36.83 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9534e513-4d43-49e8-9a6f-04e5059cd24f")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "fraxinas:SP1110-S4")
+		(at -113.03 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c85b7665-50db-4dcf-b665-bc135f9f8280")
+		(property "Reference" "Plug22"
+			(at -113.03 159.004 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1110/S4"
+			(at -113.03 160.909 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -113.03 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -113.03 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SHT30"
+			(at -113.03 177.038 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366894"
+			(at -113.03 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8b316f1b-ac96-436a-af7e-a7695146f2d9")
+		)
+		(pin "3"
+			(uuid "5679fc40-9894-429d-910a-ad4a5207cf7a")
+		)
+		(pin "1"
+			(uuid "3ab19421-775e-4004-870d-cd565a96e723")
+		)
+		(pin "4"
+			(uuid "a65f164c-2caa-4e0d-9c64-f580c98288f0")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Plug22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 214.63 162.56 90)
 		(unit 1)
@@ -37296,8 +42801,98 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 45.72 173.99 0)
+		(lib_id "fraxinas:SP1112-S2")
+		(at -38.1 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce1b4a21-82e0-466a-9ee8-7e3099d7980b")
+		(property "Reference" "Conn13"
+			(at -38.1 154.305 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1112/S2"
+			(at -38.1 156.21 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -38.1 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -38.1 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Growlight"
+			(at -38.1 158.115 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366888"
+			(at -38.1 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19696f39-1278-457f-85bd-f4741dbb9bad")
+		)
+		(pin "2"
+			(uuid "64530836-1a00-495b-862f-17b4d8f0da25")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Conn13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 76.2 171.45 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37307,7 +42902,7 @@
 		(dnp no)
 		(uuid "ce37d8d6-0389-4342-a451-b19cd5749bb4")
 		(property "Reference" "C21"
-			(at 41.91 171.958 0)
+			(at 81.026 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37318,7 +42913,7 @@
 			)
 		)
 		(property "Value" "100pF"
-			(at 45.974 176.53 0)
+			(at 74.676 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37329,7 +42924,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 46.6852 177.8 0)
+			(at 76.2 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37340,7 +42935,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 173.99 0)
+			(at 76.2 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37350,8 +42945,8 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic capacitor"
-			(at 45.72 173.99 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 86.36 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37362,7 +42957,7 @@
 			)
 		)
 		(property "Source" ""
-			(at 45.72 173.99 0)
+			(at 76.2 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37373,7 +42968,7 @@
 			)
 		)
 		(property "JLC Assembly" "true"
-			(at 45.72 173.99 0)
+			(at 76.2 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37393,6 +42988,97 @@
 			(project "Geckocontroller"
 				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
 					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "fraxinas:SP1110-P2")
+		(at -68.58 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d0319111-4e84-44d7-9ac0-ad853e44a5e5")
+		(property "Reference" "Plug13"
+			(at -68.58 132.334 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1110/P2"
+			(at -68.58 134.239 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -68.58 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -68.58 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Weipu SP11 cable plug, 2 male contacts, solder side view"
+			(at -68.58 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366884"
+			(at -68.58 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1165308-cee6-45e0-a812-dd842de3623f")
+		)
+		(pin "2"
+			(uuid "f18306ea-a58b-439d-8f4e-e444ce53286e")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Plug13")
 					(unit 1)
 				)
 			)
@@ -37980,6 +43666,92 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x03_Socket")
+		(at -30.48 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5ca9759-09ee-4c97-8816-ecba6b9b1347")
+		(property "Reference" "J31_2"
+			(at -29.21 189.2299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x03_Socket"
+			(at -29.21 191.7699 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at -30.48 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -30.48 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at -30.48 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "86c4bbd1-0f04-44f0-a1e5-83caafc65f24")
+		)
+		(pin "3"
+			(uuid "3fac6902-1b65-445e-b50d-a2b56b1a108c")
+		)
+		(pin "2"
+			(uuid "bcae8d14-38a2-4131-b4bb-16f7b32ffd23")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "J31_2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 173.99 171.45 270)
 		(unit 1)
@@ -38082,7 +43854,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:MCP1416")
-		(at 63.5 147.32 0)
+		(at 63.5 146.05 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -38093,7 +43865,7 @@
 		(dnp no)
 		(uuid "fd2a9e35-cccf-4298-ad07-13d85582bba1")
 		(property "Reference" "U11"
-			(at 58.42 153.67 0)
+			(at 58.42 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38103,7 +43875,7 @@
 			)
 		)
 		(property "Value" "MCP1416"
-			(at 68.58 153.67 0)
+			(at 68.58 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38113,7 +43885,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5_HandSoldering"
-			(at 63.5 157.48 0)
+			(at 63.5 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38125,7 +43897,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20002092F.pdf"
-			(at 68.58 140.97 0)
+			(at 68.58 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38136,7 +43908,7 @@
 			)
 		)
 		(property "Description" "1.5A High speed power MOSFET driver with non-inverting output, SOT-23-5"
-			(at 63.5 147.32 0)
+			(at 63.5 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38147,7 +43919,7 @@
 			)
 		)
 		(property "LCSC Part" "C83775"
-			(at 63.5 147.32 0)
+			(at 63.5 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38158,7 +43930,7 @@
 			)
 		)
 		(property "Source" "LCSC"
-			(at 63.5 147.32 0)
+			(at 63.5 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38190,6 +43962,98 @@
 			(project "Geckocontroller"
 				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
 					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "fraxinas:SP1110-S3")
+		(at -113.03 195.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fdf0d7df-e528-4c31-9b23-7ffc546c3652")
+		(property "Reference" "Plug32"
+			(at -113.03 183.134 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SP1110/S3"
+			(at -113.03 185.039 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -113.03 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
+			(at -113.03 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DS18B20 2"
+			(at -113.03 196.088 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5366893"
+			(at -113.03 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "23fab279-6411-4902-bad8-d9ae7e1b297e")
+		)
+		(pin "2"
+			(uuid "78c11107-71fc-4dcd-9134-c17dcdd62e8e")
+		)
+		(pin "1"
+			(uuid "11663eb5-2b7d-4ee0-89ba-59a59cd25121")
+		)
+		(instances
+			(project "Geckocontroller"
+				(path "/9db16341-dac0-4aab-9c62-7d88c111c1ce"
+					(reference "Plug32")
 					(unit 1)
 				)
 			)
