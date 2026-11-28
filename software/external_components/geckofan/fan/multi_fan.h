@@ -6,6 +6,7 @@
 #include "esphome/components/fan/fan.h"
 #include "esphome/components/pid/pid_climate.h"
 #include "esphome/components/globals/globals_component.h"
+#include "esphome/components/geckoalarm/geckoalarm.h"
 
 namespace esphome {
 namespace geckofan {
@@ -51,6 +52,9 @@ class MultiFan : public Component, public sensor::Sensor, public output::FloatOu
   // out its slow update_interval. Held as PollingComponent so we can call update() on demand.
   void set_tacho(PollingComponent *tacho) { tacho_ = tacho; }
   void set_calibration_target(globals::GlobalsComponent<int> *g) { calib_target_ = g; }
+  // Climate alarms: while the low humidity alarm is on (and overtemperature is not), the fan stays
+  // off -- every bit of air it moves carries the misting's water out of the terrarium.
+  void set_alarm(geckoalarm::GeckoAlarm *a) { alarm_ = a; }
   // Bound to a `globals:` bool of either flavour: the codegen emits GlobalsComponent<bool> for
   // restore_value: no and the unrelated RestoringGlobalsComponent<bool> for yes. Both own their
   // bool for the life of the app, so store its address and stay agnostic to the choice.
@@ -72,6 +76,7 @@ class MultiFan : public Component, public sensor::Sensor, public output::FloatOu
   sensor::Sensor *windspeed_sens_{NULL};
   PollingComponent *tacho_{nullptr};
   globals::GlobalsComponent<int> *calib_target_{nullptr};
+  geckoalarm::GeckoAlarm *alarm_{nullptr};
   bool *auto_global_{nullptr};
   bool next_update_{true};
   bool enable_auto_mode_{true};

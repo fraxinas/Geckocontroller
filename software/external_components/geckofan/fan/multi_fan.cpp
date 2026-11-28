@@ -35,6 +35,9 @@ void MultiFan::dump_config() {
   if (this->windspeed_sens_ != NULL) {
     ESP_LOGCONFIG(TAG, "Windspeed sensor name='%s'", this->windspeed_sens_->get_name().c_str());
   }
+  if (this->alarm_ != nullptr) {
+    ESP_LOGCONFIG(TAG, "Off during a low humidity alarm (unless overtemperature)");
+  }
 }
 
 void MultiFan::loop() {
@@ -164,6 +167,14 @@ void MultiFan::set_combined_fan_value() {
   // wind, the ceiling enforces the calm-weather cap.
   float speed = clamp(clamp(set_val, wind_floor, wind_ceil), 0.0f, 100.0f);
 
+  // Too dry: the fan only carries the misting's water out, so it stays off -- below the wind floor
+  // too, the animal's safety outranks the weather. Unless it is too hot as well: then cooling wins.
+  using geckoalarm::Alarm;
+  bool too_dry = this->alarm_ != nullptr && this->alarm_->active(Alarm::LOW_HUMIDITY) &&
+                 !this->alarm_->active(Alarm::OVERTEMPERATURE);
+  if (too_dry)
+    speed = 0.0f;
+
   // The PIDs call in on every sensor reading; most of the time the result is the speed the fan
   // already runs at. Only a real change is commanded (and published, and logged) -- the trace
   // below explains each step the fan takes.
@@ -171,7 +182,9 @@ void MultiFan::set_combined_fan_value() {
   int pct = (int) speed;
   if (this->fan_->state == on && (!on || this->fan_->speed == pct))
     return;
-  if (overheat)
+  if (too_dry)
+    ESP_LOGD(TAG, "low humidity alarm -> fan off");
+  else if (overheat)
     ESP_LOGD(TAG, "%.2f K over setpoint -> calm-weather ceiling released", excess);
   if (below_vicinity)
     ESP_LOGD(TAG, "target_temp: %.2f°C < vicinity_temp: %.2f-1.0°C -> ignore thermostat, follow ambient wind",

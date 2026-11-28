@@ -49,3 +49,10 @@ Nullanforderung -- mit hygro-Gewicht 4 und thermo-Gewicht 1 kam volle Kühlanfor
 Lüfter heraus. Ein Maximum lässt sich nicht gewichten, deshalb ist die `weight:`-Option bei
 `hygrostat:` und `thermostat:` ersatzlos entfallen; eine YAML, die sie noch setzt, wird von der
 Konfigurationsprüfung abgelehnt.
+
+## Lüfter aus bei Feuchtigkeitsalarm (28.11.2026)
+
+Ist `alarm:` (geckoalarm) gesetzt, bleibt der Lüfter aus, solange der Low-Humidity-Alarm aktiv
+ist -- auch unterhalb der wind_floor-Untergrenze. Jede Luftbewegung trägt sonst das Wasser der
+Benebelung aus dem Terrarium. Ausnahme: ist gleichzeitig der Übertemperaturalarm aktiv, gewinnt
+die Kühlung und die normale Formel gilt. Handbetrieb und PID-Kalibrierung bleiben davon unberührt.

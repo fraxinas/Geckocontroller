@@ -51,7 +51,7 @@ Flow and the usable reservoir volume are calibrated on the device and kept in fl
 * switching "Reservoir Calibration" off instead aborts, nothing changes; after `calibration_limit` (10 min) the run ends by itself and the reservoir counts as empty
 * refill the bottle and press "Reservoir refilled"
 
-Rain: the weather's precipitation (mm in the hour) on the 60 × 40 cm floor, 15 % of it (`rain_share`), capped at `max_rain`. Heavier rain comes in bigger pulses and more often: at `max_rain` a pulse every `rain_interval` (30 s), lighter rain √(max_rain / mm) times further apart, each pulse the water of its interval, its length at the flow within `min_spray` .. `max_spray`. Misting sprays at most `max_misting` (ml per hour, at full humidify demand) in pulses of `min_spray`.
+Rain: the weather's precipitation (mm in the hour) on the 60 × 40 cm floor, 15 % of it (`rain_share`), capped at `max_rain`. Heavier rain comes in bigger pulses and more often: at `max_rain` a pulse every `rain_interval` (30 s), lighter rain √(max_rain / mm) times further apart, each pulse the water of its interval, its length at the flow within `min_spray` .. `max_spray`. Misting sprays at most `max_misting` (ml per hour, at full humidify demand) in pulses of `min_spray`, once humidity has fallen 10 pts below target; while it rains, whichever of the two calls for more water wins, so drizzle cannot hold back the misting.
 
 The reservoir (`reservoir_volume`) is tracked at the same flow; every pump run (rain, misting, "Let it rain") is deducted from it:
 

@@ -20,8 +20,9 @@ static const int CAL_HUMIDIFY = 4;  // calibration_target value for humidificati
 // sprays is arbitrated between historic-weather rain simulation and humidity control (see
 // PID_CALIBRATION.md):
 //   - weather precipitation present -> rain up to (target humidity + 20 pts)
-//   - no precipitation & humidity low -> misting from the humidify demand once humidity falls to
-//     (target - 10), at most `max_misting`
+//   - humidity low -> misting from the humidify demand once humidity falls to (target - 10), at
+//     most `max_misting`, until it is back at the target; during rain too, whenever the misting
+//     calls for more water than the rain
 // During humidification calibration the arbitration is bypassed and the PID relay drives the pump
 // directly, slow-PWM'd over `period`.
 //
@@ -135,7 +136,7 @@ class RainPumpOutput : public output::FloatOutput, public Component {
   void loop() override;
   bool automation_wants_pump_(uint32_t now);
   // Water per hour (ml) the rain or the misting calls for, and the pulse length to spray it in.
-  float spray_rate_(bool &rain, uint32_t &pulse_ms) const;
+  float spray_rate_(bool &rain, uint32_t &pulse_ms);
   // Whether a spray pulse runs now, water building up at `ml_per_hour`.
   bool spray_wants_pump_(uint32_t now, float ml_per_hour, uint32_t pulse_ms, bool rain);
   // Humidify calibration: the slow-PWM over the PID relay output.
@@ -194,6 +195,7 @@ class RainPumpOutput : public output::FloatOutput, public Component {
   float owed_ml_{0};               // water built up, not sprayed yet
   uint32_t spray_last_{0};         // last time water was added
   bool spraying_{false};           // spray_last_ is valid
+  bool misting_{false};            // humidity fell to (target - 10): misting until back at the target
   uint32_t pulse_start_{0};
   uint32_t pulse_ms_{0};           // length of the running pulse; 0 = none
 

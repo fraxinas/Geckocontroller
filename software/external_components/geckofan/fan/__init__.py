@@ -13,6 +13,7 @@ from esphome.const import (
     CONF_RESTORE_MODE
 )
 from .. import geckofan_ns
+from esphome.components.geckoalarm import GeckoAlarm
 
 DEPENDENCIES = ["fan", "climate"]
 
@@ -29,6 +30,7 @@ CONF_VICINITY = 'vicinity'
 CONF_TACHO = 'tacho'
 CONF_CALIBRATION_TARGET = 'calibration_target'
 CONF_AUTO_MODE = 'auto_mode'
+CONF_ALARM = 'alarm'
 
 def get_item_schema(item_type):
     return cv.Schema({
@@ -50,6 +52,8 @@ CONFIG_SCHEMA = cv.ENTITY_BASE_SCHEMA.extend(
         cv.Optional(CONF_WIND_SPEED): cv.use_id(sensor.Sensor),
         cv.Optional(CONF_CALIBRATION_TARGET): cv.use_id(globals.GlobalsComponent),
         cv.Optional(CONF_AUTO_MODE): cv.use_id(globals.GlobalsComponent),
+        # geckoalarm: the fan stays off during a low humidity alarm (unless overtemperature)
+        cv.Optional(CONF_ALARM): cv.use_id(GeckoAlarm),
     }
 ).extend(cv.COMPONENT_SCHEMA)
 
@@ -85,6 +89,7 @@ async def to_code(config):
         (CONF_WIND_SPEED, var.set_windspeed),
         (CONF_CALIBRATION_TARGET, var.set_calibration_target),
         (CONF_AUTO_MODE, var.set_auto),
+        (CONF_ALARM, var.set_alarm),
     ]:
         if item in config:
             item = await cg.get_variable(config[item])

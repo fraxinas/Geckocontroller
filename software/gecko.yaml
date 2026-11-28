@@ -471,7 +471,7 @@ output:
     # reservoir_volume) drops the calibration. No pulse is shorter than `min_spray`, no rain pulse
     # longer than `max_spray`.
     flow: 2.66              # ml/s
-    min_spray: 200ms
+    min_spray: 500ms
     max_spray: 3s
     # The pump idle for `prime_after` (or since boot) first spins up and pressurizes the line to the
     # nozzles' check valves -- a bare 200 ms pulse then only clicks the relay. The first pulse after
@@ -802,6 +802,8 @@ fan:
     wind_speed: weather_windspeed
     calibration_target: calibration_target
     auto_mode: multifan_auto
+    # Off during a low humidity alarm, so it does not carry the misting out -- unless it is too hot too.
+    alarm: gecko_alarm
 
 i2c:
   sda: 25
@@ -992,7 +994,6 @@ sensor:
       name: "Ground Humidity"
       id: humidity_ground
       accuracy_decimals: 0
-    heater_enabled: true
     address: 0x44
     update_interval: 20s
 

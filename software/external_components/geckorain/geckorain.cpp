@@ -297,32 +297,48 @@ float RainPumpOutput::rain_ml_per_hour_(float mm) const {
 // The water the weather and the humidity call for, ml per hour, and the pulse length to spray it in:
 //   - historic rain: its water, until humidity is 20 pts above target; each pulse the water of
 //     rain_interval x sqrt(max_rain / mm), its length at the flow within min_spray .. max_spray
-//   - no rain: once humidity has fallen 10 pts below target, max_misting x the hygrostat's humidify
-//     demand, in pulses of min_spray
-float RainPumpOutput::spray_rate_(bool &rain, uint32_t &pulse_ms) const {
+//   - misting: once humidity has fallen 10 pts below target, max_misting x the hygrostat's humidify
+//     demand, in pulses of min_spray, until humidity is back at the target. Stopping at the 10 pts
+//     it started at would hold the terrarium right at the low humidity alarm's limit, which it then
+//     never leaves: the alarm only clears 2 pts above it.
+// Whichever calls for more water wins: light rain (drizzle sprays a few ml an hour) must not starve
+// a terrarium that is far too dry of its misting.
+float RainPumpOutput::spray_rate_(bool &rain, uint32_t &pulse_ms) {
   float target_h = (this->hygrostat_ != nullptr) ? this->hygrostat_->target_temperature : 0.0f;
   float cur_h = (this->humidity_sens_ != nullptr && this->humidity_sens_->has_state()) ? this->humidity_sens_->state
                                                                                        : target_h;
   float mm = (this->weather_sens_ != nullptr && this->weather_sens_->has_state() && !std::isnan(this->weather_sens_->state))
                  ? this->weather_sens_->state
                  : 0.0f;
+  if (cur_h <= target_h - 10.0f) {
+    if (!this->misting_)
+      ESP_LOGD(TAG, "humidity %.1f %% is 10 pts below the target %.1f %%: misting until it is back", cur_h, target_h);
+    this->misting_ = true;
+  } else if (cur_h >= target_h) {
+    if (this->misting_)
+      ESP_LOGD(TAG, "humidity %.1f %% back at the target %.1f %%: misting done", cur_h, target_h);
+    this->misting_ = false;
+  }
+  float misting = this->misting_ ? clamp(this->humidify_demand_, 0.0f, 1.0f) * this->max_misting_ : 0.0f;
   rain = mm > 0.0f;
   if (rain) {
-    float ml_per_hour = this->rain_ml_per_hour_(mm);
-    float heavy = this->max_rain_ > 0.0f ? std::min(mm / this->max_rain_, 1.0f) : 1.0f;
-    float interval_h = (float) this->rain_interval_ / std::sqrt(heavy) / 3600000.0f;
-    pulse_ms = clamp(this->run_ms_(ml_per_hour * interval_h), this->min_spray_, this->max_spray_);
-    return cur_h < target_h + 20.0f ? ml_per_hour : 0.0f;
+    float ml_per_hour = cur_h < target_h + 20.0f ? this->rain_ml_per_hour_(mm) : 0.0f;
+    if (ml_per_hour >= misting) {
+      float heavy = this->max_rain_ > 0.0f ? std::min(mm / this->max_rain_, 1.0f) : 1.0f;
+      float interval_h = (float) this->rain_interval_ / std::sqrt(heavy) / 3600000.0f;
+      pulse_ms = clamp(this->run_ms_(this->rain_ml_per_hour_(mm) * interval_h), this->min_spray_, this->max_spray_);
+      return ml_per_hour;
+    }
+    rain = false;  // too dry for the rain to keep up: mist instead
   }
   pulse_ms = this->min_spray_;
-  if (cur_h <= target_h - 10.0f)
-    return clamp(this->humidify_demand_, 0.0f, 1.0f) * this->max_misting_;
-  return 0.0f;
+  return misting;
 }
 
 void RainPumpOutput::reset_spray_() {
   this->spraying_ = false;
   this->owed_ml_ = 0;
+  this->misting_ = false;
 }
 
 // Build up the water at `ml_per_hour` and spray it in pulses of `pulse_ms` as soon as there is enough
