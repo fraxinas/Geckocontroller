@@ -349,7 +349,7 @@
 		(uuid "7389af41-6aa8-4422-affd-5555ed5ee0dd")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EasyEDA.3dshapes/USB-C-TH_SHOUHAN_TYPE-C-14PLC-H10.0.wrl"
+	(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/USB-C-TH_SHOUHAN_TYPE-C-14PLC-H10.0.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -3592,7 +3592,7 @@
 			(uuid "911557e5-adec-4d13-9794-a18b325eb4ea")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA.3dshapes/USB-C-TH_SHOUHAN_TYPE-C-14PLC-H10.0.wrl"
+		(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/USB-C-TH_SHOUHAN_TYPE-C-14PLC-H10.0.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19798,6 +19798,17 @@
 			(uuid "099473f1-6598-46ff-a50f-4c520832170d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/WAGO-2604-1102.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Fraxinas:WAGO-2604-1102-bare"
 		(layer "F.Cu")
@@ -20061,6 +20072,17 @@
 			(uuid "c512fed3-9770-476b-b048-e781b4f3cd72")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/WAGO-2604-1102.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Fraxinas:WAGO-2604-1102-bare"
 		(layer "F.Cu")
@@ -20324,6 +20346,17 @@
 			(uuid "3a1a39fc-8030-4c93-9d9c-d79ba6824099")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/WAGO-2604-1102.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Fraxinas:WAGO-2604-1102-bare"
 		(layer "F.Cu")
@@ -20587,6 +20620,17 @@
 			(uuid "d13b0eae-4711-4325-a6bb-aa8e3646e86e")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/WAGO-2604-1102.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Fraxinas:WAGO-2604-1102-bare"
 		(layer "F.Cu")
@@ -20850,6 +20894,17 @@
 			(uuid "755f94aa-38f0-4a64-a7c7-6c71cb18cddf")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/WAGO-2604-1102.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
@@ -34225,6 +34280,17 @@
 			(uuid "bc05344b-04fa-41cd-9ad5-46504811ff1f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/WAGO-2601-3102.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_THT:C_Rect_L13.0mm_W5.0mm_P10.00mm_FKS3_FKP3_MKS4"
 		(layer "F.Cu")
@@ -37726,6 +37792,17 @@
 			(uuid "b7044a3f-8138-42ba-b8e5-351a757d2374")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/WAGO-2601-3102.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
@@ -38212,7 +38289,7 @@
 			(uuid "ce445d9c-482b-49c2-8419-bdda2a28ad17")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Converter_ACDC.3dshapes/Converter_ACDC_MeanWell_IRM-05-xx_THT.step"
+		(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/Converter_ACDC_MeanWell_IRM-05-xx_THT.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40957,6 +41034,17 @@
 			(uuid "f0d35158-2bc0-4364-95fa-b755be0b9da0")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/SOIC16_NARROW.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_SMA"
 		(layer "F.Cu")

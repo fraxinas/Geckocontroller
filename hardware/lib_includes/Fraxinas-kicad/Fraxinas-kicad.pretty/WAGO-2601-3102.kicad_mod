@@ -198,4 +198,15 @@
 		(uuid "e964a37d-32c6-4576-bc2a-9345699f6ff1")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/WAGO-2601-3102.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -401,4 +401,15 @@
 		(uuid "322893b4-a7ee-4513-9e03-30e6e3697926")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/SOIC16_NARROW.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -25,4 +25,9 @@
   (pad 2 thru_hole circle (at 0 8.199999) (size 1.8034 1.8034) (drill 1.2954) (layers *.Cu *.Mask))
   (pad 3 thru_hole circle (at 5 0) (size 1.8034 1.8034) (drill 1.2954) (layers *.Cu *.Mask))
   (pad 1 thru_hole circle (at 0 0) (size 1.8034 1.8034) (drill 1.2954) (layers *.Cu *.Mask))
+  (model "${KIPRJMOD}/lib_includes/Fraxinas-kicad/Fraxinas-kicad.3dshapes/WAGO-2604-1102.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )
