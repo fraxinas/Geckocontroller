@@ -15350,7 +15350,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 -15.24) (xy 123.19 -2.54)
+			(xy 124.46 -25.4) (xy 124.46 -12.7)
 		)
 		(stroke
 			(width 0)
@@ -15460,7 +15460,7 @@
 	)
 	(wire
 		(pts
-			(xy -41.91 171.45) (xy -35.56 171.45)
+			(xy -50.8 171.45) (xy -44.45 171.45)
 		)
 		(stroke
 			(width 0)
@@ -15470,7 +15470,7 @@
 	)
 	(wire
 		(pts
-			(xy -16.51 114.3) (xy 2.54 114.3)
+			(xy -25.4 114.3) (xy -6.35 114.3)
 		)
 		(stroke
 			(width 0)
@@ -15480,7 +15480,7 @@
 	)
 	(wire
 		(pts
-			(xy -36.83 166.37) (xy -35.56 166.37)
+			(xy -45.72 166.37) (xy -44.45 166.37)
 		)
 		(stroke
 			(width 0)
@@ -15500,7 +15500,7 @@
 	)
 	(wire
 		(pts
-			(xy -41.91 168.91) (xy -41.91 171.45)
+			(xy -50.8 168.91) (xy -50.8 171.45)
 		)
 		(stroke
 			(width 0)
@@ -15510,7 +15510,7 @@
 	)
 	(wire
 		(pts
-			(xy -43.18 168.91) (xy -41.91 168.91)
+			(xy -52.07 168.91) (xy -50.8 168.91)
 		)
 		(stroke
 			(width 0)
@@ -15560,7 +15560,7 @@
 	)
 	(wire
 		(pts
-			(xy -5.08 144.78) (xy -27.94 144.78)
+			(xy -13.97 144.78) (xy -36.83 144.78)
 		)
 		(stroke
 			(width 0)
@@ -15620,7 +15620,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 209.55) (xy 208.28 205.74)
+			(xy 208.28 220.98) (xy 208.28 217.17)
 		)
 		(stroke
 			(width 0)
@@ -15660,7 +15660,7 @@
 	)
 	(wire
 		(pts
-			(xy -39.37 168.91) (xy -35.56 168.91)
+			(xy -48.26 168.91) (xy -44.45 168.91)
 		)
 		(stroke
 			(width 0)
@@ -15670,7 +15670,7 @@
 	)
 	(wire
 		(pts
-			(xy -66.04 199.39) (xy -63.5 199.39)
+			(xy -74.93 199.39) (xy -72.39 199.39)
 		)
 		(stroke
 			(width 0)
@@ -15740,7 +15740,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 -2.54) (xy 125.73 -2.54)
+			(xy 124.46 -12.7) (xy 127 -12.7)
 		)
 		(stroke
 			(width 0)
@@ -15760,7 +15760,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 212.09) (xy 217.17 212.09)
+			(xy 205.74 223.52) (xy 217.17 223.52)
 		)
 		(stroke
 			(width 0)
@@ -15820,7 +15820,7 @@
 	)
 	(wire
 		(pts
-			(xy -25.4 168.91) (xy -25.4 160.02)
+			(xy -34.29 168.91) (xy -34.29 160.02)
 		)
 		(stroke
 			(width 0)
@@ -15910,7 +15910,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 209.55) (xy 190.5 209.55)
+			(xy 200.66 220.98) (xy 190.5 220.98)
 		)
 		(stroke
 			(width 0)
@@ -16040,7 +16040,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 -17.78) (xy 157.48 -10.16)
+			(xy 158.75 -27.94) (xy 158.75 -20.32)
 		)
 		(stroke
 			(width 0)
@@ -16070,7 +16070,7 @@
 	)
 	(wire
 		(pts
-			(xy -66.04 189.23) (xy -66.04 199.39)
+			(xy -74.93 189.23) (xy -74.93 199.39)
 		)
 		(stroke
 			(width 0)
@@ -16220,7 +16220,7 @@
 	)
 	(wire
 		(pts
-			(xy -35.56 189.23) (xy -66.04 189.23)
+			(xy -44.45 189.23) (xy -74.93 189.23)
 		)
 		(stroke
 			(width 0)
@@ -16300,7 +16300,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 212.09) (xy 205.74 205.74)
+			(xy 205.74 223.52) (xy 205.74 217.17)
 		)
 		(stroke
 			(width 0)
@@ -16350,7 +16350,7 @@
 	)
 	(wire
 		(pts
-			(xy 1.27 160.02) (xy 1.27 166.37)
+			(xy -7.62 160.02) (xy -7.62 166.37)
 		)
 		(stroke
 			(width 0)
@@ -16520,7 +16520,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 -7.62) (xy 125.73 -17.78)
+			(xy 127 -17.78) (xy 127 -27.94)
 		)
 		(stroke
 			(width 0)
@@ -16560,7 +16560,7 @@
 	)
 	(wire
 		(pts
-			(xy -5.08 168.91) (xy -3.81 168.91)
+			(xy -13.97 168.91) (xy -12.7 168.91)
 		)
 		(stroke
 			(width 0)
@@ -16600,7 +16600,7 @@
 	)
 	(wire
 		(pts
-			(xy -39.37 194.31) (xy -39.37 191.77)
+			(xy -48.26 194.31) (xy -48.26 191.77)
 		)
 		(stroke
 			(width 0)
@@ -16650,7 +16650,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 218.44) (xy 213.36 209.55)
+			(xy 213.36 229.87) (xy 213.36 220.98)
 		)
 		(stroke
 			(width 0)
@@ -16871,7 +16871,7 @@
 	)
 	(wire
 		(pts
-			(xy -48.26 116.84) (xy -48.26 106.68)
+			(xy -57.15 116.84) (xy -57.15 106.68)
 		)
 		(stroke
 			(width 0)
@@ -16961,7 +16961,7 @@
 	)
 	(wire
 		(pts
-			(xy -66.04 162.56) (xy -66.04 173.99)
+			(xy -74.93 162.56) (xy -74.93 173.99)
 		)
 		(stroke
 			(width 0)
@@ -16971,7 +16971,7 @@
 	)
 	(wire
 		(pts
-			(xy -21.59 119.38) (xy -21.59 116.84)
+			(xy -30.48 119.38) (xy -30.48 116.84)
 		)
 		(stroke
 			(width 0)
@@ -16991,7 +16991,7 @@
 	)
 	(wire
 		(pts
-			(xy -25.4 186.69) (xy -25.4 194.31)
+			(xy -34.29 186.69) (xy -34.29 194.31)
 		)
 		(stroke
 			(width 0)
@@ -17001,7 +17001,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 212.09) (xy 203.2 205.74)
+			(xy 203.2 223.52) (xy 203.2 217.17)
 		)
 		(stroke
 			(width 0)
@@ -17081,7 +17081,7 @@
 	)
 	(wire
 		(pts
-			(xy -27.94 121.92) (xy 2.54 121.92)
+			(xy -36.83 121.92) (xy -6.35 121.92)
 		)
 		(stroke
 			(width 0)
@@ -17101,7 +17101,7 @@
 	)
 	(wire
 		(pts
-			(xy -66.04 173.99) (xy -63.5 173.99)
+			(xy -74.93 173.99) (xy -72.39 173.99)
 		)
 		(stroke
 			(width 0)
@@ -17121,7 +17121,7 @@
 	)
 	(wire
 		(pts
-			(xy -25.4 160.02) (xy 1.27 160.02)
+			(xy -34.29 160.02) (xy -7.62 160.02)
 		)
 		(stroke
 			(width 0)
@@ -17141,7 +17141,7 @@
 	)
 	(wire
 		(pts
-			(xy -5.08 194.31) (xy -1.27 194.31)
+			(xy -13.97 194.31) (xy -10.16 194.31)
 		)
 		(stroke
 			(width 0)
@@ -17211,7 +17211,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 -7.62) (xy 146.05 -7.62)
+			(xy 153.67 -17.78) (xy 147.32 -17.78)
 		)
 		(stroke
 			(width 0)
@@ -17241,7 +17241,7 @@
 	)
 	(wire
 		(pts
-			(xy 2.54 116.84) (xy -19.05 116.84)
+			(xy -6.35 116.84) (xy -27.94 116.84)
 		)
 		(stroke
 			(width 0)
@@ -17441,7 +17441,7 @@
 	)
 	(wire
 		(pts
-			(xy -19.05 109.22) (xy -50.8 109.22)
+			(xy -27.94 109.22) (xy -59.69 109.22)
 		)
 		(stroke
 			(width 0)
@@ -17521,7 +17521,7 @@
 	)
 	(wire
 		(pts
-			(xy -21.59 116.84) (xy -27.94 116.84)
+			(xy -30.48 116.84) (xy -36.83 116.84)
 		)
 		(stroke
 			(width 0)
@@ -17711,7 +17711,7 @@
 	)
 	(wire
 		(pts
-			(xy -39.37 168.91) (xy -39.37 162.56)
+			(xy -48.26 168.91) (xy -48.26 162.56)
 		)
 		(stroke
 			(width 0)
@@ -17761,7 +17761,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 223.52) (xy 213.36 223.52)
+			(xy 217.17 234.95) (xy 213.36 234.95)
 		)
 		(stroke
 			(width 0)
@@ -17781,7 +17781,7 @@
 	)
 	(wire
 		(pts
-			(xy -1.27 191.77) (xy 2.54 191.77)
+			(xy -10.16 191.77) (xy -6.35 191.77)
 		)
 		(stroke
 			(width 0)
@@ -17831,7 +17831,7 @@
 	)
 	(wire
 		(pts
-			(xy -48.26 135.89) (xy 3.81 135.89)
+			(xy -57.15 135.89) (xy -5.08 135.89)
 		)
 		(stroke
 			(width 0)
@@ -17881,7 +17881,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 -7.62) (xy 154.94 -7.62)
+			(xy 165.1 -17.78) (xy 156.21 -17.78)
 		)
 		(stroke
 			(width 0)
@@ -18081,7 +18081,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 209.55) (xy 190.5 223.52)
+			(xy 190.5 220.98) (xy 190.5 234.95)
 		)
 		(stroke
 			(width 0)
@@ -18161,7 +18161,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 212.09) (xy 187.96 226.06)
+			(xy 187.96 223.52) (xy 187.96 237.49)
 		)
 		(stroke
 			(width 0)
@@ -18411,7 +18411,7 @@
 	)
 	(wire
 		(pts
-			(xy -27.94 173.99) (xy -25.4 173.99)
+			(xy -36.83 173.99) (xy -34.29 173.99)
 		)
 		(stroke
 			(width 0)
@@ -18501,7 +18501,7 @@
 	)
 	(wire
 		(pts
-			(xy -21.59 119.38) (xy 2.54 119.38)
+			(xy -30.48 119.38) (xy -6.35 119.38)
 		)
 		(stroke
 			(width 0)
@@ -18651,7 +18651,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 -10.16) (xy 163.83 -10.16)
+			(xy 158.75 -20.32) (xy 165.1 -20.32)
 		)
 		(stroke
 			(width 0)
@@ -18671,7 +18671,7 @@
 	)
 	(wire
 		(pts
-			(xy -43.18 173.99) (xy -35.56 173.99)
+			(xy -52.07 173.99) (xy -44.45 173.99)
 		)
 		(stroke
 			(width 0)
@@ -18731,7 +18731,7 @@
 	)
 	(wire
 		(pts
-			(xy -48.26 106.68) (xy -16.51 106.68)
+			(xy -57.15 106.68) (xy -25.4 106.68)
 		)
 		(stroke
 			(width 0)
@@ -18751,7 +18751,7 @@
 	)
 	(wire
 		(pts
-			(xy -35.56 186.69) (xy -63.5 186.69)
+			(xy -44.45 186.69) (xy -72.39 186.69)
 		)
 		(stroke
 			(width 0)
@@ -18781,7 +18781,7 @@
 	)
 	(wire
 		(pts
-			(xy -50.8 109.22) (xy -50.8 121.92)
+			(xy -59.69 109.22) (xy -59.69 121.92)
 		)
 		(stroke
 			(width 0)
@@ -18821,7 +18821,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 207.01) (xy 198.12 205.74)
+			(xy 198.12 218.44) (xy 198.12 217.17)
 		)
 		(stroke
 			(width 0)
@@ -18871,7 +18871,7 @@
 	)
 	(wire
 		(pts
-			(xy -27.94 189.23) (xy -27.94 199.39)
+			(xy -36.83 189.23) (xy -36.83 199.39)
 		)
 		(stroke
 			(width 0)
@@ -18961,7 +18961,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 212.09) (xy 187.96 212.09)
+			(xy 203.2 223.52) (xy 187.96 223.52)
 		)
 		(stroke
 			(width 0)
@@ -19041,7 +19041,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 -17.78) (xy 157.48 -17.78)
+			(xy 127 -27.94) (xy 158.75 -27.94)
 		)
 		(stroke
 			(width 0)
@@ -19101,7 +19101,7 @@
 	)
 	(wire
 		(pts
-			(xy -1.27 168.91) (xy -1.27 162.56)
+			(xy -10.16 168.91) (xy -10.16 162.56)
 		)
 		(stroke
 			(width 0)
@@ -19471,7 +19471,7 @@
 	)
 	(wire
 		(pts
-			(xy -43.18 194.31) (xy -39.37 194.31)
+			(xy -52.07 194.31) (xy -48.26 194.31)
 		)
 		(stroke
 			(width 0)
@@ -19491,7 +19491,7 @@
 	)
 	(wire
 		(pts
-			(xy -27.94 199.39) (xy -25.4 199.39)
+			(xy -36.83 199.39) (xy -34.29 199.39)
 		)
 		(stroke
 			(width 0)
@@ -19521,7 +19521,7 @@
 	)
 	(wire
 		(pts
-			(xy 1.27 166.37) (xy 2.54 166.37)
+			(xy -7.62 166.37) (xy -6.35 166.37)
 		)
 		(stroke
 			(width 0)
@@ -19631,7 +19631,7 @@
 	)
 	(wire
 		(pts
-			(xy 2.54 189.23) (xy -27.94 189.23)
+			(xy -6.35 189.23) (xy -36.83 189.23)
 		)
 		(stroke
 			(width 0)
@@ -19831,7 +19831,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 -7.62) (xy 154.94 -15.24)
+			(xy 156.21 -17.78) (xy 156.21 -25.4)
 		)
 		(stroke
 			(width 0)
@@ -19871,7 +19871,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 -15.24) (xy 123.19 -15.24)
+			(xy 156.21 -25.4) (xy 124.46 -25.4)
 		)
 		(stroke
 			(width 0)
@@ -19911,7 +19911,7 @@
 	)
 	(wire
 		(pts
-			(xy -63.5 160.02) (xy -36.83 160.02)
+			(xy -72.39 160.02) (xy -45.72 160.02)
 		)
 		(stroke
 			(width 0)
@@ -19921,7 +19921,7 @@
 	)
 	(wire
 		(pts
-			(xy -50.8 121.92) (xy -48.26 121.92)
+			(xy -59.69 121.92) (xy -57.15 121.92)
 		)
 		(stroke
 			(width 0)
@@ -20061,7 +20061,7 @@
 	)
 	(wire
 		(pts
-			(xy 3.81 138.43) (xy -5.08 138.43)
+			(xy -5.08 138.43) (xy -13.97 138.43)
 		)
 		(stroke
 			(width 0)
@@ -20071,7 +20071,7 @@
 	)
 	(wire
 		(pts
-			(xy -1.27 162.56) (xy -27.94 162.56)
+			(xy -10.16 162.56) (xy -36.83 162.56)
 		)
 		(stroke
 			(width 0)
@@ -20081,7 +20081,7 @@
 	)
 	(wire
 		(pts
-			(xy -48.26 135.89) (xy -48.26 144.78)
+			(xy -57.15 135.89) (xy -57.15 144.78)
 		)
 		(stroke
 			(width 0)
@@ -20221,7 +20221,7 @@
 	)
 	(wire
 		(pts
-			(xy -39.37 162.56) (xy -66.04 162.56)
+			(xy -48.26 162.56) (xy -74.93 162.56)
 		)
 		(stroke
 			(width 0)
@@ -20261,7 +20261,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 212.09) (xy 217.17 223.52)
+			(xy 217.17 223.52) (xy 217.17 234.95)
 		)
 		(stroke
 			(width 0)
@@ -20281,7 +20281,7 @@
 	)
 	(wire
 		(pts
-			(xy -3.81 171.45) (xy 2.54 171.45)
+			(xy -12.7 171.45) (xy -6.35 171.45)
 		)
 		(stroke
 			(width 0)
@@ -20311,7 +20311,7 @@
 	)
 	(wire
 		(pts
-			(xy -27.94 162.56) (xy -27.94 173.99)
+			(xy -36.83 162.56) (xy -36.83 173.99)
 		)
 		(stroke
 			(width 0)
@@ -20601,7 +20601,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 207.01) (xy 193.04 207.01)
+			(xy 198.12 218.44) (xy 193.04 218.44)
 		)
 		(stroke
 			(width 0)
@@ -20801,7 +20801,7 @@
 	)
 	(wire
 		(pts
-			(xy -19.05 116.84) (xy -19.05 109.22)
+			(xy -27.94 116.84) (xy -27.94 109.22)
 		)
 		(stroke
 			(width 0)
@@ -20851,7 +20851,7 @@
 	)
 	(wire
 		(pts
-			(xy -63.5 168.91) (xy -63.5 160.02)
+			(xy -72.39 168.91) (xy -72.39 160.02)
 		)
 		(stroke
 			(width 0)
@@ -21011,7 +21011,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 205.74) (xy 200.66 209.55)
+			(xy 200.66 217.17) (xy 200.66 220.98)
 		)
 		(stroke
 			(width 0)
@@ -21111,7 +21111,7 @@
 	)
 	(wire
 		(pts
-			(xy -5.08 173.99) (xy 2.54 173.99)
+			(xy -13.97 173.99) (xy -6.35 173.99)
 		)
 		(stroke
 			(width 0)
@@ -21241,7 +21241,7 @@
 	)
 	(wire
 		(pts
-			(xy -39.37 191.77) (xy -35.56 191.77)
+			(xy -48.26 191.77) (xy -44.45 191.77)
 		)
 		(stroke
 			(width 0)
@@ -21431,7 +21431,7 @@
 	)
 	(wire
 		(pts
-			(xy -63.5 186.69) (xy -63.5 194.31)
+			(xy -72.39 186.69) (xy -72.39 194.31)
 		)
 		(stroke
 			(width 0)
@@ -21451,7 +21451,7 @@
 	)
 	(wire
 		(pts
-			(xy -3.81 168.91) (xy -3.81 171.45)
+			(xy -12.7 168.91) (xy -12.7 171.45)
 		)
 		(stroke
 			(width 0)
@@ -21501,7 +21501,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 209.55) (xy 208.28 209.55)
+			(xy 213.36 220.98) (xy 208.28 220.98)
 		)
 		(stroke
 			(width 0)
@@ -21571,7 +21571,7 @@
 	)
 	(wire
 		(pts
-			(xy -16.51 106.68) (xy -16.51 114.3)
+			(xy -25.4 106.68) (xy -25.4 114.3)
 		)
 		(stroke
 			(width 0)
@@ -21681,7 +21681,7 @@
 	)
 	(wire
 		(pts
-			(xy -36.83 160.02) (xy -36.83 166.37)
+			(xy -45.72 160.02) (xy -45.72 166.37)
 		)
 		(stroke
 			(width 0)
@@ -21741,7 +21741,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 223.52) (xy 193.04 223.52)
+			(xy 190.5 234.95) (xy 193.04 234.95)
 		)
 		(stroke
 			(width 0)
@@ -21791,7 +21791,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 -5.08) (xy 163.83 -5.08)
+			(xy 153.67 -15.24) (xy 165.1 -15.24)
 		)
 		(stroke
 			(width 0)
@@ -21831,7 +21831,7 @@
 	)
 	(wire
 		(pts
-			(xy -1.27 168.91) (xy 2.54 168.91)
+			(xy -10.16 168.91) (xy -6.35 168.91)
 		)
 		(stroke
 			(width 0)
@@ -21891,7 +21891,7 @@
 	)
 	(wire
 		(pts
-			(xy -5.08 138.43) (xy -5.08 144.78)
+			(xy -13.97 138.43) (xy -13.97 144.78)
 		)
 		(stroke
 			(width 0)
@@ -21911,7 +21911,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 226.06) (xy 193.04 226.06)
+			(xy 187.96 237.49) (xy 193.04 237.49)
 		)
 		(stroke
 			(width 0)
@@ -21961,7 +21961,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 -5.08) (xy 152.4 -7.62)
+			(xy 153.67 -15.24) (xy 153.67 -17.78)
 		)
 		(stroke
 			(width 0)
@@ -21981,7 +21981,7 @@
 	)
 	(wire
 		(pts
-			(xy -1.27 194.31) (xy -1.27 191.77)
+			(xy -10.16 194.31) (xy -10.16 191.77)
 		)
 		(stroke
 			(width 0)
@@ -22091,7 +22091,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 -2.54) (xy 163.83 -2.54)
+			(xy 147.32 -12.7) (xy 165.1 -12.7)
 		)
 		(stroke
 			(width 0)
@@ -22101,7 +22101,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 207.01) (xy 193.04 218.44)
+			(xy 193.04 218.44) (xy 193.04 229.87)
 		)
 		(stroke
 			(width 0)
@@ -22311,7 +22311,7 @@
 	)
 	(wire
 		(pts
-			(xy 2.54 186.69) (xy -25.4 186.69)
+			(xy -6.35 186.69) (xy -34.29 186.69)
 		)
 		(stroke
 			(width 0)
@@ -22600,7 +22600,7 @@
 		(uuid "7255cbd1-8d38-4545-be9a-7fc5488ef942")
 	)
 	(label "LED_W-"
-		(at -5.08 135.89 0)
+		(at -13.97 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22780,7 +22780,7 @@
 		(uuid "c38f28b6-5bd4-4cf9-b273-1e7b230f6b42")
 	)
 	(label "LED_W+"
-		(at -5.08 144.78 0)
+		(at -13.97 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25330,6 +25330,17 @@
 			)
 		)
 		(property "Source" "inventory"
+			(at 16.51 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Assembly" "true"
 			(at 16.51 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -34147,6 +34158,17 @@
 				)
 			)
 		)
+		(property "JLC Assembly" "true"
+			(at 234.95 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dd2a7d9c-3352-4a71-b127-bdcb2b9284d3")
 		)
@@ -34237,6 +34259,17 @@
 			)
 		)
 		(property "LCSC Part" "C31850"
+			(at 234.95 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Assembly" "true"
 			(at 234.95 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -36401,7 +36434,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1112-P4")
-		(at -53.34 171.45 0)
+		(at -62.23 171.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36412,7 +36445,7 @@
 		(fields_autoplaced yes)
 		(uuid "0d5c7bea-61cc-46d8-b20a-dc0d5e71b21a")
 		(property "Reference" "Conn22"
-			(at -53.34 180.975 0)
+			(at -62.23 180.975 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -36422,7 +36455,7 @@
 			)
 		)
 		(property "Value" "SP1112/P4"
-			(at -53.34 182.88 0)
+			(at -62.23 182.88 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -36432,7 +36465,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -53.34 171.45 0)
+			(at -62.23 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -36443,7 +36476,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -53.34 171.45 0)
+			(at -62.23 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -36454,7 +36487,7 @@
 			)
 		)
 		(property "Description" "I²C 2"
-			(at -53.34 184.785 0)
+			(at -62.23 184.785 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -36464,7 +36497,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366898"
-			(at -53.34 171.45 0)
+			(at -62.23 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -36497,7 +36530,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1110-S5")
-		(at 234.95 222.25 0)
+		(at 234.95 233.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36508,7 +36541,7 @@
 		(fields_autoplaced yes)
 		(uuid "0fab24eb-acf3-420b-bd87-3e91441bde4c")
 		(property "Reference" "Plug60"
-			(at 234.95 209.804 0)
+			(at 234.95 221.234 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -36518,7 +36551,7 @@
 			)
 		)
 		(property "Value" "SP1110/S5"
-			(at 234.95 211.709 0)
+			(at 234.95 223.139 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -36528,7 +36561,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 222.25 0)
+			(at 234.95 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -36539,7 +36572,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at 234.95 222.25 0)
+			(at 234.95 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -36550,7 +36583,7 @@
 			)
 		)
 		(property "Description" "Weipu SP11 cable plug, 5 female contacts, front view"
-			(at 234.95 222.25 0)
+			(at 234.95 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -36561,7 +36594,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366895"
-			(at 234.95 222.25 0)
+			(at 234.95 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -37055,7 +37088,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1112-S4")
-		(at -38.1 119.38 0)
+		(at -46.99 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37066,7 +37099,7 @@
 		(fields_autoplaced yes)
 		(uuid "217cefdb-5f84-4076-837a-5fa97b0d99db")
 		(property "Reference" "Conn11"
-			(at -38.1 128.905 0)
+			(at -46.99 128.905 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -37076,7 +37109,7 @@
 			)
 		)
 		(property "Value" "SP1112/S4"
-			(at -38.1 130.81 0)
+			(at -46.99 130.81 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -37086,7 +37119,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -38.1 119.38 0)
+			(at -46.99 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -37097,7 +37130,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -38.1 119.38 0)
+			(at -46.99 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -37108,7 +37141,7 @@
 			)
 		)
 		(property "Description" "Scenic light"
-			(at -38.1 132.715 0)
+			(at -46.99 132.715 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -37118,7 +37151,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366890"
-			(at -38.1 119.38 0)
+			(at -46.99 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -37151,7 +37184,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1112-S4")
-		(at 135.89 -5.08 0)
+		(at 137.16 -15.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37162,7 +37195,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a89a14c-0270-4ba3-bc17-b9de18358fc5")
 		(property "Reference" "Conn40"
-			(at 135.89 4.445 0)
+			(at 137.16 -5.715 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -37172,7 +37205,7 @@
 			)
 		)
 		(property "Value" "SP1112/S4"
-			(at 135.89 6.35 0)
+			(at 137.16 -3.81 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -37182,7 +37215,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 -5.08 0)
+			(at 137.16 -15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -37193,7 +37226,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at 135.89 -5.08 0)
+			(at 137.16 -15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -37204,7 +37237,7 @@
 			)
 		)
 		(property "Description" "Fan"
-			(at 135.89 8.255 0)
+			(at 137.16 -1.905 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -37214,7 +37247,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366890"
-			(at 135.89 -5.08 0)
+			(at 137.16 -15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -37356,7 +37389,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1112-P4")
-		(at -15.24 171.45 0)
+		(at -24.13 171.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37367,7 +37400,7 @@
 		(fields_autoplaced yes)
 		(uuid "2eaa3509-d12a-4685-a4ef-0617562cfa5f")
 		(property "Reference" "Conn21"
-			(at -15.24 180.975 0)
+			(at -24.13 180.975 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -37377,7 +37410,7 @@
 			)
 		)
 		(property "Value" "SP1112/P4"
-			(at -15.24 182.88 0)
+			(at -24.13 182.88 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -37387,7 +37420,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -15.24 171.45 0)
+			(at -24.13 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -37398,7 +37431,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -15.24 171.45 0)
+			(at -24.13 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -37409,7 +37442,7 @@
 			)
 		)
 		(property "Description" "I²C 1"
-			(at -15.24 184.785 0)
+			(at -24.13 184.785 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -37419,7 +37452,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366898"
-			(at -15.24 171.45 0)
+			(at -24.13 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -37559,7 +37592,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x05_Socket")
-		(at 203.2 200.66 90)
+		(at 203.2 212.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37569,7 +37602,7 @@
 		(dnp no)
 		(uuid "310f1c07-56a0-4d2b-a824-6e0817921d39")
 		(property "Reference" "J60_1"
-			(at 203.1999 199.39 0)
+			(at 203.1999 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37581,7 +37614,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Socket"
-			(at 205.7399 199.39 0)
+			(at 205.7399 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37593,7 +37626,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 200.66 0)
+			(at 203.2 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37604,7 +37637,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 200.66 0)
+			(at 203.2 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37615,7 +37648,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated"
-			(at 203.2 200.66 0)
+			(at 203.2 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38639,7 +38672,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Socket")
-		(at 7.62 116.84 0)
+		(at -1.27 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -38650,7 +38683,7 @@
 		(fields_autoplaced yes)
 		(uuid "4ec7835f-9aac-4fbf-a6d5-03dce3552e2f")
 		(property "Reference" "J11_1"
-			(at 8.89 116.8399 0)
+			(at 0 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38662,7 +38695,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Socket"
-			(at 8.89 119.3799 0)
+			(at 0 119.3799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38674,7 +38707,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 7.62 116.84 0)
+			(at -1.27 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38685,7 +38718,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 7.62 116.84 0)
+			(at -1.27 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38696,7 +38729,7 @@
 			)
 		)
 		(property "Description" "JST_XH_B4B-XH-A_1x04_P2.50mm Plug"
-			(at 7.62 116.84 0)
+			(at -1.27 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38904,7 +38937,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Socket")
-		(at 7.62 189.23 0)
+		(at -1.27 189.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -38914,7 +38947,7 @@
 		(dnp no)
 		(uuid "5260c6bc-16d2-4c19-ad59-45e348c428e5")
 		(property "Reference" "J31_1"
-			(at 8.89 189.2299 0)
+			(at 0 189.2299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38926,7 +38959,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Socket"
-			(at 8.89 191.7699 0)
+			(at 0 191.7699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38938,7 +38971,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 7.62 189.23 0)
+			(at -1.27 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38949,7 +38982,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 7.62 189.23 0)
+			(at -1.27 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38960,7 +38993,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 7.62 189.23 0)
+			(at -1.27 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39173,7 +39206,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1110-P4")
-		(at 106.68 -5.08 0)
+		(at 107.95 -15.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39184,7 +39217,7 @@
 		(fields_autoplaced yes)
 		(uuid "5c21c6b2-cde7-4569-b0e8-80b97eb1c992")
 		(property "Reference" "Plug40"
-			(at 106.68 -17.526 0)
+			(at 107.95 -27.686 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -39194,7 +39227,7 @@
 			)
 		)
 		(property "Value" "SP1110/P4"
-			(at 106.68 -15.621 0)
+			(at 107.95 -25.781 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -39204,7 +39237,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 -5.08 0)
+			(at 107.95 -15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39215,7 +39248,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at 106.68 -5.08 0)
+			(at 107.95 -15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39226,7 +39259,7 @@
 			)
 		)
 		(property "Description" "Weipu SP11 cable plug, 4 male contacts, solder side view"
-			(at 106.68 -5.08 0)
+			(at 107.95 -15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39237,7 +39270,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366886"
-			(at 106.68 -5.08 0)
+			(at 107.95 -15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39450,7 +39483,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 8.89 138.43 180)
+		(at 0 138.43 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39461,7 +39494,7 @@
 		(fields_autoplaced yes)
 		(uuid "668acb5b-779d-4333-ac0c-580141c8245c")
 		(property "Reference" "J13_1"
-			(at 8.255 143.51 0)
+			(at -0.635 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39472,7 +39505,7 @@
 			)
 		)
 		(property "Value" "Pigtail"
-			(at 8.255 140.97 0)
+			(at -0.635 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39483,7 +39516,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 8.89 138.43 0)
+			(at 0 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39494,7 +39527,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 8.89 138.43 0)
+			(at 0 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39505,7 +39538,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 8.89 138.43 0)
+			(at 0 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39759,7 +39792,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1110-S4")
-		(at -85.09 171.45 0)
+		(at -93.98 171.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39769,7 +39802,7 @@
 		(dnp no)
 		(uuid "6ccf6260-05d2-4c36-b092-5dc963ff21a5")
 		(property "Reference" "Plug21"
-			(at -85.09 159.004 0)
+			(at -93.98 159.004 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -39779,7 +39812,7 @@
 			)
 		)
 		(property "Value" "SP1110/S4"
-			(at -85.09 160.909 0)
+			(at -93.98 160.909 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -39789,7 +39822,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -85.09 171.45 0)
+			(at -93.98 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39800,7 +39833,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -85.09 171.45 0)
+			(at -93.98 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39811,7 +39844,7 @@
 			)
 		)
 		(property "Description" "BME280"
-			(at -85.09 177.038 0)
+			(at -93.98 177.038 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -39821,7 +39854,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366894"
-			(at -85.09 171.45 0)
+			(at -93.98 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39854,7 +39887,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1112-P3")
-		(at -53.34 195.58 0)
+		(at -62.23 195.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39865,7 +39898,7 @@
 		(fields_autoplaced yes)
 		(uuid "6db490a1-05ae-4f69-b98e-fe5fa87f1d16")
 		(property "Reference" "Conn32"
-			(at -53.34 205.105 0)
+			(at -62.23 205.105 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -39875,7 +39908,7 @@
 			)
 		)
 		(property "Value" "SP1112/P3"
-			(at -53.34 207.01 0)
+			(at -62.23 207.01 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -39885,7 +39918,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -53.34 195.58 0)
+			(at -62.23 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39896,7 +39929,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -53.34 195.58 0)
+			(at -62.23 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39907,7 +39940,7 @@
 			)
 		)
 		(property "Description" "Dallas 2"
-			(at -53.34 208.915 0)
+			(at -62.23 208.915 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -39917,7 +39950,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366897"
-			(at -53.34 195.58 0)
+			(at -62.23 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -40048,7 +40081,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Socket")
-		(at -30.48 168.91 0)
+		(at -39.37 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40058,7 +40091,7 @@
 		(dnp no)
 		(uuid "71325164-9d9f-477e-b0e6-4c7386054ca7")
 		(property "Reference" "J21_2"
-			(at -29.21 168.9099 0)
+			(at -38.1 168.9099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40070,7 +40103,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Socket"
-			(at -29.21 171.4499 0)
+			(at -38.1 171.4499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40082,7 +40115,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -30.48 168.91 0)
+			(at -39.37 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40093,7 +40126,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -30.48 168.91 0)
+			(at -39.37 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40104,7 +40137,7 @@
 			)
 		)
 		(property "Description" "JST_PH_B4B-PH-K_1x04_P2.00mm Plug"
-			(at -30.48 168.91 0)
+			(at -39.37 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40551,7 +40584,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1112-P5")
-		(at 203.2 222.25 0)
+		(at 203.2 233.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40562,7 +40595,7 @@
 		(fields_autoplaced yes)
 		(uuid "7970b8f9-5311-4f3f-b476-ad0d03dd4220")
 		(property "Reference" "Conn60"
-			(at 203.2 231.775 0)
+			(at 203.2 243.205 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -40572,7 +40605,7 @@
 			)
 		)
 		(property "Value" "SP1112/P5"
-			(at 203.2 233.68 0)
+			(at 203.2 245.11 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -40582,7 +40615,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 222.25 0)
+			(at 203.2 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -40593,7 +40626,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at 203.2 222.25 0)
+			(at 203.2 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -40604,7 +40637,7 @@
 			)
 		)
 		(property "Description" "Load Cell"
-			(at 203.2 235.585 0)
+			(at 203.2 247.015 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -40614,7 +40647,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366899"
-			(at 203.2 222.25 0)
+			(at 203.2 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41187,7 +41220,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1110-S3")
-		(at -85.09 195.58 0)
+		(at -93.98 195.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -41197,7 +41230,7 @@
 		(dnp no)
 		(uuid "887bb9c2-dbb6-4067-9e91-0ec8da791900")
 		(property "Reference" "Plug31"
-			(at -85.09 183.134 0)
+			(at -93.98 183.134 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -41207,7 +41240,7 @@
 			)
 		)
 		(property "Value" "SP1110/S3"
-			(at -85.09 185.039 0)
+			(at -93.98 185.039 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -41217,7 +41250,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -85.09 195.58 0)
+			(at -93.98 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41228,7 +41261,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -85.09 195.58 0)
+			(at -93.98 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41239,7 +41272,7 @@
 			)
 		)
 		(property "Description" "DS18B20 1"
-			(at -85.09 196.088 0)
+			(at -93.98 196.088 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -41249,7 +41282,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366893"
-			(at -85.09 195.58 0)
+			(at -93.98 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41279,7 +41312,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1112-P3")
-		(at -15.24 195.58 0)
+		(at -24.13 195.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -41290,7 +41323,7 @@
 		(fields_autoplaced yes)
 		(uuid "8c89bf4b-456b-4a77-b883-0400e4d9136b")
 		(property "Reference" "Conn31"
-			(at -15.24 205.105 0)
+			(at -24.13 205.105 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -41300,7 +41333,7 @@
 			)
 		)
 		(property "Value" "SP1112/P3"
-			(at -15.24 207.01 0)
+			(at -24.13 207.01 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -41310,7 +41343,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -15.24 195.58 0)
+			(at -24.13 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41321,7 +41354,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -15.24 195.58 0)
+			(at -24.13 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41332,7 +41365,7 @@
 			)
 		)
 		(property "Description" "Dallas 1"
-			(at -15.24 208.915 0)
+			(at -24.13 208.915 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -41342,7 +41375,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366897"
-			(at -15.24 195.58 0)
+			(at -24.13 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41878,7 +41911,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1110-P4")
-		(at -68.58 119.38 0)
+		(at -77.47 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -41889,7 +41922,7 @@
 		(fields_autoplaced yes)
 		(uuid "a69cb85c-f8e8-4fc8-b684-b022c009cedc")
 		(property "Reference" "Plug11"
-			(at -68.58 106.934 0)
+			(at -77.47 106.934 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -41899,7 +41932,7 @@
 			)
 		)
 		(property "Value" "SP1110/P4"
-			(at -68.58 108.839 0)
+			(at -77.47 108.839 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -41909,7 +41942,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -68.58 119.38 0)
+			(at -77.47 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41920,7 +41953,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -68.58 119.38 0)
+			(at -77.47 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41931,7 +41964,7 @@
 			)
 		)
 		(property "Description" "Weipu SP11 cable plug, 4 male contacts, solder side view"
-			(at -68.58 119.38 0)
+			(at -77.47 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41942,7 +41975,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366886"
-			(at -68.58 119.38 0)
+			(at -77.47 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42154,7 +42187,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Socket")
-		(at 168.91 -7.62 0)
+		(at 170.18 -17.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42165,7 +42198,7 @@
 		(fields_autoplaced yes)
 		(uuid "ae5068da-1660-4086-a75c-93ceb9f61ffe")
 		(property "Reference" "J40_1"
-			(at 170.18 -7.6201 0)
+			(at 171.45 -17.7801 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42177,7 +42210,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Socket"
-			(at 170.18 -5.0801 0)
+			(at 171.45 -15.2401 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42189,7 +42222,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 -7.62 0)
+			(at 170.18 -17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42200,7 +42233,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 -7.62 0)
+			(at 170.18 -17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42211,7 +42244,7 @@
 			)
 		)
 		(property "Description" "Dupont 1x04 Connector"
-			(at 168.91 -7.62 0)
+			(at 170.18 -17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42328,7 +42361,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Socket")
-		(at 7.62 168.91 0)
+		(at -1.27 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42338,7 +42371,7 @@
 		(dnp no)
 		(uuid "b591afdd-27aa-49fc-b177-5a6d122ace2b")
 		(property "Reference" "J21_1"
-			(at 8.89 168.9099 0)
+			(at 0 168.9099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42350,7 +42383,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Socket"
-			(at 8.89 171.4499 0)
+			(at 0 171.4499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42362,7 +42395,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 7.62 168.91 0)
+			(at -1.27 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42373,7 +42406,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 7.62 168.91 0)
+			(at -1.27 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42384,7 +42417,7 @@
 			)
 		)
 		(property "Description" "JST_PH_B4B-PH-K_1x04_P2.00mm Plug"
-			(at 7.62 168.91 0)
+			(at -1.27 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42600,7 +42633,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1110-S4")
-		(at -113.03 171.45 0)
+		(at -121.92 171.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42610,7 +42643,7 @@
 		(dnp no)
 		(uuid "c85b7665-50db-4dcf-b665-bc135f9f8280")
 		(property "Reference" "Plug22"
-			(at -113.03 159.004 0)
+			(at -121.92 159.004 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -42620,7 +42653,7 @@
 			)
 		)
 		(property "Value" "SP1110/S4"
-			(at -113.03 160.909 0)
+			(at -121.92 160.909 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -42630,7 +42663,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -113.03 171.45 0)
+			(at -121.92 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42641,7 +42674,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -113.03 171.45 0)
+			(at -121.92 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42652,7 +42685,7 @@
 			)
 		)
 		(property "Description" "SHT30"
-			(at -113.03 177.038 0)
+			(at -121.92 177.038 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -42662,7 +42695,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366894"
-			(at -113.03 171.45 0)
+			(at -121.92 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42802,7 +42835,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1112-S2")
-		(at -38.1 144.78 0)
+		(at -46.99 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42813,7 +42846,7 @@
 		(fields_autoplaced yes)
 		(uuid "ce1b4a21-82e0-466a-9ee8-7e3099d7980b")
 		(property "Reference" "Conn13"
-			(at -38.1 154.305 0)
+			(at -46.99 154.305 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -42823,7 +42856,7 @@
 			)
 		)
 		(property "Value" "SP1112/S2"
-			(at -38.1 156.21 0)
+			(at -46.99 156.21 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -42833,7 +42866,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -38.1 144.78 0)
+			(at -46.99 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42844,7 +42877,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -38.1 144.78 0)
+			(at -46.99 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42855,7 +42888,7 @@
 			)
 		)
 		(property "Description" "Growlight"
-			(at -38.1 158.115 0)
+			(at -46.99 158.115 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -42865,7 +42898,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366888"
-			(at -38.1 144.78 0)
+			(at -46.99 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42995,7 +43028,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1110-P2")
-		(at -68.58 144.78 0)
+		(at -77.47 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43006,7 +43039,7 @@
 		(fields_autoplaced yes)
 		(uuid "d0319111-4e84-44d7-9ac0-ad853e44a5e5")
 		(property "Reference" "Plug13"
-			(at -68.58 132.334 0)
+			(at -77.47 132.334 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -43016,7 +43049,7 @@
 			)
 		)
 		(property "Value" "SP1110/P2"
-			(at -68.58 134.239 0)
+			(at -77.47 134.239 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -43026,7 +43059,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -68.58 144.78 0)
+			(at -77.47 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -43037,7 +43070,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -68.58 144.78 0)
+			(at -77.47 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -43048,7 +43081,7 @@
 			)
 		)
 		(property "Description" "Weipu SP11 cable plug, 2 male contacts, solder side view"
-			(at -68.58 144.78 0)
+			(at -77.47 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -43059,7 +43092,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366884"
-			(at -68.58 144.78 0)
+			(at -77.47 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -43163,6 +43196,17 @@
 			)
 		)
 		(property "Source" "LCSC"
+			(at 317.5 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Assembly" "true"
 			(at 317.5 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -43667,7 +43711,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Socket")
-		(at -30.48 189.23 0)
+		(at -39.37 189.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43677,7 +43721,7 @@
 		(dnp no)
 		(uuid "f5ca9759-09ee-4c97-8816-ecba6b9b1347")
 		(property "Reference" "J31_2"
-			(at -29.21 189.2299 0)
+			(at -38.1 189.2299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43689,7 +43733,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Socket"
-			(at -29.21 191.7699 0)
+			(at -38.1 191.7699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43701,7 +43745,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -30.48 189.23 0)
+			(at -39.37 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43712,7 +43756,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -30.48 189.23 0)
+			(at -39.37 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43723,7 +43767,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at -30.48 189.23 0)
+			(at -39.37 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43969,7 +44013,7 @@
 	)
 	(symbol
 		(lib_id "fraxinas:SP1110-S3")
-		(at -113.03 195.58 0)
+		(at -121.92 195.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43979,7 +44023,7 @@
 		(dnp no)
 		(uuid "fdf0d7df-e528-4c31-9b23-7ffc546c3652")
 		(property "Reference" "Plug32"
-			(at -113.03 183.134 0)
+			(at -121.92 183.134 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -43989,7 +44033,7 @@
 			)
 		)
 		(property "Value" "SP1110/S3"
-			(at -113.03 185.039 0)
+			(at -121.92 185.039 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -43999,7 +44043,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at -113.03 195.58 0)
+			(at -121.92 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -44010,7 +44054,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.weipuconnector.com/wp-content/uploads/2023/11/WEIPU-SP11-Series.pdf"
-			(at -113.03 195.58 0)
+			(at -121.92 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -44021,7 +44065,7 @@
 			)
 		)
 		(property "Description" "DS18B20 2"
-			(at -113.03 196.088 0)
+			(at -121.92 196.088 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -44031,7 +44075,7 @@
 			)
 		)
 		(property "LCSC Part" "C5366893"
-			(at -113.03 195.58 0)
+			(at -121.92 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)

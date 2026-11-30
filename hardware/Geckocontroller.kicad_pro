@@ -711,7 +711,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "Geckocontroller.step",
+      "step": "Geckocontroller-case/Geckocontroller.step",
       "svg": "",
       "vrml": ""
     },
@@ -841,7 +841,7 @@
           "show": true
         }
       ],
-      "filter_string": "j",
+      "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
