@@ -10,6 +10,7 @@
 		(rev "${Revision}")
 		(company "Purple Gecko Design & Technik")
 		(comment 1 "git.fraxinas.dev/geckocontroller")
+		(comment 2 "CERN-OHL-S-2.0")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"

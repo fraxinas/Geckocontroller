@@ -1,6 +1,6 @@
 # Geckocontroller
 
-(CC) 2021-2026 by Andreas Frisch <github@fraxinas.dev>
+Copyright 2021-2026 Andreas Frisch <git@fraxinas.dev>
 
 ## OwO what's this?
 **`geckocontroller` is an ESP32-based all-in-one solution for terrarium automation.**
@@ -134,3 +134,8 @@ There's an illustrated write-up of the project available at [purplegecko.de](htt
 | 2026-10-17 |         | Deploy new Controller Hardware                   |
 | 2026-11-18 |         | Replace HW of Console with ESP32-DevkitC         |
 | 2026-11-26 |         | Featured project article on [Hackaday](https://hackaday.com/2026/11/26/location-accurate-weather-for-your-gecko/)             |
+
+## License
+* Hardware (`hardware/`): [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt)
+* Software (`software/`): [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+* Details in [LICENSE](LICENSE)
