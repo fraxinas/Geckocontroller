@@ -5,3 +5,5 @@ gerber*.zip
 production/
 *.stl
 .history/
+Geckocontroller-case/*
+!Geckocontroller-case/*.scad
