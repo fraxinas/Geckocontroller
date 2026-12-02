@@ -80,6 +80,7 @@ static const char *const E_SUNSET_TEST = "button.geckocontrol_sunset_test";
 static const char *const E_WEATHER_OVERRIDE = "select.geckocontrol_weather_override_test";
 static const char *const E_DAY_MANUAL = "switch.geckocontrol_daylight_manual";
 static const char *const E_DAY_LEVEL = "number.geckocontrol_daylight_manual_level";
+static const char *const E_RESTART = "button.geckocontrol_restart";
 
 // Material Design Icons 7.4.47 codepoints (see icon fonts in gecko-console.yaml)
 #define ICON_THERMOMETER "\U000F050F"
@@ -241,6 +242,8 @@ enum Ctl : uint8_t {
   C_WEATHER_TEST,
   C_DAY_MANUAL,
   C_DAY_LEVEL,
+  C_RESTART_CONTROLLER,
+  C_RESTART_CONSOLE,
   C_COUNT,
   C_NONE = 0xFF,
 };
@@ -351,10 +354,16 @@ static const Control TESTS_CONTROLS[] = {
     {C_WEATHER_TEST, Kind::BUTTON, {8, 100, W - 16, 60}},
 };
 
-// Settings: network info lines; display brightness slider in the usual slider row.
+// Settings: network info lines, display brightness slider below them, and at the bottom the
+// "Reboot" row: the controller (through Home Assistant) and the console itself, each tapped twice to
+// confirm. The slider comes first, so the encoder focus never starts on a reboot button.
 static constexpr Box SETTINGS_INFO{0, 30, W, 74};
+static constexpr int SETTINGS_SLIDER_LABEL_Y = 118;
+static constexpr int SETTINGS_REBOOT_Y = 182, SETTINGS_REBOOT_H = 52;
 static const Control SETTINGS_CONTROLS[] = {
-    {C_BACKLIGHT, Kind::SLIDER, SLIDER_BOX},
+    {C_BACKLIGHT, Kind::SLIDER, {8, 128, W - 16, 44}},
+    {C_RESTART_CONTROLLER, Kind::CONFIRM, {84, SETTINGS_REBOOT_Y, 112, SETTINGS_REBOOT_H}},
+    {C_RESTART_CONSOLE, Kind::CONFIRM, {200, SETTINGS_REBOOT_Y, 112, SETTINGS_REBOOT_H}},
 };
 
 inline float sval(sensor::Sensor *s) { return s->has_state() ? s->state : NAN; }
@@ -905,7 +914,7 @@ static constexpr Box BACK_FOCUS = {2, 1, 30, HEADER_H - 2};  // encoder focus fr
       case Page::SCENIC: n = 3; return SCENIC_CONTROLS;
       case Page::GECKO: n = 1; return GECKO_CONTROLS;
       case Page::TESTS: n = 3; return TESTS_CONTROLS;
-      case Page::SETTINGS: n = 1; return SETTINGS_CONTROLS;
+      case Page::SETTINGS: n = 3; return SETTINGS_CONTROLS;
       default: n = 0; return nullptr;
     }
   }
@@ -1221,6 +1230,16 @@ static constexpr Box BACK_FOCUS = {2, 1, 30, HEADER_H - 2};  // encoder focus fr
         if (this->confirmed_(C_REFILLED))
           id(ha_call).execute(std::string("button.press"), std::string(E_REFILLED));
         break;
+      case C_RESTART_CONTROLLER:
+        if (this->confirmed_(C_RESTART_CONTROLLER))
+          id(ha_call).execute(std::string("button.press"), std::string(E_RESTART));
+        break;
+      case C_RESTART_CONSOLE:
+        if (this->confirmed_(C_RESTART_CONSOLE)) {
+          ESP_LOGI(TAG, "restart requested on the Settings page");
+          App.safe_reboot();
+        }
+        break;
       case C_SUNRISE_TEST:
         id(ha_call).execute(std::string("button.press"), std::string(E_SUNRISE_TEST));
         break;
@@ -1414,8 +1433,8 @@ static constexpr Box BACK_FOCUS = {2, 1, 30, HEADER_H - 2};  // encoder focus fr
     it.end_clipping();
   }
 
-  void draw_slider_label_(Display &it, const char *label) {
-    this->text_(it, 12, SLIDER_LABEL_Y, &id(tiny_font), TEXT_DIM, TextAlign::CENTER_LEFT, label);
+  void draw_slider_label_(Display &it, const char *label, int y = SLIDER_LABEL_Y) {
+    this->text_(it, 12, y, &id(tiny_font), TEXT_DIM, TextAlign::CENTER_LEFT, label);
   }
 
   // Colour wheel: hue = angle (0 deg = red at the right, clockwise like Home Assistant's wheel),
@@ -2462,8 +2481,16 @@ static constexpr Box BACK_FOCUS = {2, 1, 30, HEADER_H - 2};  // encoder focus fr
       line(76, "Signal", buf);
       line(94, "ESPHome", ESPHOME_VERSION);
     }
-    this->draw_slider_label_(it, "Display brightness");
+    this->draw_slider_label_(it, "Display brightness", SETTINGS_SLIDER_LABEL_Y);
     this->draw_slider_(it, SETTINGS_CONTROLS[0]);
+    this->text_(it, 12, SETTINGS_REBOOT_Y + SETTINGS_REBOOT_H / 2, &id(tiny_font), TEXT_DIM,
+                TextAlign::CENTER_LEFT, "Reboot");
+    for (int i = 1; i <= 2; i++) {
+      const Control &c = SETTINGS_CONTROLS[i];
+      const bool armed = this->armed_(c.id);
+      const char *label = armed ? "Confirm?" : (i == 1 ? "Controller" : "Console");
+      this->draw_button_(it, c, nullptr, label, armed ? ARMED : TILE_BG);
+    }
   }
 
   // ---------------------------------------------------------------- state

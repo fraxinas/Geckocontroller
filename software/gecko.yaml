@@ -82,6 +82,9 @@ external_components:
 wifi:
   ssid: !secret wifi_ssid
   password: !secret wifi_password
+  # Never reboot for a lost Wi-Fi (default 15min): a reboot drops every output and restarts the
+  # weather fallback's wait. The terrarium runs on its own; Wi-Fi reconnects without one.
+  reboot_timeout: 0s
 
   # Enable fallback hotspot (captive portal) in case wifi connection fails
   ap:
@@ -97,7 +100,19 @@ logger:
     nau7802: INFO  # "Got value" every second (gecko_scale)
 
 # Enable Home Assistant API
+# SECURITY: the API is unencrypted and OTA has no password, deliberately so during development.
+# Anyone on this network can then switch the heaters and the pump or flash firmware. Keep the
+# device on an isolated network, and once it is done set
+#   api:
+#     encryption:
+#       key: !secret api_encryption_key   # 32 bytes, base64 (`openssl rand -base64 32`)
+#   ota:
+#     - platform: esphome
+#       password: !secret ota_password
 api:
+  # Never reboot while Home Assistant is away (default 15min): a reboot drops every output, and the
+  # weather fallback only starts `geckoweather.fallback.timeout` after each boot.
+  reboot_timeout: 0s
 ota:
   - platform: esphome
 
@@ -373,6 +388,11 @@ select:
           id(gecko_weather).set_weather_code(codes[i], true);
 
 button:
+  # Reboots the controller -- e.g. to get out of a stuck state. Also on the console's Settings page.
+  - platform: restart
+    name: "Restart"
+    entity_category: config
+
   # Testing aids: play the sunrise / sunset sweep now, at 10 s per step (~1 min). Day/night is not
   # touched; while the sweep runs the daylight lamp is off (the heat lamp heats instead) and the
   # growlight cross-fades as at the real thing. Also on the console's Settings page.

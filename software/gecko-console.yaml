@@ -72,6 +72,17 @@ captive_portal:
 logger:
   level: DEBUG
 
+# SECURITY: the API is unencrypted and OTA has no password, deliberately so during development.
+# Anyone on this network can then flash this console or pose as it -- and it may perform Home
+# Assistant actions, so reach other devices through HA. Keep it on an isolated network, and once it
+# is done set
+#   api:
+#     encryption:
+#       key: !secret console_api_encryption_key   # 32 bytes, base64 (`openssl rand -base64 32`)
+#   ota:
+#     - platform: esphome
+#       password: !secret ota_password
+# The captive portal below also takes firmware uploads, without a login, while the hotspot is up.
 api:
 
 ota:
