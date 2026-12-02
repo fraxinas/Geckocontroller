@@ -25,6 +25,8 @@ namespace geckolights {
 class GeckoBrightnessOutput : public light::LightOutput {
  public:
   void set_output(output::FloatOutput *output) { this->output_ = output; }
+  // While *inhibit is true the output stays at 0, whatever the light entity says (heat cutoff).
+  void set_inhibit(const bool *inhibit) { this->inhibit_ = inhibit; }
   light::LightTraits get_traits() override {
     auto traits = light::LightTraits();
     traits.set_supported_color_modes({light::ColorMode::BRIGHTNESS});
@@ -33,11 +35,12 @@ class GeckoBrightnessOutput : public light::LightOutput {
   void write_state(light::LightState *state) override {
     float bright;
     state->current_values_as_brightness(&bright);
-    this->output_->set_level(bright);
+    this->output_->set_level(this->inhibit_ != nullptr && *this->inhibit_ ? 0.0f : bright);
   }
 
  protected:
   output::FloatOutput *output_{nullptr};
+  const bool *inhibit_{nullptr};
 };
 
 class GeckoRGBOutput : public light::LightOutput {
@@ -187,6 +190,14 @@ class GeckoLights : public Component, public output::FloatOutput {
   void set_daylight_manual(optional<float> level);
   optional<float> daylight_manual() const { return this->daylight_manual_; }
 
+  // Heat cutoff (geckoalarm's "Heat Cutoff": a temperature sensor dead or above its maximum): both
+  // heaters off at once and held at 0 at their outputs -- against the thermostat, PID calibration,
+  // the daylight lamp held by hand and Home Assistant alike -- until released. On release the
+  // thermostat's next write sets them again.
+  void set_heat_cutoff(bool cut);
+  bool heat_cutoff() const { return this->heat_cutoff_; }
+  const bool *heat_cutoff_flag() const { return &this->heat_cutoff_; }
+
   // --- Illumination controller (see update_illumination_ in the .cpp for the whole scheme) ---
   // How bright the terrarium *looks*, as opposed to how much heat the daylight lamp is making.
   // Driven by the sky attenuation scaled by the sun's elevation, and rendered on the growlight
@@ -271,6 +282,7 @@ class GeckoLights : public Component, public output::FloatOutput {
   bool test_pace_{false};
   optional<float> last_heat_output_{};                // last thermostat demand, to re-route it at once
   optional<float> daylight_manual_{};                 // daylight lamp level held by hand (0-1)
+  bool heat_cutoff_{false};                           // both heaters held off (set_heat_cutoff)
 
   // --- Illumination controller state ---
   sun::Sun *sun_{nullptr};

@@ -132,10 +132,11 @@ CONFIG_SCHEMA = cv.Schema(
 ).extend(cv.COMPONENT_SCHEMA)
 
 
-async def _register_mono_light(parent_setter, conf):
+async def _register_mono_light(parent, parent_setter, conf):
     out = cg.new_Pvariable(conf[CONF_OUTPUT_ID])
     await light.register_light(out, conf)
     cg.add(out.set_output(await cg.get_variable(conf[CONF_OUTPUT])))
+    cg.add(out.set_inhibit(parent.heat_cutoff_flag()))  # both are heaters
     cg.add(parent_setter(await cg.get_variable(conf[CONF_ID])))
 
 
@@ -143,8 +144,8 @@ async def to_code(config):
     var = cg.new_Pvariable(config[CONF_ID])
     await cg.register_component(var, config)
 
-    await _register_mono_light(var.set_heat_lamp, config[CONF_HEAT_LAMP])
-    await _register_mono_light(var.set_day_light, config[CONF_DAY_LIGHT])
+    await _register_mono_light(var, var.set_heat_lamp, config[CONF_HEAT_LAMP])
+    await _register_mono_light(var, var.set_day_light, config[CONF_DAY_LIGHT])
 
     sc = config[CONF_SCENIC_LIGHT]
     sc_out = cg.new_Pvariable(sc[CONF_OUTPUT_ID])

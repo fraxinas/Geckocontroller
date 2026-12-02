@@ -1426,6 +1426,16 @@ geckoalarm:
     name: "Sensor Problem"
   sensor_problem_details:
     name: "Sensor Problem Details"
+  # Both heaters off while a max_temperature sensor reads above its maximum (at once) or has had no
+  # reading for sensor_timeout -- the ceiling's filter drops readings >= 60 °C, so those count as
+  # none -- or while the overtemperature alarm is on. A heating calibration is aborted.
+  heat_cutoff:
+    name: "Heat Cutoff"
+    on_state:
+      - lambda: |-
+          id(gecko_lights).set_heat_cutoff(x);
+          if (x && (id(calibration_target) == 1 || id(calibration_target) == 2))
+            id(gecko_pid).abort_calibration();
 
 # PID auto-calibration: owns 5 tuned parameter sets (heat_day/heat_night/cool/humidify/dehumidify),
 # persists them, and swaps the active set per climate action. The thermostat's heating set is

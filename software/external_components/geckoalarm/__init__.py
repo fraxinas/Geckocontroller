@@ -31,6 +31,7 @@ CONF_MAX_TEMPERATURE = "max_temperature"
 CONF_MAX_TEMPERATURE_DELAY = "max_temperature_delay"
 CONF_MAX = "max"
 CONF_MIN = "min"
+CONF_HEAT_CUTOFF = "heat_cutoff"
 
 # A watched sensor: its id alone, or with a timeout of its own. `raw`: judged by the driver's
 # readings before the filters -- for sensors whose filters hold steady values back (delta).
@@ -101,6 +102,11 @@ CONFIG_SCHEMA = cv.Schema(
         cv.Optional(CONF_SENSOR_PROBLEM_DETAILS): text_sensor.text_sensor_schema(
             icon="mdi:alert-circle-outline"
         ),
+        # Heaters to be cut: a `max_temperature` sensor above its maximum or without a reading for
+        # `sensor_timeout`, or the overtemperature alarm on. Wire its on_state to the heat output.
+        cv.Optional(CONF_HEAT_CUTOFF): binary_sensor.binary_sensor_schema(
+            device_class=DEVICE_CLASS_PROBLEM, icon="mdi:radiator-off"
+        ),
         **{
             cv.Optional(key): binary_sensor.binary_sensor_schema(
                 device_class=DEVICE_CLASS_PROBLEM, icon=icon
@@ -123,7 +129,11 @@ async def to_code(config):
     cg.add(var.set_delay(config[CONF_DELAY]))
     cg.add(var.set_clear_delay(config[CONF_CLEAR_DELAY]))
     for m in config[CONF_MAX_TEMPERATURE]:
-        cg.add(var.add_max_temperature(await cg.get_variable(m[CONF_SENSOR]), m[CONF_MAX]))
+        cg.add(
+            var.add_max_temperature(
+                await cg.get_variable(m[CONF_SENSOR]), m[CONF_MAX], config[CONF_SENSOR_TIMEOUT]
+            )
+        )
     cg.add(var.set_max_temperature_delay(config[CONF_MAX_TEMPERATURE_DELAY]))
     for key, (alarm, _) in ALARMS.items():
         if key in config:
@@ -143,3 +153,5 @@ async def to_code(config):
         cg.add(var.set_sensor_problem(await binary_sensor.new_binary_sensor(config[CONF_SENSOR_PROBLEM])))
     if CONF_SENSOR_PROBLEM_DETAILS in config:
         cg.add(var.set_sensor_problem_details(await text_sensor.new_text_sensor(config[CONF_SENSOR_PROBLEM_DETAILS])))
+    if CONF_HEAT_CUTOFF in config:
+        cg.add(var.set_heat_cutoff(await binary_sensor.new_binary_sensor(config[CONF_HEAT_CUTOFF])))

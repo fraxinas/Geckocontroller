@@ -12,6 +12,13 @@ static const char *const TAG = "geckopid";
 static const uint32_t CALIB_MAGIC = 0xCA11B004;  // bumped: CalibData layout changed (heat -> heat_day/heat_night)
 static const uint32_t PREF_HASH = 0x6743'5044;  // "gPID"
 
+// PIDClimate has no public way to stop a running autotune: its autotuner_ keeps overriding the
+// PID output until it completes. The member is protected; a derived class may name it, and the
+// member pointer taken there works on any PIDClimate (standard C++, no patch to ESPHome).
+struct AutotunerAccess : pid::PIDClimate {
+  static void stop(pid::PIDClimate *c) { (c->*(&AutotunerAccess::autotuner_)).reset(); }
+};
+
 void GeckoPid::setup() {
   this->pref_ = global_preferences->make_preference<CalibData>(PREF_HASH);
   if (!this->pref_.load(&this->data_) || this->data_.magic != CALIB_MAGIC) {
@@ -164,6 +171,10 @@ void GeckoPid::finish_(bool ok) {
   if (this->calib_target_ != nullptr)
     globals::id(this->calib_target_) = 0;  // actuators -> normal operation
   if (this->active_climate_ != nullptr) {
+    // Aborted or timed out: the autotuner would go on driving the output full on / off (a finished
+    // one no longer does, and is kept so dump_config shows its result).
+    if (!ok)
+      AutotunerAccess::stop(this->active_climate_);
     auto call = this->active_climate_->make_call();
     call.set_mode(this->saved_mode_);
     call.perform();

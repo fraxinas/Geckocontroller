@@ -484,6 +484,13 @@ bool GeckoLights::drive_lamp_(light::LightState *lamp, float level, optional<uin
 // ported from the old gecko.yaml `heater` write_action lambda.
 void GeckoLights::write_state(float state) {
   this->last_heat_output_ = state;  // also on the calibration / OFF paths: re-routing replays it
+  // Heat cutoff first: the outputs are gated anyway, this keeps the entities showing it too (a lamp
+  // switched on from HA meanwhile goes back off on the next PID cycle).
+  if (this->heat_cutoff_) {
+    drive_lamp_(this->day_light_, 0.0f);
+    drive_lamp_(this->heat_lamp_, 0.0f);
+    return;
+  }
   // During heating calibration the PID relay output is routed here; drive only the targeted lamp
   // directly (no attenuation math) so the autotune relay is clean. The target selects the lamp
   // regardless of actual day/night: 1 == heat_day (daylight lamp), 2 == heat_night (heat lamp).
@@ -556,8 +563,24 @@ void GeckoLights::set_daylight_manual(optional<float> level) {
   }
   if (this->last_heat_output_.has_value())
     this->reroute_heat_();  // now, not on the next PID cycle
-  else if (level.has_value())
+  else if (level.has_value() && !this->heat_cutoff_)
     drive_lamp_(this->day_light_, *level, MANUAL_FADE_MS);  // before the thermostat's first write
+}
+
+void GeckoLights::set_heat_cutoff(bool cut) {
+  if (cut == this->heat_cutoff_)
+    return;
+  this->heat_cutoff_ = cut;
+  if (cut) {
+    ESP_LOGW(TAG, "heat cutoff: daylight lamp and heat lamp off");
+    drive_lamp_(this->day_light_, 0.0f);
+    drive_lamp_(this->heat_lamp_, 0.0f);
+  } else {
+    // Not re-routed: the last demand dates from before the fault. With the thermostat off, let its
+    // OFF path run again, as on entering OFF.
+    ESP_LOGI(TAG, "heat cutoff released, heaters back to the thermostat on its next cycle");
+    this->thermostat_off_ = false;
+  }
 }
 
 // ------------------- Illumination controller -------------------

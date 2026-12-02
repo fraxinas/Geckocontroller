@@ -16,6 +16,15 @@
 // after `max_temperature_delay`. It clears once the setpoint deviation and every maximum are back
 // inside by the temperature hysteresis for `clear_delay`.
 //
+// Heat cutoff (`heat_cutoff`): the thermostat only acts on readings, so a dead or implausibly hot
+// sensor leaves its heater at the last output. The heaters are therefore cut -- an `on_state`
+// automation hands the state to the heat output -- while
+//   - a `max_temperature` sensor reads above its maximum (at once, no delay), until every one is back
+//     below it by the temperature hysteresis,
+//   - a `max_temperature` sensor has had no reading for `sensor_timeout` (a filter dropping
+//     implausible values, such as the ceiling's >= 60 °C, counts as no reading), or
+//   - the overtemperature alarm is on (also catches a lamp held on by hand).
+//
 // Sensor health: a watched sensor that has not delivered a valid reading (not NaN and inside its
 // `min` / `max`, through its filters -- or before them with `raw`) for its timeout is a problem --
 // missing (never found at boot), broken, unplugged from an analog front end that still reads
@@ -63,7 +72,11 @@ class GeckoAlarm : public Component {
   void set_humidity_hysteresis(float rh) { this->hum_hysteresis_ = rh; }
   void set_delay(uint32_t ms) { this->delay_ms_ = ms; }
   void set_clear_delay(uint32_t ms) { this->clear_delay_ms_ = ms; }
-  void add_max_temperature(sensor::Sensor *s, float max) { this->max_temps_.push_back({s, max}); }
+  void add_max_temperature(sensor::Sensor *s, float max, uint32_t timeout_ms) {
+    MaxTemp m{s, max};
+    m.timeout_ms = timeout_ms;
+    this->max_temps_.push_back(m);
+  }
   void set_max_temperature_delay(uint32_t ms) { this->max_temp_delay_ms_ = ms; }
   void set_sensor(Alarm a, binary_sensor::BinarySensor *s) { this->state_[idx(a)].sensor = s; }
   void add_watched_sensor(sensor::Sensor *s, uint32_t timeout_ms, bool raw, float min, float max) {
@@ -74,6 +87,7 @@ class GeckoAlarm : public Component {
   }
   void set_sensor_problem(binary_sensor::BinarySensor *s) { this->sensor_problem_.sensor = s; }
   void set_sensor_problem_details(text_sensor::TextSensor *s) { this->details_ = s; }
+  void set_heat_cutoff(binary_sensor::BinarySensor *s) { this->heat_cutoff_sensor_ = s; }
 #ifdef USE_GECKOALARM_WEATHER
   void set_weather(geckoweather::GeckoWeather *w, uint32_t stale_timeout_ms) {
     this->weather_ = w;
@@ -82,6 +96,7 @@ class GeckoAlarm : public Component {
 #endif
 
   bool active(Alarm a) const { return this->state_[idx(a)].on; }
+  bool heat_cutoff() const { return this->heat_cutoff_; }
 
   void setup() override;
   void dump_config() override;
@@ -119,7 +134,10 @@ class GeckoAlarm : public Component {
   struct MaxTemp {
     sensor::Sensor *sensor;
     float max;
-    Timer raise;  // above the maximum since
+    Timer raise;            // above the maximum since
+    uint32_t timeout_ms{0};  // no reading for this long cuts the heat
+    uint32_t last_ok{0};     // millis() of the last reading (or of setup)
+    bool hot{false};         // above the maximum, not yet back below it by the hysteresis
   };
 
   // One condition of an alarm: how far its value is beyond the limit in the alarm's direction
@@ -146,6 +164,7 @@ class GeckoAlarm : public Component {
 
   void check_();
   void check_sensors_();
+  void check_heat_cutoff_();
   bool weather_bad_(Watched &w, uint32_t now);
   void update_(Alarm a, const Cond *conds, size_t n, float hysteresis);
 
@@ -164,6 +183,8 @@ class GeckoAlarm : public Component {
   std::vector<Watched> watched_;
   State sensor_problem_;
   text_sensor::TextSensor *details_{nullptr};
+  binary_sensor::BinarySensor *heat_cutoff_sensor_{nullptr};
+  bool heat_cutoff_{false};
 #ifdef USE_GECKOALARM_WEATHER
   geckoweather::GeckoWeather *weather_{nullptr};
   uint32_t stale_timeout_ms_{0};

@@ -37,6 +37,8 @@ void GeckoAlarm::setup() {
     this->sensor_problem_.sensor->publish_initial_state(false);
   if (this->details_ != nullptr)
     this->details_->publish_state("");
+  if (this->heat_cutoff_sensor_ != nullptr)
+    this->heat_cutoff_sensor_->publish_initial_state(false);
 #ifdef USE_GECKOALARM_WEATHER
   // the historic feeds, after the configured sensors; only the temperature has a stale timeout
   if (this->weather_ != nullptr) {
@@ -65,6 +67,13 @@ void GeckoAlarm::setup() {
     else
       this->watched_[i].sensor->add_on_state_callback(ok);
   }
+  for (auto &m : this->max_temps_) {
+    m.last_ok = now;
+    m.sensor->add_on_state_callback([&m](float x) {
+      if (!std::isnan(x))
+        m.last_ok = millis();
+    });
+  }
   this->set_interval("check", CHECK_MS, [this]() { this->check_(); });
 }
 
@@ -90,6 +99,47 @@ void GeckoAlarm::check_() {
   const Cond low{hs - h - this->hum_deficit_, &dry.raise, this->delay_ms_, nullptr, h, hs};
   this->update_(Alarm::LOW_HUMIDITY, &low, 1, this->hum_hysteresis_);
   this->check_sensors_();
+  this->check_heat_cutoff_();
+}
+
+void GeckoAlarm::check_heat_cutoff_() {
+  const uint32_t now = millis();
+  bool cut = this->state_[idx(Alarm::OVERTEMPERATURE)].on;
+  const char *why = cut ? "overtemperature alarm" : nullptr;
+  const MaxTemp *culprit = nullptr;
+  for (auto &m : this->max_temps_) {
+    if (now - m.last_ok > m.timeout_ms) {
+      m.hot = false;  // judged again from its next reading
+      cut = true;
+      if (why == nullptr) {
+        why = "no reading";
+        culprit = &m;
+      }
+      continue;
+    }
+    const float v = m.sensor->state;
+    if (v > m.max)
+      m.hot = true;
+    else if (v < m.max - this->temp_hysteresis_)
+      m.hot = false;
+    if (m.hot) {
+      cut = true;
+      if (why == nullptr) {
+        why = "above its maximum";
+        culprit = &m;
+      }
+    }
+  }
+  if (cut == this->heat_cutoff_)
+    return;
+  this->heat_cutoff_ = cut;
+  if (cut)
+    ESP_LOGE(TAG, "heat cutoff: %s%s%s", culprit != nullptr ? culprit->sensor->get_name().c_str() : "",
+             culprit != nullptr ? ": " : "", why);
+  else
+    ESP_LOGW(TAG, "heat cutoff released");
+  if (this->heat_cutoff_sensor_ != nullptr)
+    this->heat_cutoff_sensor_->publish_state(cut);
 }
 
 void GeckoAlarm::check_sensors_() {
@@ -220,6 +270,7 @@ void GeckoAlarm::dump_config() {
                     (unsigned) (w.timeout_ms / 1000));
   }
   LOG_BINARY_SENSOR("  ", "sensor problem", this->sensor_problem_.sensor);
+  LOG_BINARY_SENSOR("  ", "heat cutoff", this->heat_cutoff_sensor_);
   LOG_TEXT_SENSOR("  ", "sensor problem details", this->details_);
 }
 
