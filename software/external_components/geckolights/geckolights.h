@@ -245,6 +245,7 @@ class GeckoLights : public Component, public output::FloatOutput {
   void start_illumination_cycle_(uint32_t now);  // draw the next (randomised) growlight cycle
   void set_growlight_(bool on);            // switched strip (slow-PWM phase)
   void set_growlight_level_(float level, uint32_t fade_ms);  // dimmable light (entity -> relay power)
+  void extend_illum_fade_(uint32_t end);   // keep the running growlight fade going until at least `end`
   // --- Passing clouds ---
   void set_clouds_(float clouds);          // weather changed how much broken cloud drifts across
   void schedule_cloud_();                  // clear gap, then the next cloud
@@ -299,11 +300,11 @@ class GeckoLights : public Component, public output::FloatOutput {
   bool illum_active_{false};           // controller drove the lights on its last update
   bool illum_dark_{false};             // a weather effect held the growlight off on the last update
   float illum_published_{NAN};         // last value pushed to illum_sens_
+  uint32_t illum_fade_end_{0};         // millis() at which the running growlight fade (hand-over, cloud, storm) completes
 
   // --- Passing clouds ---
   float clouds_{0.0f};                 // weather: how much broken cloud drifts across, 0..1
   float cloud_factor_{1.0f};           // current cloud dimming on the setpoint, 1 = clear sun
-  uint32_t cloud_fade_end_{0};         // millis() at which the running cloud fade completes
   bool cloud_chain_{false};            // a gap -> cloud -> gap timeout chain is running
 };
 

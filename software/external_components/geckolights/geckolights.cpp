@@ -602,7 +602,7 @@ void GeckoLights::set_heat_cutoff(bool cut) {
 // of it. By day it stays dark; it is there for the sunrise/sunset sweeps, Lightning and the moon.
 
 // Growlight fade between samples. The sun moves it by well under a percent a minute, so short.
-static constexpr uint32_t ILLUM_FADE_MS = 1000;
+static constexpr uint32_t ILLUM_FADE_MS = 2000;
 static constexpr float ILLUM_CYCLE_VARIANCE = 0.5f;  // cycle length: nominal period +/- 50%
 // Spelled out rather than reusing the Arduino core's DEG_TO_RAD: that one is a double macro,
 // which would silently widen the whole sun_factor_ computation.
@@ -718,19 +718,21 @@ void GeckoLights::update_illumination_() {
   const bool dark = this->dark_scene_();
   if (dark)
     setpoint = 0.0f;
-  // While a cloud fades, every render -- the cloud's own and any sample in between -- fades over
-  // what is left of it; a fixed short fade would snap the growlight to the cloud's end state.
   const uint32_t now = millis();
-  int32_t fade_left = (int32_t) (this->cloud_fade_end_ - now);
-  uint32_t fade = fade_left > (int32_t) ILLUM_FADE_MS ? (uint32_t) fade_left : ILLUM_FADE_MS;
   // Taking the day over -- typically from the sunrise sweep, which ends on a bright warm amber --
-  // cross-fades at the sweep's own pace: the growlight comes up as the scenic RGB goes down.
-  uint32_t handover = this->sweep_step_ms_();
-  if (!this->illum_active_ && handover > fade)
-    fade = handover;
-  if (dark != this->illum_dark_ && DARK_FADE_MS > fade)
-    fade = DARK_FADE_MS;
+  // cross-fades at the sweep's own pace: the growlight comes up as the scenic RGB goes down. A storm
+  // moving in or out cuts any running fade short.
+  const uint32_t handover = this->sweep_step_ms_();
+  if (dark != this->illum_dark_)
+    this->illum_fade_end_ = now + DARK_FADE_MS;
+  else if (!this->illum_active_)
+    this->extend_illum_fade_(now + handover);
   this->illum_dark_ = dark;
+  // While a fade runs -- the hand-over or a cloud -- every render, its own and any sample in between,
+  // fades over what is left of it; a fixed short fade would cut it off and snap the growlight to the
+  // target (the sample a minute into the hand-over did just that).
+  int32_t fade_left = (int32_t) (this->illum_fade_end_ - now);
+  uint32_t fade = fade_left > (int32_t) ILLUM_FADE_MS ? (uint32_t) fade_left : ILLUM_FADE_MS;
   this->illum_active_ = true;
   bool moved = std::fabs(setpoint - this->illum_setpoint_) > 0.01f;
   this->illum_setpoint_ = setpoint;
@@ -807,8 +809,16 @@ void GeckoLights::cloud_arrives_() {
 
 void GeckoLights::render_cloud_(float factor, uint32_t fade_ms) {
   this->cloud_factor_ = factor;
-  this->cloud_fade_end_ = millis() + fade_ms;
+  this->extend_illum_fade_(millis() + fade_ms);  // never cuts a longer hand-over short
   this->update_illumination_();  // by night / frozen: a no-op, the factor is picked up later
+}
+
+// Let the growlight's running fade last until at least `end` (millis()). An end already passed
+// counts as no fade at all, however long ago, so a stale value never compares across the wrap.
+void GeckoLights::extend_illum_fade_(uint32_t end) {
+  const uint32_t now = millis();
+  if ((int32_t) (this->illum_fade_end_ - now) <= 0 || (int32_t) (end - this->illum_fade_end_) > 0)
+    this->illum_fade_end_ = end;
 }
 
 }  // namespace geckolights

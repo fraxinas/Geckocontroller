@@ -449,7 +449,7 @@ output:
   - platform: slow_pwm
     pin: 4
     id: heat_lamp_pwm
-    period: 5min
+    period: 60s
   - platform: gpio
     pin: 15
     id: rain_pump
@@ -1196,10 +1196,13 @@ sensor:
     internal: true
     entity_id: sensor.weather_code_in_new_caledonia_ile_des_pins_182_days_ago
 
-  # Consumed by the geckolights component (moon -> scenic moonlight at night).
+  # Consumed by the geckolights component (moon -> scenic moonlight at night). The moonlight
+  # attribute (% of a full moon in the zenith) follows the moon's height, so the light rises
+  # smoothly from moonrise; the state (illuminated %) would switch on at full strength.
   - platform: homeassistant
     id: moon
     entity_id: sensor.moon_in_new_caledonia_ile_des_pins_182_days_ago
+    attribute: moonlight
 
   - platform: template
     name: "Combined humidity"
